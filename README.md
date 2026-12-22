@@ -19,7 +19,7 @@ Onofficieel oefenplatform voor de theorie-examens **PPL(A)** (EASA Part-FCL, BCA
 - **G3X Touch Trainer** (`g3x/`): een aparte simulatorpagina in de stijl van de Garmin G3X Touch (twee schermen: PFD en MFD, zoals in OO-KWO) met een eenvoudig model van een Tecnam P2008 JC MkII (Rotax 912 S), thuisbasis EBZH Hasselt-Kiewit (geen autopilot, zoals het toestel). Zie hieronder.
 
 ## G3X Touch Trainer
-Open `g3x/index.html` (of de knop **G3X** in de navigatie). Onofficieel, geen Garmin-product; navigatiedata en vliegtuigwaarden zijn vereenvoudigd en **niet voor echte navigatie**. Het scherm van het toestel is, zoals het echte, volledig Engelstalig; het trainerpaneel is Nederlands.
+Open `g3x/index.html` (of de knop **G3X** in de navigatie). Onofficieel, geen Garmin-product en niet verbonden aan DTO Aero Kiewit; navigatiedata en vliegtuigwaarden zijn vereenvoudigd en **niet voor echte navigatie**. Het scherm van het toestel is, zoals het echte, volledig Engelstalig; het trainerpaneel is Nederlands.
 
 - **Twee modi**: *Verkennen* (toestel stilstaand op EBZH met alles aan: de G3X leren kennen zonder te vliegen, met een **Reset**-knop) en *Scenario* (stappen volgen; **Reset scenario** begint hetzelfde scenario met dezelfde gegevens opnieuw, **Nieuwe gegevens** genereert nieuwe willekeurige waarden).
 
