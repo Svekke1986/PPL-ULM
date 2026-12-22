@@ -214,7 +214,7 @@
     app.innerHTML = `
       <h1>Oefen je PPL- of ULM-theorie</h1>
       <p class="lead">Kies bij <strong>Licentie</strong> je opleiding en daarna het vak: oefen met examenvragen of leg een proefexamen af met hetzelfde aantal vragen en dezelfde tijd als op het examen. Bij <strong>Oefeningen</strong> maakt de site telkens een nieuwe oefening.</p>
-      <div class="notice"><strong>Dit is geen officieel platform.</strong> Het is niet verbonden aan EASA, de BCAA of het DGLV.
+      <div class="notice"><strong>Dit is geen officieel platform.</strong> Het is niet verbonden aan EASA, de BCAA, het DGLV of DTO Aero Kiewit.
         Slagen op deze website geeft <strong>geen garantie</strong> dat je slaagt voor het echte theorie-examen.</div>
       <section class="home-section">
       <h2 class="section-title">Licentie</h2>
