@@ -90,4 +90,7 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    rc = main()
+    from stamp import stamp  # versie (?v=hash) achter scripts en stylesheets, tegen verouderde browsercache
+    stamp()
+    sys.exit(rc)
