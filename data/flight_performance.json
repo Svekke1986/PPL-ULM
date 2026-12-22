@@ -793,5 +793,629 @@
   ],
   "correct": 3,
   "images": []
+ },
+ {
+  "id": "FF08-01",
+  "topic": "71.3.2.2.2 Describe the relationship between center of pressure, CG and elevator downforce",
+  "question": "Welke uitspraak is juist?",
+  "options": [
+   "Lift is altijd gelijk aan het gewicht.",
+   "De koorde is een lijn van de voorrand tot de achterrand van de vleugel, op gelijke afstand van het bovenoppervlak en het onderoppervlak van de vleugel.",
+   "Het zwaartepunt (CG) is het punt waar de lift op de vleugel aangrijpt.",
+   "De kritische aanvalshoek is onafhankelijk van de snelheid."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-02",
+  "topic": "72.1.4.1.1 Define the term 'climb/descent gradient' and 'climb/descent angle'",
+  "question": "De neus-omhoog- of neus-omlaagstand van een vliegtuig ten opzichte van de horizon noemt men:",
+  "options": [
+   "De aanvalshoek",
+   "De instelhoek",
+   "De standhoek (attitude) van het vliegtuig",
+   "De overtrekhoek (stall angle)"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-04",
+  "topic": "72.2.3.3.2 Explain the term 'maximum endurance'",
+  "question": "Geïnduceerde weerstand:",
+  "options": [
+   "Neemt toe bij een toename van de snelheid.",
+   "Wordt veroorzaakt door de tipwervels (vortices) en de neerstroming (downwash) van de vleugel.",
+   "Wordt veroorzaakt door een toename van de druk op het stuwpunt aan de voorrand van de vleugel.",
+   "Is omgekeerd evenredig met de lift."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-05",
+  "topic": "71.3.2.1.1 Define ‘datum’ (reference point), ‘moment arm’ and ‘moment’",
+  "question": "Het referentiepunt (datum) van een vliegtuig:",
+  "options": [
+   "Is een willekeurig punt, gekozen door de fabrikant.",
+   "Is een willekeurig punt, gekozen door de piloot, de operator of de fabrikant.",
+   "Is de afstand tussen het drukpunt en het zwaartepunt.",
+   "Valt altijd samen met de neus van het vliegtuig."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-06",
+  "topic": "71.1.1.2.2 Describe the possible hazards resulting from a (too) high take-off mass with regard to aeroplane/helicopter performance",
+  "question": "Hoe beïnvloedt het overladen van een vliegtuig de startafstand?",
+  "options": [
+   "Het vliegtuig zal trager versnellen met hetzelfde motorvermogen, maar dezelfde luchtsnelheid is vereist om de nodige lift te genereren om op te stijgen.",
+   "Het vliegtuig zal trager versnellen met hetzelfde motorvermogen en een grotere luchtsnelheid is nodig om de nodige lift te genereren om op te stijgen.",
+   "Elk vliegtuig heeft dezelfde versnelling met hetzelfde motorvermogen, maar een hogere luchtsnelheid is nodig om de toenemende grondeffecten te overwinnen.",
+   "Het vliegtuig zal normaal versnellen, maar een langere grondrol zal nodig zijn met hetzelfde motorvermogen."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-07",
+  "topic": "71.2.2.1.1 Explain the term 'maximum ramp mass'",
+  "question": "De maximale massa, gebaseerd op de structurele limieten, net vóór het opstarten van de motor is:",
+  "options": [
+   "Maximale basis-operationele massa",
+   "Maximale opstartmassa",
+   "Maximale taximassa (maximum ramp mass)",
+   "Maximale startmassa"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-08",
+  "topic": "71.2.3.1.2 Calculate the maximum allowed traffic load and fuel load in order not to exceed the given allowed take-off mass",
+  "question": "De droge operationele massa (DOM) van een vliegtuig is 86 340 lbs, de maximale startmassa is 127 600 lbs. De bruikbare brandstof is 35 000 lbs en de lading 5 240 lbs. De maximale useful load (brandstof en verkeerslading samen) van het vliegtuig is:",
+  "options": [
+   "6 260 lbs",
+   "41 260 lbs",
+   "35 000 lbs",
+   "40 240 lbs"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-09",
+  "topic": "71.2.1.2.1 Define the terms: '(traffic) load', 'block fuel', 'taxi fuel', 'take-off fuel', 'trip fuel', 'reserve fuel' (contingency, alternate, final reserve), 'extra fuel'",
+  "question": "Verkeerslading (traffic load) is:",
+  "options": [
+   "De totale massa van de passagiers, bagage en vracht, inclusief de niet-opbrengende (non-revenue) lading.",
+   "De bruikbare lading, inclusief de bruikbare brandstof.",
+   "De totale massa van de passagiers en bemanning, bagage en vracht.",
+   "De verkeerslading, exclusief de niet-opbrengende (non-revenue) lading."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-10",
+  "topic": "71.2.3.1.1 Calculate the maximum mass for take-off and landing, given mass-and-load components and structural/ performance limits",
+  "question": "Gegeven: DOM 40 000 lbs, maximale nulbrandstofmassa 48 000 lbs, maximale startmassa 65 000 lbs, maximale landingsmassa 49 550 lbs, tripbrandstof 12 890 lbs, reservebrandstof 1 650 lbs. Bereken de startmassa en de verkeerslading bij optimale belading.",
+  "options": [
+   "65 000 lbs / 14 540 lbs",
+   "62 540 lbs / 7 900 lbs",
+   "62 440 lbs / 8 000 lbs",
+   "62 440 lbs / 7 900 lbs"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-11",
+  "topic": "71.2.2.2.1 Describe the terms 'performance-limited take-off mass' and 'performance-limited landing mass'",
+  "question": "De maximale startmassa:",
+  "options": [
+   "Is altijd structureel bepaald.",
+   "Kan beperkt worden door de prestaties.",
+   "Wordt niet gebruikt in berekeningen als de maximale nulbrandstofmassa bekend is.",
+   "Wordt alleen gebruikt in de massaberekeningen als de maximale nulbrandstofmassa niet bekend is."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-12",
+  "topic": "71.1.2.2.1 Describe the effects of CG position on performance parameters (speeds, altitude, endurance and range)",
+  "question": "Als het zwaartepunt (CG) op de voorste limiet ligt:",
+  "options": [
+   "verwacht je een toename van de overtreksnelheid.",
+   "verwacht je een afname van de overtreksnelheid.",
+   "verwacht je een betere bestuurbaarheid van het vliegtuig.",
+   "verwacht je het vliegtuig ook op zijn voorste limiet."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-13",
+  "topic": "71.1.2.2.1 Describe the effects of CG position on performance parameters (speeds, altitude, endurance and range)",
+  "question": "Als het zwaartepunt (CG) op de achterste limiet ligt:",
+  "options": [
+   "verwacht je dat het vliegtuig zeer stabiel en onbestuurbaar wordt.",
+   "verwacht je een toename van de ware luchtsnelheid (TAS) en een efficiënter brandstofverbruik.",
+   "verplaats je bagage of vracht van het voorste naar het achterste bagageruim.",
+   "zal het herstel uit een tolvlucht (spin) gemakkelijker zijn omdat de tolvlucht platter is."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-14",
+  "topic": "71.3.3.2.2 Determine whether a flight can be performed with a given load or not",
+  "question": "(Gebruik figuren B1 en B2) Gegeven: piloot 180 lbs; 2 passagiers op de achterste zetels, samen 340 lbs; maximaal benodigde brandstof 30 US gal. Kan je 100 lbs bagage meenemen, en zo niet, wat kan je doen om de bagage toch mee te nemen? Waar zal het uiteindelijke zwaartepunt liggen?",
+  "options": [
+   "Ja, maar een passagier moet naar de voorste zetel verplaatst worden – 82,84 inches achter de datum.",
+   "Nee – 92,84 inches achter de datum",
+   "Nee – 72,84 inches achter de datum",
+   "Nee – 77,84 inches achter de datum"
+  ],
+  "correct": 0,
+  "images": [
+   "img/flight_performance/ff08-14.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-15",
+  "topic": "71.5.1.1.2 Determine how the CG position will shift during flight",
+  "question": "(Gebruik figuren B1 en B2) Welk effect heeft een verbruik van 35 US gal op de massa en het zwaartepunt als het vliegtuig na het opstijgen 2 890 lbs weegt en het moment/100 2 452 is?",
+  "options": [
+   "De massa vermindert met 210 lbs en het zwaartepunt blijft ongewijzigd.",
+   "De massa vermindert met 2 680 lbs en het zwaartepunt schuift naar voren.",
+   "De massa vermindert met 2 855 lbs en het zwaartepunt verplaatst zich naar achteren.",
+   "De massa vermindert met 210 lbs en het zwaartepunt komt achter de achterste limiet te liggen."
+  ],
+  "correct": 3,
+  "images": [
+   "img/flight_performance/ff08-15.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-16",
+  "topic": "71.1.2.1.4 Explain the importance to load or unload masses to achieve an acceptable CG position",
+  "question": "De limieten voor het zwaartepunt liggen van 83 inches tot 93 inches achter de datum. Het zwaartepunt ligt op 81 inches achter de datum. De geladen massa is 3 240 lbs. Hoeveel massa moet er verplaatst worden van het voorste bagageruim (25 inches achter de datum) naar het achterste bagageruim (142 inches achter de datum) om het zwaartepunt op de voorste limiet te brengen?",
+  "options": [
+   "45,63 lbs",
+   "55,38 lbs",
+   "117 lbs",
+   "2 lbs"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-17",
+  "topic": "71.5.1.1.1 Calculate the CG position of an aircraft by using the formula: CG position = sum of moments / total mass",
+  "question": "Een vliegtuig heeft een geladen massa van 5 500 lbs. Het zwaartepunt ligt op 22 inches achter de datum. Een passagier van 150 lbs verplaatst zich van rij 1 naar rij 3, over een afstand van 70 inches. Wat wordt de nieuwe ligging van het zwaartepunt?",
+  "options": [
+   "1,9 in",
+   "23,9 in",
+   "20,1 in",
+   "70 in"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-18",
+  "topic": "71.1.2.1.4 Explain the importance to load or unload masses to achieve an acceptable CG position",
+  "question": "Een vliegtuig is geladen tot een massa van 4 800 lbs, met drie stukken bagage in het achterste bagageruim. Het zwaartepunt ligt op 98 inches achter de datum, dat is 1 inch achter de achterste limiet. Om binnen de limieten te blijven, verplaatst men 90 lbs bagage van het achterste bagageruim (145 inches achter de datum) naar het voorste bagageruim (45 inches achter de datum). Wat wordt de nieuwe ligging van het zwaartepunt?",
+  "options": [
+   "95,125 in",
+   "1,875 in",
+   "96,13 in",
+   "45,12 in"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-19",
+  "topic": "71.1.2.1.4 Explain the importance to load or unload masses to achieve an acceptable CG position",
+  "question": "Een vliegtuig heeft 3 laadruimtes op 10 inches, 100 inches en 250 inches achter de datum, respectievelijk laadruimte A, B en C genoemd. De totale massa van het vliegtuig is 3 500 kg en het zwaartepunt ligt op 70 inches achter de datum. De zwaartepuntlimieten liggen op 40 en 70 inches achter de datum. Hoeveel lading moet er uit laadruimte C verwijderd (uitgeladen) worden om het zwaartepunt op de voorste limiet te brengen?",
+  "options": [
+   "3 500 kg",
+   "250 kg",
+   "500 kg",
+   "250 lb"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-20",
+  "topic": "71.3.3.2.1 Calculate moments / CG position for different loads (pilot, passengers, baggage, fuel)",
+  "question": "Een vliegtuig heeft een massa van 5 000 lbs en het zwaartepunt ligt op 80 inches achter de datum. De achterste zwaartepuntlimiet ligt op 80,5 inches achter de datum. Wat is de maximale massa die in het laadruim kan geladen worden zonder de limiet te overschrijden? Het laadruim ligt op 150 inches achter de datum.",
+  "options": [
+   "39,97 kg",
+   "1 762,58 lb",
+   "35,97 lb",
+   "1 760,58 kg"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-21",
+  "topic": "71.5.1.1.3 Explain how in some cases, a CG position out of limits can be corrected using trim ballast",
+  "question": "De massa van een geladen vliegtuig is 108 560 lb en het zwaartepunt ligt op 86,3 ft achter de datum. De achterste limiet ligt op 85,6 ft. Hoeveel ballast moet er in de laadruimte (op 42 ft achter de datum) om het zwaartepunt op de achterste limiet te krijgen?",
+  "options": [
+   "1 743 lb",
+   "540,56 lb",
+   "1 200,20 lb",
+   "1 257,93 lb"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-22",
+  "topic": "71.5.2.2.1 Add loading data and calculate masses in a sample load sheet/balance schedule",
+  "question": "Gecombineerde oefening massa en zwaartepunt. Je plant een oefenvlucht met een DA40, met vertrek en aankomst op hetzelfde vliegveld. Aan boord zijn een leerling en een vlieginstructeur. De vlieginstructeur krijgt op zijn beurt een standaardisatiecheck van de Chief Flight Instructor (CFI), die achteraan zit. Gegevens:\n5 kg bagage wordt meegenomen.\nDe berekende tripbrandstof is 12 US gal.\nMassa's:\nLeerling: 75 kg\nVlieginstructeur: 85 kg\nChief Flight Instructor: 85 kg\nLeegmassa van het vliegtuig: 735 kg met een moment van 1 820 kgm.\nVolgens Part-NCO moet je 30 minuten reservebrandstof (dagvlucht) meenemen. Het brandstofverbruik bedraagt 6 US gal/h.\nDichtheid van de brandstof: 0,84 kg/l.\nBereken je startmassa, nulbrandstofmassa en landingsmassa.",
+  "options": [
+   "1 033 kg / 800 kg / 700 kg",
+   "1 033 kg / 985 kg / 994,7 kg",
+   "1 042 kg / 985 kg / 996,4 kg",
+   "1 042 kg / 800 kg / 996,4 kg"
+  ],
+  "correct": 1,
+  "images": [
+   "img/flight_performance/ff08-22.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF08-23",
+  "topic": "71.5.1.1.1 Calculate the CG position of an aircraft by using the formula: CG position = sum of moments / total mass",
+  "question": "Gecombineerde oefening massa en zwaartepunt. Je plant een oefenvlucht met een DA40, met vertrek en aankomst op hetzelfde vliegveld. Aan boord zijn een leerling en een vlieginstructeur. De vlieginstructeur krijgt op zijn beurt een standaardisatiecheck van de Chief Flight Instructor (CFI), die achteraan zit. Gegevens:\n5 kg bagage wordt meegenomen.\nDe berekende tripbrandstof is 12 US gal.\nMassa's:\nLeerling: 75 kg\nVlieginstructeur: 85 kg\nChief Flight Instructor: 85 kg\nLeegmassa van het vliegtuig: 735 kg met een moment van 1 820 kgm.\nVolgens Part-NCO moet je 30 minuten reservebrandstof (dagvlucht) meenemen. Het brandstofverbruik bedraagt 6 US gal/h.\nDichtheid van de brandstof: 0,84 kg/l.\nBereken de respectievelijke zwaartepunten (bij de start, zonder brandstof en bij de landing).",
+  "options": [
+   "2,5 m / 2,5 m / 2,5 m",
+   "2,5 m / 2,3 m / 2,6 m",
+   "2,6 m / 2,3 m / 2,5 m"
+  ],
+  "correct": 0,
+  "images": [
+   "img/flight_performance/ff08-23.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF09-01",
+  "topic": "72.1.3.1.1 Describe the influence of aerodrome elevation, temperature and QNH on take-off and landing performance",
+  "question": "Een hogere atmosferische druk heeft onder andere de volgende gevolgen voor de landingsprestaties:",
+  "options": [
+   "Een kortere landingsafstand en slechtere doorstartprestaties",
+   "Een langere landingsafstand en slechtere doorstartprestaties",
+   "Een langere landingsafstand en betere doorstartprestaties",
+   "Een kortere landingsafstand en betere doorstartprestaties"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF09-02",
+  "topic": "72.1.3.1.1 Describe the influence of aerodrome elevation, temperature and QNH on take-off and landing performance",
+  "question": "De benodigde landingsafstand neemt toe door:",
+  "options": [
+   "Een hogere temperatuur, een hogere drukhoogte en een opwaartse helling",
+   "Een hogere temperatuur, een hogere drukhoogte en een neerwaartse helling",
+   "Een lagere temperatuur, een lagere drukhoogte en een opwaartse helling",
+   "Een hogere temperatuur, een lagere drukhoogte en een neerwaartse helling"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF09-03",
+  "topic": "72.1.4.1.2 Describe the mathematical relationship between 'climb/descent gradient' and 'climb/descent angle' of the flight path",
+  "question": "In welke van deze vluchtcondities is de benodigde stuwkracht (thrust) gelijk aan de weerstand?",
+  "options": [
+   "Tijdens een daling met constante TAS",
+   "In een versnelde horizontale vlucht",
+   "Tijdens een klim met constante IAS",
+   "In een horizontale vlucht met constante IAS"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF09-04",
+  "topic": "72.1.4.1.1 Define the term 'climb/descent gradient' and 'climb/descent angle'",
+  "question": "Je zweeft met de beste glijsnelheid. Als je nu de aanvalshoek vergroot, zal de glijafstand:",
+  "options": [
+   "Toenemen",
+   "Afnemen",
+   "Gelijk blijven",
+   "Dit hangt af van het soort vliegtuig"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF09-05",
+  "topic": "72.1.3.1.2 Explain the influence of runway conditions on take-off and landing performance",
+  "question": "Landen op een baan bedekt met 5 mm natte sneeuw (slush) zal, vergeleken met een droge baan:",
+  "options": [
+   "De landingsafstand vergroten",
+   "De landingsafstand drastisch verkleinen",
+   "De landingsafstand niet veranderen",
+   "De landingsafstand licht verkleinen door de hogere weerstand van de natte sneeuw"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF09-06",
+  "topic": "72.1.4.1.2 Describe the mathematical relationship between 'climb/descent gradient' and 'climb/descent angle' of the flight path",
+  "question": "Welke van deze formules voor een stationaire klim (θ = klimhoek) zijn correct?\na) T = D + W·sin θ\nb) L = W·sin θ\nc) sin θ = Vc / TAS\nd) RoC = TAS × W",
+  "options": [
+   "a) en b) zijn correct",
+   "a) en d) zijn correct",
+   "b) en c) zijn correct",
+   "Geen van bovenstaande antwoorden is correct"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF09-07",
+  "topic": "72.2.1.1.1 Define and explain the following terms: Speed for best angle of climb (vX), Speed for best rate of climb (vY)",
+  "question": "Vy is de:",
+  "options": [
+   "Snelheid voor de grootste stijgsnelheid (best rate of climb)",
+   "Snelheid voor de grootste klimhoek (best angle of climb)",
+   "Grootste stijgsnelheid (maximum rate of climb)",
+   "Grootste klimhoek (maximum angle of climb)"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF09-08",
+  "topic": "72.1.4.1.2 Describe the mathematical relationship between 'climb/descent gradient' and 'climb/descent angle' of the flight path",
+  "question": "Een obstakel van 2 000 ft hoog bevindt zich op 6 NM van de baan. Welke klimgradiënt heb je nodig als je het obstakel met 1 000 ft marge moet overvliegen?",
+  "options": [
+   "8,22 %",
+   "5,48 %",
+   "7,14 %",
+   "Geen van bovenstaande is correct"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF09-09",
+  "topic": "72.2.3.1.1 Determine the time, distance or fuel needed to reach a certain flight altitude, with given data from AFM/POH",
+  "question": "Welke van onderstaande uitspraken is juist?",
+  "options": [
+   "Voor Vx worden geen prestatietabellen in de vorm van tijd versus brandstofverbruik gepubliceerd.",
+   "Voor Vy worden geen prestatietabellen in de vorm van tijd versus brandstofverbruik gepubliceerd.",
+   "Vy geeft de grootste hoogte over de kortste afstand.",
+   "Geen van bovenstaande is correct."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF09-10",
+  "topic": "72.1.2.1.3 State that take-off or landing distance is computed from standstill to an altitude of 15m/50ft",
+  "question": "De startafstand (TOD, take-off distance) is:",
+  "options": [
+   "Altijd gelijk aan de startrol (TOR, take-off run)",
+   "Altijd kleiner dan de startrol (TOR)",
+   "Soms gelijk aan de startrol (TOR)",
+   "Geen van bovenstaande is correct"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF09-11",
+  "topic": "72.2.3.1.3 Determine the maximum achievable climb rate of an aircraft depending on parameters like temperature, load, engine power, with given data from AFM/POH",
+  "question": "Wat is correct?",
+  "options": [
+   "Het is mogelijk om boven het absolute plafond (absolute ceiling) verder te klimmen.",
+   "Het absolute plafond is een hoogte waar de stijgsnelheid terugvalt tot een vooraf bepaalde waarde.",
+   "Het dienstplafond (service ceiling) is altijd 100 ft/min.",
+   "Alle antwoorden zijn fout."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF09-12",
+  "topic": "72.2.3.3.2 Explain the term 'maximum endurance'",
+  "question": "De maximale uithouding (endurance) van een propellervliegtuig bereik je met de volgende parameters:",
+  "options": [
+   "Minimaal vermogen; minimaal brandstofdebiet; laagste hoogte",
+   "Minimaal vermogen; maximaal brandstofdebiet; laagste hoogte",
+   "Minimaal vermogen; minimaal brandstofdebiet; hoogste hoogte",
+   "Maximaal vermogen; minimaal brandstofdebiet; hoogste hoogte"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF09-13",
+  "topic": "72.2.3.4.2 Explain the term 'maximum range'",
+  "question": "Welke van de volgende beweringen zijn juist?\nA: Het maximale bereik zal toenemen als je sneller vliegt bij een sterke tegenwind.\nB: Het maximale bereik zal toenemen als je sneller vliegt bij een sterke rugwind.\nC: Het maximale bereik zal toenemen als je trager vliegt bij een sterke tegenwind.\nD: Het maximale bereik zal toenemen als je trager vliegt bij een sterke rugwind.",
+  "options": [
+   "A & C",
+   "B & C",
+   "B & D",
+   "A & D"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF09-14",
+  "topic": "72.2.3.4.2 Explain the term 'maximum range'",
+  "question": "Wat is de snelheid voor maximaal bereik (maximum range speed) bij de volgende condities: drukhoogte 2 000 ft, ISA? Raadpleeg de tabel.",
+  "options": [
+   "80 kt",
+   "96 kt",
+   "79 kt",
+   "101 kt"
+  ],
+  "correct": 0,
+  "images": [
+   "img/flight_performance/ff09-14.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF09-15",
+  "topic": "72.2.3.1.6 Determine fuel flow for given altitude and speed (TAS) / power setting, with given data from AFM/POH",
+  "question": "Wat is het specifieke brandstofverbruik (specific fuel consumption) als je vliegt met 65 % BHP en 60 liter brandstof aan boord hebt? Raadpleeg de grafiek.",
+  "options": [
+   "0,277 l/h per % BHP",
+   "0,307 l/h per % BHP",
+   "0,344 l/h per % BHP",
+   "0,477 l/h per % BHP"
+  ],
+  "correct": 2,
+  "images": [
+   "img/flight_performance/ff09-15.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF09-16",
+  "topic": "72.2.3.1.1 Determine the time, distance or fuel needed to reach a certain flight altitude, with given data from AFM/POH",
+  "question": "Bij een massa van 1 670 lbs: hoeveel tijd heb je nodig om te klimmen van 1 000 ft naar 2 000 ft drukhoogte? Raadpleeg de tabel.",
+  "options": [
+   "2 min",
+   "1 min",
+   "3 min",
+   "5 min"
+  ],
+  "correct": 0,
+  "images": [
+   "img/flight_performance/ff09-16.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF09-17",
+  "topic": "72.1.1.1.2 State that light aeroplanes are operated under Performance Class B (certified CS-23)",
+  "question": "Een propellervliegtuig met zuigermotor heeft een massa van 5 600 kg en kan 10 personen aan boord nemen (inclusief 2 piloten). Wat is de EU-OPS-prestatieklasse?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "Geen van bovenstaande"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF09-18",
+  "topic": "72.2.3.2.1 Explain the term 'density altitude'",
+  "question": "Een vliegveld ligt op 2 000 ft, de QNH is 1 003 hPa en de werkelijke buitentemperatuur is +24 °C. Hoeveel bedraagt de dichtheidshoogte?",
+  "options": [
+   "2 300 ft",
+   "3 900 ft",
+   "1 100 m",
+   "700 ft"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF09-19",
+  "topic": "72.2.1.2.1 Define the following speeds: stall speeds vS, vS0 and vS1, rotation speed vR",
+  "question": "Hoeveel bedraagt de overtreksnelheid van een vliegtuig in een bocht met 60° helling, als de normale overtreksnelheid 60 kt is?",
+  "options": [
+   "84,9 kt",
+   "120 kt",
+   "60 kt",
+   "Geen van bovenstaande"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF09-20",
+  "topic": "72.1.1.1.2 State that light aeroplanes are operated under Performance Class B (certified CS-23)",
+  "question": "De limieten van een vliegtuig in de categorie 'utility' zijn:",
+  "options": [
+   "+3,8 g / −1,76 g",
+   "+4,4 g / −1,88 g",
+   "+4,4 g / −1,76 g",
+   "Geen van bovenstaande"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF09-22",
+  "topic": "72.1.2.1.3 State that take-off or landing distance is computed from standstill to an altitude of 15m/50ft",
+  "question": "TOSS (take-off safety speed) is:",
+  "options": [
+   "Een snelheid op 50 ft boven de baan die niet meer mag zijn dan 1,2 keer Vs",
+   "Een snelheid op 35 ft boven de baan die niet minder mag zijn dan 1,25 keer Vs",
+   "Een snelheid op 35 ft boven de baan die niet meer mag zijn dan 1,15 keer Vs",
+   "Geen van bovenstaande"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
  }
 ]

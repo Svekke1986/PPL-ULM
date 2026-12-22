@@ -470,5 +470,342 @@
   ],
   "correct": 0,
   "images": []
+ },
+ {
+  "id": "FF07-02",
+  "topic": "61.2.1.4 Postflight",
+  "question": "Na uw navigatie LFAT-EBUL vergeet u de “briefing” in Brussel te bellen om uw FPL af te sluiten.",
+  "options": [
+   "INCERFA begint 1 uur na ETA",
+   "INCERFA begint 30 min. na ETA",
+   "ALERFA begint 1 uur na ETA",
+   "ALERFA begint 30 min. na ETA"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-03",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "Zuurstof moet aan boord gebracht worden voor vluchten boven een pressure altitude van",
+  "options": [
+   "10 kft",
+   "13 kft",
+   "25 kft"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-05",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "Welk instrument hebt u NIET nodig voor een VFR-vlucht in gecontroleerd luchtruim?",
+  "options": [
+   "magnetisch kompas",
+   "uurwerk in uren/min./sec",
+   "turn & slip indicator",
+   "snelheidsmeter",
+   "hoogtemeter op luchtdruk"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-06",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "Positielichten. U vliegt VFR ’s nachts en ziet recht vóór u een rood licht rechts en een groen licht links;",
+  "options": [
+   "dus komt er een vliegtuig op u af, en u onderneemt een “evasive action”.",
+   "dus vliegt er een vliegtuig vóór u met ongeveer dezelfde koers en houdt u de evolutie in de gaten.",
+   "dit is onmogelijk, dus vliegt u aandachtig verder.",
+   "’s nachts VFR vliegen is enkel toegelaten in gecontroleerd luchtruim, dus zou ATC u verwittigd hebben. Dus vliegt u aandachtig verder."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-08",
+  "topic": "61.2.9.6.1 Describe and identify ground-air distress signals",
+  "question": "U crasht in een onbewoonde streek, na nog net op de FIC-frequentie uw noodlanding te hebben kunnen aankondigen. Eén passagier is vrij ernstig gewond. Uw boordradio is nu defect en mobiele telefonie lijkt onmogelijk. Er komt een vliegtuigje boven jullie cirkelen, dus er werd waarschijnlijk een zoekactie ingezet. U wil nu vooral duidelijk maken dat er medische hulp nodig is. Welk teken legt u op de grond?",
+  "options": [
+   "een esculaap",
+   "een V",
+   "een X",
+   "een O"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-09",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "Wat is correct i.v.m. het dragen van de veiligheidsgordels in een 4-zits SEP?",
+  "options": [
+   "Alleen de boordcommandant is verplicht ze te dragen.",
+   "De boordcommandant verplicht de passagiers de gordels te dragen bij het opstijgen, het landen, bij turbulentie en in noodgevallen.",
+   "Iedereen moet altijd de veiligheidsgordels dragen.",
+   "De boordcommandant raadt de passagiers aan de gordels te dragen in de gevallen omschreven in antwoord b, hij kan ze immers niet verplichten."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-10",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "U vliegt met rechts een passagier die veel kent over radioprocedures, omdat hij op het internet dikwijls gesimuleerde navigaties vliegt als hobby. Mag u hem de radiogesprekken laten verzorgen?",
+  "options": [
+   "enkel als hij u een \"Beperkt bewijs van radiotelefonist luchtvaart\" kan voorleggen.",
+   "ja, voor zover u niet in gecontroleerd luchtruim vliegt.",
+   "ja, voor zover u niet in gecontroleerd luchtruim of een RMZ vliegt.",
+   "ja"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-11",
+  "topic": "61.2.1.4.2 Explain the reason and the procedure to report detected malfunctions / defects to the aircraft holder or even the competent authority",
+  "question": "U bent bijna aan het “flaren” bij de landing op een ongecontroleerd vliegveld, vóór de threshold. Ineens komt een ander vliegtuig zich oplijnen voor vertrek; u geeft vol gas en kan nog net over dat ander vliegtuig “wippen”. Wat zou uw reactie moeten zijn na go-around en landing?",
+  "options": [
+   "u wacht tot het andere vliegtuig geland is en geeft de piloot ervan een uitbrander van jewelste.",
+   "u meldt het aan de vliegveldoverste, die u sussend meedeelt dat de andere piloot een leerling is, die pas 2 weken solo vliegt.",
+   "u verwittigt de lokale politie.",
+   "u meldt het voorval binnen 72 uur aan het Directoraat-Generaal Luchtvaart."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-12",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "Als PIC moet u uw passagiers voor een vlucht op kruishoogte FL110 o.a. briefen over",
+  "options": [
+   "gebruik van veiligheidsgordels, nooduitgangen en stuurorganen.",
+   "reddingsvesten, brandblussers, veiligheidsgordels, stuurorganen.",
+   "nooduitgangen, zuurstofinstallatie, brandblussers, EHBO-uitrusting.",
+   "noodoproep via de radio, zuurstof, brandblussers, veiligheidsgordels."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-13",
+  "topic": "61.2.5.2.6 Explain why applying full throttle and closing the fuel shutoff valve might help in case of an engine fire on ground",
+  "question": "Op een winterdag start u de motor van het net buitengesleept vliegtuig. Wegens de koude hebt u flink geprimed. Tijdens het starten ziet u een vlam door de motorkap slaan. Wat is de beste reactie?",
+  "options": [
+   "mixture off, zodat er geen benzine meer aangevoerd wordt en de vlam dooft.",
+   "vermits alles koud staat moet dit een elektrische brand zijn. Stoppen met starten, master switch off, uitstappen met brandblusser en desnoods blussen.",
+   "blijven starten met mixture off, fuel selector op closed, fuel pump off, maar gashendel volledig open om veel lucht aan te zuigen zodat de vlam in de motor wordt gezogen.",
+   "zoals c. maar gashendel helemaal dicht om luchtaanvoer te vermijden; die zal immers de vlam aanwakkeren."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-14",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "Wat is een AIRPROX?",
+  "options": [
+   "een incident report opgesteld door de ATC",
+   "een incident report nadat twee vliegtuigen elkaar geraakt hebben (botsing op de grond of aanvaring in de lucht)",
+   "een incident waarbij naar de mening van de boordcommandant of ATC bij de gebruikte snelheden in vlucht de tussenafstand tussen twee vliegtuigen een gevaar inhield voor een mogelijke aanvaring. In dat geval wordt een ATIR opgesteld.",
+   "rapport van ATC dat een vliegtuig te laag bij de grond vloog"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-15",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "Welk van onderstaande beweringen is correct?",
+  "options": [
+   "een SEP, een LSA en een ULM zijn luchtvaartuigen, aerodynes en vliegtuigen.",
+   "een luchtschip is een luchtvaartuig en aerodyne.",
+   "een helikopter is een vliegtuig en luchtvaartuig.",
+   "een SEP en een LSA zijn luchtvaartuigen en vliegtuigen, geen aerodynes."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-16",
+  "topic": "61.2.1.3 Taxiing",
+  "question": "Wat hebt u niet nodig om een vliegtuig te besturen tussen de apron en de maintenancehangar op een gecontroleerd vliegveld?",
+  "options": [
+   "een radiolicentie",
+   "kennis van de taxiprocedures op het vliegveld",
+   "een rijbewijs C",
+   "toestemming van de eigenaar van het vliegtuig"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-18",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "U hoort een “pan pan, pan pan, pan pan” noodoproep en er komt geen reactie van een grondstation. Wat doet u?",
+  "options": [
+   "u beantwoordt de oproep en probeert bij het vliegtuig in nood te geraken.",
+   "niets, u kan toch niet helpen in vlucht.",
+   "u probeert per radio een ATS-organisme te bereiken in de buurt en geeft de beschikbare info door."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-20",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "U landt met de OO-EBU in EHTX en er wordt u landingsgeld aangerekend voor een vliegtuig met meer dan 80 dB geluid. Ze hebben er een jarenoude lijst met het geluidsniveau van regelmatige bezoekers.",
+  "options": [
+   "u betaalt want kan toch onmogelijk bewijzen hoeveel lawaai de EBU produceert.",
+   "u toont het bewijs uit de documentenmap waarop staat dat de EBU 78 dB produceert.",
+   "u eist een geluidsmeting ter plaatse, want u bent er van overtuigd dat hun lijst niet correct is.",
+   "u betaalt het voorziene bedrag voor de geluidscategorie 70-80 dB en vliegt terug naar huis, waar u aan iemand van de Raad van Bestuur van uw club het dispuut zult melden."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-21",
+  "topic": "61.2.7.3.2 State the approximate time that should be waited before taking off behind a preceding medium or heavy aircraft",
+  "question": "Wake turbulence. Een P28A en een C172 zitten in de zogturbulentiecategorie L. Om te landen of op te stijgen op dezelfde RWY achter een categorie M (B737, A320,..) moet u volgende wachttijden in acht nemen:",
+  "options": [
+   "landen 3 min., opstijgen 2 min.",
+   "landen 2 min., opstijgen 3 min.",
+   "altijd 3 min.",
+   "altijd 2 min."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-22",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "Volgens ICAO en de Belgische wetgeving is een klein vliegtuig (small aeroplane) een vliegtuig met een maximum opstijggewicht van:",
+  "options": [
+   "5700 lbs",
+   "5700 kg",
+   "5 T",
+   "7000 kg."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-23",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "U vliegt in gecontroleerd luchtruim en in een schicht ziet u een ander vliegtuig dat uw route kruist. Bij toeval werd een aanvaring net gemist. Wat moet u doen?",
+  "options": [
+   "niets, dat zijn nu eenmaal dingen die gebeuren. Geef de verkeersleider een uitbrander, maar hij is ook maar een mens.",
+   "het incident melden op de huidige werkfrequentie.",
+   "een ATIR uit de AIP halen, invullen en opsturen.",
+   "b en c."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF07-24",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "Wat betekent ELT?",
+  "options": [
+   "Emergency Locator Transmitter.",
+   "Electronic Location Transmitter.",
+   "External Location Transponder."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-25",
+  "topic": "61.1.1.2.1 Describe the pilot's legal obligation to plan and prepare a flight",
+  "question": "Voor welke VFR-vluchten is de piloot niet verplicht de luchtvaartmeteo te checken vóór het opstijgen?",
+  "options": [
+   "lokale vluchten (binnen het circuit of de CTR).",
+   "vluchten waarbij gepland wordt zich niet verder dan 20 NM van het vliegveld te verwijderen.",
+   "vluchten binnen de FIR.",
+   "a, b en c zijn niet correct, de meteo moet altijd gecheckt worden."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF07-26",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "Volgens ICAO Annex 6 is de PIC verantwoordelijk voor de veiligheid van de passagiers",
+  "options": [
+   "tijdens de vlucht, dus tussen take off en landing.",
+   "vanaf het begin van het taxiën tot het stoppen op de apron na de vlucht.",
+   "vanaf het sluiten van de deuren tot het openen ervan na de vlucht.",
+   "vanaf het instappen van de eerste passagier tot het uitstappen van de laatste.",
+   "vanaf het starten van de motor tot het stilleggen ervan na de vlucht."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-27",
+  "topic": "61.2.10.2.1 Describe the term 'friction coefficient'",
+  "question": "In long final op een groot internationaal vliegveld meldt ATC u \" braking action 1\". Dit betekent",
+  "options": [
+   "dat u niet hoeft te remmen na de landing: voor u is de baan zeker lang genoeg.",
+   "dat de remomstandigheden perfect zijn.",
+   "dat de remomstandigheden heel slecht zijn.",
+   "dat de remomstandigheden niet perfect zijn wegens de sneeuw op de baan, maar nog niet \"zero\""
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-28",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "U bent houder van een PPL-brevet. Mag u uw passagiers laten betalen voor de vlucht?",
+  "options": [
+   "eigenlijk niet, dat mag enkel met minstens een CPL.",
+   "hangt ervan af: als het vliegtuig behoort tot een vliegclub met vzw-statuut mag het niet, als het behoort tot een NV of BV wel.",
+   "ja, op voorwaarde dat de directe kosten gedeeld worden door alle inzittenden, uzelf inbegrepen (max. 6 personen).",
+   "Ja, geen probleem."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF07-29",
+  "topic": "61.1.1 Operation of aircraft: ICAO Annex 6, General requirements",
+  "question": "U pikt met de OO-FBX een bevriend Nederlands koppel op in EHMZ om samen met u en uw echtgenote naar LFAT te vliegen en een dagje door te brengen in Le Touquet. Onderweg, in de FIR LFFF, ontstaat er ruzie en de Nederlandse man verwondt ernstig zijn echtgenote. U diverteert naar LFAC, en vraagt er een dokter en de politie bij. Is het Belgisch gerecht volgens het Verdrag van Tokio bevoegd voor dit misdrijf? Duid het meest volledige antwoord aan.",
+  "options": [
+   "neen, want de dader en het slachtoffer zijn Nederlanders.",
+   "ja, want het misdrijf gebeurde aan boord van een Belgisch luchtvaartuig.",
+   "ja, want het misdrijf gebeurde aan boord van een Belgisch luchtvaartuig in vlucht.",
+   "neen, want het misdrijf gebeurde in het Franse luchtruim."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
  }
 ]

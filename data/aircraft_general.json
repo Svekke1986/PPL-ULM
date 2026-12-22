@@ -1150,5 +1150,1931 @@
   ],
   "correct": 2,
   "images": []
+ },
+ {
+  "id": "FF10-01",
+  "topic": "81.2.2.1.1 Describe different types of fuselage constructions: monocoque, semi-monocoque, truss",
+  "question": "De belasting op een semi-monocoque romp wordt gedragen door:",
+  "options": [
+   "de huid.",
+   "de ribben.",
+   "de stringers en de ribben.",
+   "de huid, de stringers en de ribben."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-02",
+  "topic": "81.5.1.2.1 Explain the basic principle of a fully manual control system",
+  "question": "De besturing van een sportvliegtuig gebeurt via:",
+  "options": [
+   "kabels en veren.",
+   "kabels en katrollen.",
+   "stangen en torque links.",
+   "stangen en veren."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-03",
+  "topic": "81.4.1.1.2 Name and identify the components of a landing gear, and describe their functions",
+  "question": "Bij een oleo-pneumatisch landingsstel:",
+  "options": [
+   "zorgt de olie voor het opvangen van de schok en de stikstof voor de demping.",
+   "zorgt de stikstof voor het opvangen van de schok en de torque link en de olie voor de demping.",
+   "zorgt de stikstof voor het opvangen van de schok en de olie voor de demping.",
+   "zorgt de band voor het opvangen van de schok, de stikstof voor de demping en de olie voor de smering."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-04",
+  "topic": "81.4.3.2.1 Describe how brake force is transmitted (machanically or hydraulically) from the pedals to the brakes",
+  "question": "Op welke wijze worden de remmen bij een sportvliegtuig bediend?",
+  "options": [
+   "elektrisch",
+   "pneumatisch",
+   "hydraulisch",
+   "met kabels"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-05",
+  "topic": "81.9.1.2.1 Explain the general operating principle of a 4-stroke piston engine, and explain the cycles intake, compression, power and exhaust",
+  "question": "Welke stelling aangaande een 4-takt motor is correct?",
+  "options": [
+   "Per cilinder zijn er 4 kleppen.",
+   "De motor is uitgerust met 4 cilinders.",
+   "De ontstekingskaars levert 1 vonk per 4 omwentelingen van de krukas.",
+   "Tijdens de volledige cyclus maakt de krukas 2 omwentelingen."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-06",
+  "topic": "81.9.1.2.1 Explain the general operating principle of a 4-stroke piston engine, and explain the cycles intake, compression, power and exhaust",
+  "question": "Welke stelling aangaande de kleppen is correct?",
+  "options": [
+   "Beide kleppen zijn enkel gelijktijdig gesloten tijdens de compressie.",
+   "De inlaatklep wordt geopend voor het bereiken van het bovenste dode punt en gesloten na het bereiken van het onderste dode punt.",
+   "De uitlaatklep en inlaatklep zijn nooit gelijktijdig geopend.",
+   "De uitlaatklep wordt geopend op het einde van de arbeidsslag, na het bereiken van het onderste dode punt, en gesloten na het bovenste dode punt."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF10-07",
+  "topic": "81.9.6.1.2 Explain why piston engines are equipped with two electrically independent ignition systems",
+  "question": "Waarom is een vliegtuigmotor uitgerust met een dubbel ontstekingssysteem?",
+  "options": [
+   "Bij defect van één magneto zal de andere magneto de ontsteking overnemen.",
+   "Het verhoogt de veiligheid en er is een lagere elektrische belasting.",
+   "Het verhoogt de veiligheid en verbetert het rendement van de verbranding.",
+   "Het versnelt de verbranding en levert bijgevolg meer vermogen."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-08",
+  "topic": "81.9.7.1.1 Define the following terms: mixture, chemically correct ratio, best power, lean (weak) mixture, rich mixture",
+  "question": "Welk percentage brandstof t.o.v. lucht levert een volledige verbranding?",
+  "options": [
+   "15% brandstof",
+   "5% brandstof",
+   "6,7% brandstof",
+   "12,5% brandstof"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-09",
+  "topic": "81.9.7.1.2 Describe the advantages and disadvantages of weak and rich mixtures",
+  "question": "Wat zijn de gevolgen van een té arm mengsel?",
+  "options": [
+   "Verlies van vermogen, hoge cilinderkoptemperatuur, schade aan de motor en detonatie.",
+   "Zwarte uitlaatrook, vervuilen van ontstekingskaarsen, pre-ignition, verlies van vermogen en schade aan de motor.",
+   "Vervuilen van ontstekingskaarsen, verlies van vermogen, hoge cilinderkoptemperatuur en detonatie.",
+   "Verlies van vermogen, zwarte uitlaatrook, schade aan de motor en detonatie."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-10",
+  "topic": "81.9.3.3.7 Describe situations when carburettor heat must be OFF",
+  "question": "Waarom schakelt men carburatorverwarming uit op de grond?",
+  "options": [
+   "Op de grond is er geen gevaar voor ijsvorming in de carburator.",
+   "Met de carburatorverwarming aan wordt de lucht naar de carburator niet gefilterd.",
+   "Om een hoge werkingstemperatuur van de motor te voorkomen.",
+   "IJsvorming op de grond houdt geen risico’s in."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-11",
+  "topic": "81.9.3.3.4 Describe the changes in RPM/power when switching on/off carburetter heating",
+  "question": "Welke invloed heeft de carburatorverwarming op het mengsel?",
+  "options": [
+   "Het mengsel wordt armer.",
+   "Het mengsel blijft gelijk.",
+   "Het mengsel wordt rijker.",
+   "Het mengsel wordt alleen beïnvloed door de mengselknop (mixture)."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-12",
+  "topic": "81.9.3.3.1 Name the meteorological conditions under which carburettor icing may occur",
+  "question": "Hoe kan ijs zich vormen in de carburator bij een buitenluchttemperatuur van +12 °C?",
+  "options": [
+   "Als gevolg van de afkoeling van lucht door de luchtversnelling in de venturihals.",
+   "Als gevolg van de onttrekking van warmte door verdamping van de brandstof.",
+   "Dit is fout. IJs kan zich enkel vormen bij negatieve temperaturen.",
+   "Zowel antwoord a als b is juist."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-13",
+  "topic": "81.9.3.3.3 Describe the indications for carburettor icing",
+  "question": "Wat is de eerste aanwijzing van ijsvorming in de carburator bij een vliegtuig met een constant-speed-propeller (CSU)?",
+  "options": [
+   "De olietemperatuur neemt af.",
+   "Het toerental valt een beetje terug.",
+   "Er is een afname van de inlaatdruk.",
+   "De motor draait ruwer."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-14",
+  "topic": "81.9.5.1.2 Describe the viscosity grade numbering system used in aviation",
+  "question": "Olie wordt aangeduid met:",
+  "options": [
+   "Octaan – Viscositeit.",
+   "Viscositeit - Gradiënt.",
+   "Tetraethyl lead (TEL) – Viscositeit.",
+   "Gradiënt - Octaan."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-15",
+  "topic": "81.9.2.1.3 Identify the conditions and power settings leading to 'detonation' for petrol engines",
+  "question": "Wat verstaat u onder detonatie?",
+  "options": [
+   "De ontsteking vindt plaats voor de vonk wordt gegeven door de ontstekingskaarsen.",
+   "Onafhankelijk van de vonk door de ontstekingskaarsen doet zich een ontploffing voor van het mengsel.",
+   "Als gevolg van een overschot aan brandstof ontploffen de hete gassen.",
+   "Als gevolg van gloeiende deeltjes doet er zich een ontploffing voor in de motor."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-16",
+  "topic": "81.2.1.1.3 Name and identify typical parts of the wing and tail- and control surfaces",
+  "question": "Wat is de functie van het stabilo (horizontaal staartvlak)?",
+  "options": [
+   "Verzekert de stabiliteit om de langsas.",
+   "Verzekert de stabiliteit om de dwarsas.",
+   "Stabiliseert de stijg- en daalmaat.",
+   "Zowel b als c is correct."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-17",
+  "topic": "81.9.2.1.2 Define the term 'octane rating'",
+  "question": "Welke van de volgende stellingen aangaande het octaangetal is juist?",
+  "options": [
+   "Indien brandstof met het juiste octaangetal niet verkrijgbaar is, kiest u best brandstof met een lager octaangetal aangezien deze minder schadelijk is dan brandstof met een hoger octaangetal.",
+   "Brandstof met een lager dan door de constructeur voorgeschreven octaangetal verhoogt het motorvermogen aanzienlijk en is bovendien niet schadelijk.",
+   "Het gebruik van brandstof met een hoger dan voorgeschreven octaangetal veroorzaakt een hoger brandstofverbruik van de motor.",
+   "Als het octaangetal van de brandstof kleiner is dan voorgeschreven, zal het motorvermogen waarschijnlijk afnemen en berokkent u meestal schade aan de motor."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-18",
+  "topic": "81.7.1.1.6 Explain the reasons and situations for 'draining' the fuel tanks",
+  "question": "Met welk doel vult u de brandstoftanks alvorens het toestel ’s avonds binnen te plaatsen?",
+  "options": [
+   "Hierdoor kan het vuil de hele nacht bezinken.",
+   "Hierdoor voorkomt men dat de binnenzijde van de tank oxideert.",
+   "Het beperkt de condensatie van waterdamp in de brandstoftanks.",
+   "Het voorkomt verdamping van brandstof."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-19",
+  "topic": "81.9.5.2.1 Describe the purpose and working principle of a lubrication system, and describe the functions of its components: oil tank (reservoir), check valve, pressure pump, filters, bypass",
+  "question": "Welke van de volgende methoden is de meest belangrijke voor de inwendige koeling van de vliegtuigmotor?",
+  "options": [
+   "Luchtafkoeling via de koelvinnen",
+   "Een armer mengsel",
+   "Een goede circulatie van motorolie",
+   "Uitschakelen van de carburatorverwarming"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-21",
+  "topic": "81.9.5.2.4 Describe actions to be taken in case of oil pressure drop",
+  "question": "Wat moet u doen indien 30 seconden na het starten van de motor de oliedruk nog steeds nul aanduidt?",
+  "options": [
+   "Het toerental verhogen en afwachten.",
+   "De motor op traagloop laten opwarmen",
+   "De motor onmiddellijk stilleggen.",
+   "De cowl-flaps sluiten."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-22",
+  "topic": "81.9.8.2.1 Explain the terms 'RPM', 'torque' and 'manifold absolute pressure (MAP)' and their relationships",
+  "question": "Met welke hendel regelt u het toerental van een motor met een vaste schroef?",
+  "options": [
+   "throttle",
+   "pitch",
+   "mixture",
+   "carb. heat"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-23",
+  "topic": "81.4.3.2.1 Describe how brake force is transmitted (machanically or hydraulically) from the pedals to the brakes",
+  "question": "Wanneer wordt het remsysteem getest?",
+  "options": [
+   "Op de parking.",
+   "Bij de run up.",
+   "Voor het oplijnen.",
+   "Niet nodig."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-24",
+  "topic": "81.9.8.1.1 State the advantages, and describe the operating principle of a constant-speed propeller system",
+  "question": "Wat is het voordeel van een motor met verstelbare propellerbladen in vergelijking met een motor met een vaste propeller?",
+  "options": [
+   "De propeller levert een beter rendement in kruisregime.",
+   "De motor levert een hoger vermogen in kruisregime.",
+   "De motor levert een beter vermogen tijdens opstijgen en klimmen.",
+   "De propeller levert vrijwel altijd een hoger rendement."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-25",
+  "topic": "81.9.9.1.1 Describe the effect on power output of an piston engine taking into consideration: ambient pressure, temperature, density altitude",
+  "question": "Welke prestatie stemt overeen met punt 4 op de bijhorende grafiek?",
+  "options": [
+   "De vliegsnelheid van minimumvermogen.",
+   "De vliegsnelheid voor de beste stijgmaat.",
+   "De vliegsnelheid voor maximum afstand.",
+   "De vliegsnelheid voor minst verbruik."
+  ],
+  "correct": 2,
+  "images": [
+   "img/aircraft_general/ff10-25.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-26",
+  "topic": "81.8.6.1.5 Interpret various different ammeter indications of an ammeter which monitors the charge current of the battery",
+  "question": "Een center-zero-ampèremeter duidt +15 A aan. Wat betekent dit?",
+  "options": [
+   "Dit duidt op een defecte alternator.",
+   "Dit is volkomen normaal net na het starten van de motor.",
+   "Dit duidt een té hoog verbruik aan binnen het elektrisch systeem.",
+   "Dit duidt aan dat de batterij volledig opgeladen is."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-27",
+  "topic": "81.8.6.1.2 Explain that at the same time, the generator re-loads the battery and powers the electrical loads of the airplane",
+  "question": "Bij draaiende motor wordt het elektrisch systeem vooral van stroom voorzien door:",
+  "options": [
+   "de condensator.",
+   "de bus bar.",
+   "de alternator.",
+   "de magneto’s."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-29",
+  "topic": "81.1.1.2.4 State that there are different categories of aircraft (utility, normal, aerobatic) with different requirements regarding allowed load factors",
+  "question": "Vanaf welke belasting kan er bij een sportvliegtuig uit de normal category blijvende (plastische) vervorming optreden?",
+  "options": [
+   "4,4 g",
+   "1,5 g",
+   "3,8 g",
+   "6,0 g"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-30",
+  "topic": "81.9.6.1.1 Describe the working principle of a magneto-ignition system",
+  "question": "Magneto’s:",
+  "options": [
+   "maken laagspanningsvonken aan de ontstekingskaarsen.",
+   "zijn generatoren, gekoppeld aan de nokkenas, welke stroom leveren aan de bus bar.",
+   "zijn autonome, door de motor aangedreven, elektrische generatoren, welke hoogspanningsvonken aan de ontstekingskaarsen produceren.",
+   "zijn bevestigd in de verdeler en geven samen met de ontstekingskaarsen vonken af."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-32",
+  "topic": "81.9.8.2.1 Explain the terms 'RPM', 'torque' and 'manifold absolute pressure (MAP)' and their relationships",
+  "question": "Hoe verhoog je als piloot het vermogen van een draaiende verbrandingsmotor (met vaste propeller)?",
+  "options": [
+   "het toerental te verhogen",
+   "de cilinderinhoud te verkleinen.",
+   "de slaglengte te verhogen.",
+   "de inhoud van de fueltanks te verhogen."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-33",
+  "topic": "81.8.2.2.1 Define the term 'capacity of batteries' and state the unit of measurement",
+  "question": "In theorie zal een batterij van 100 Ah een stroom van 25 A leveren gedurende:",
+  "options": [
+   "25 uur.",
+   "25 minuten.",
+   "100 minuten.",
+   "4 uur."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-34",
+  "topic": "81.9.3.3.7 Describe situations when carburettor heat must be OFF",
+  "question": "Tijdens het taxiën in een vliegtuig met een vaste propeller vermoed je de vorming van ijs in de carburator. Wat is de juiste reactie van de piloot?",
+  "options": [
+   "Vermijd het gebruik van de carburatorverwarming op de grond en vertrouw op de motorwarmte, die hoog genoeg is om het ijs te doen smelten.",
+   "Zet de carburatorverwarming volledig aan en laat ze in die stand tot je in de lucht bent en een veilige vlieghoogte bereikt hebt.",
+   "Zet de carburatorverwarming volledig aan. Zodra het toerental daalt, mag je ze weer op koud zetten.",
+   "Zet de carburatorverwarming volledig aan. Na het oplijnen, net voor het opstijgen, zet je ze op koud nadat je je ervan verzekerd hebt dat het nodige motortoerental voor het opstijgen bereikt kan worden."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-37",
+  "topic": "81.9.1.2.1 Explain the general operating principle of a 4-stroke piston engine, and explain the cycles intake, compression, power and exhaust",
+  "question": "De juiste werkcyclus van een 4-taktmotor ziet er als volgt uit:",
+  "options": [
+   "compressie, uitlaat, inlaat, arbeid.",
+   "uitlaat, arbeid, inlaat, compressie.",
+   "inlaat, arbeid, compressie, uitlaat.",
+   "arbeid, uitlaat, inlaat, compressie."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-38",
+  "topic": "81.9.3.3.3 Describe the indications for carburettor icing",
+  "question": "Op een vliegtuig met een schroef met een vaste spoed en een carburatormotor waar ijsvorming optreedt, stelt men het volgende vast:",
+  "options": [
+   "de olietemperatuur neemt toe en de oliedruk neemt af.",
+   "een plotselinge daling van het motortoerental en van de motortemperatuur.",
+   "een verhoging van de druk in de inlaat en een daling van de aangeduide snelheid bij een horizontale vlucht",
+   "een geleidelijke daling van het motortoerental bij een ruw draaiende motor wat leidt tot trillingen."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-39",
+  "topic": "81.8.2.1.1 Explain the function of an aircraft battery",
+  "question": "Wanneer de motor niet draait, dan wordt de elektrische energie geleverd door:",
+  "options": [
+   "de generator of de alternator",
+   "de magneto’s.",
+   "de batterij.",
+   "de regelaar."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-40",
+  "topic": "81.7.1.1.3 Name the main components of a fuel system, and state their function: lines, boost pump, pressure valves, filter, strainer, tanks (wing, tip, fuselage), vent system, sump, drain, fuel-quantity sensor",
+  "question": "Wat is de reden van een tweede, elektrische brandstofpomp in sommige types van sportvliegtuigen?",
+  "options": [
+   "Het verhogen van het motorrendement.",
+   "De inhoud van de brandstoftanks beter benutten.",
+   "Voorinjectie van brandstof in de cilinders.",
+   "Een zekerheid inbouwen om brandstof naar de carburator te brengen tijdens de startfase en een back-up hebben indien de mechanische brandstofpomp stuk gaat."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-41",
+  "topic": "81.9.7.1.3 Explain and use the procedure of 'leaning' the mixture in relation to the EGT gauge",
+  "question": "Wat controleer je in een 4-taktverbrandingsmotor met de uitlaatgastemperatuurmeter (exhaust gas temperature gauge, EGT)?",
+  "options": [
+   "Carburatorijsvorming.",
+   "De kwaliteit van de lucht/brandstofverhouding.",
+   "Oliedruk.",
+   "Olieverbruik."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-42",
+  "topic": "81.9.6.1.2 Explain why piston engines are equipped with two electrically independent ignition systems",
+  "question": "Wat is het gevolg wanneer één magneto van een vliegtuig uitvalt tijdens de vlucht?",
+  "options": [
+   "Een lichte vermindering van het motortoerental en een lichte verhoging van het brandstofverbruik.",
+   "De motor is nog moeilijk aan de gang te houden.",
+   "Door back-firing maakt de motor duidelijk meer lawaai.",
+   "Er is zwarte rook te zien aan de uitlaat."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-43",
+  "topic": "81.9.5.2.3 Describe the relationsship between oil pressure, oil temperature and oil quantity",
+  "question": "Een abnormaal hoge olietemperatuur in een 4-taktverbrandingsmotor kan het gevolg zijn van:",
+  "options": [
+   "Een te laag olieniveau",
+   "Het gebruik van olie met een te hoge viscositeit",
+   "Een veel te rijk mengsel",
+   "Een te hoog olieniveau"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF10-44",
+  "topic": "81.4.2.1.3 Explain the purpose of a shimmy damper to reduce the severity of shimmy",
+  "question": "Wat is de functie van de shimmy damper op het neuswiel van een vliegtuig?",
+  "options": [
+   "Het voorkomt trillingen",
+   "Het dempt de schokken",
+   "Het voorkomt dat de zuiger in de schokdemper een té lange weg moet afleggen",
+   "Het vermindert de schok bij de landing in de voetsturen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-01",
+  "topic": "82.1.2.1.2 Identify temperature measurements that are applicable to general aviation aircrafts: gas temperature measurement (ambient air, exhaust gas), liquid-temperature measurement (fuel, oil, hydraulic)",
+  "question": "Een thermokoppel bestaat uit:",
+  "options": [
+   "twee metalen geleiders van dezelfde aard die op twee punten aan elkaar zijn bevestigd.",
+   "twee metalen geleiders van verschillende aard die op twee punten aan elkaar zijn bevestigd.",
+   "een driedraads spoel.",
+   "een enkele draadspoel."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-02",
+  "topic": "82.1.1.1.2 Identify pressure measurements applicable to general aviation aircrafts: air pressure (pitot-static), liquid-pressure measurement (fuel, oil, hydraulic), engine-pressure measurement manifold pressure (MAP)",
+  "question": "Een Bourdonbuis wordt gebruikt in:",
+  "options": [
+   "Druksensoren",
+   "Trillingsdetectoren",
+   "Rookmelders",
+   "Temperatuursondes in turbinemotoren"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-03",
+  "topic": "82.1.3.1.3 Explain the parameters that can affect the measurement of the volume or mass of the fuel in a fuel tank: temperature, aircraft attitudes",
+  "question": "De aanduiding van een brandstofniveaumeter met vlotter varieert met:\n1. de stand (attitude) van het vliegtuig;\n2. versnellingen;\n3. atmosferische druk;\n4. temperatuur.\nDe combinatie van de juiste verklaringen is:",
+  "options": [
+   "1, 2, 3, 4.",
+   "1, 2, 4.",
+   "4.",
+   "1, 2."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-04",
+  "topic": "82.2.3.3.1 Explain the operating principles of a barometric altimeter",
+  "question": "Een hysteresisfout bij een hoogtemeter is:",
+  "options": [
+   "Een fout veroorzaakt door de luchtstroom rond de statische poorten.",
+   "Een fout veroorzaakt door onregelmatige uitzetting van de aneroïde cellen.",
+   "Een mechanische fout veroorzaakt door een verkeerde uitlijning van tandwielen.",
+   "Een vertraging in de hoogteaanduiding die wordt veroorzaakt door de elastische eigenschappen van het materiaal in de hoogtemeter."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-05",
+  "topic": "82.1.4.1.1 Define 'fuel flow' and how it is measured",
+  "question": "Brandstofdebiet wordt gemeten:",
+  "options": [
+   "Na de brandstofpomp.",
+   "Voor de brandstofpomp.",
+   "Aan de uitgang van de brandstoftank, om verlies door lekkage mee te rekenen.",
+   "Alle bovenstaande zijn mogelijk."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF11-06",
+  "topic": "82.2.2.1.1 Describe the term 'outside air temperature (OAT)' and how it is measured on general aviation aircraft (piston engine)",
+  "question": "De buitenluchttemperatuurvoeler van het vliegtuig meet de:",
+  "options": [
+   "\"statische\" luchttemperatuur minus kinetische verwarmingseffecten om de totale temperatuur te verkrijgen.",
+   "\"statische\" luchttemperatuur minus samendrukbaarheidseffecten om de totale temperatuur te verkrijgen.",
+   "\"totale\" luchttemperatuur minus samendrukbaarheidseffecten om de statische temperatuur te verkrijgen.",
+   "\"totale\" luchttemperatuur minus kinetische verwarmingseffecten om de statische temperatuur te verkrijgen."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-07",
+  "topic": "82.1.1.1.2 Identify pressure measurements applicable to general aviation aircrafts: air pressure (pitot-static), liquid-pressure measurement (fuel, oil, hydraulic), engine-pressure measurement manifold pressure (MAP)",
+  "question": "Bij een drukmeter voor het meten van de druk in het inlaatspruitstuk (manifold air pressure, MAP):",
+  "options": [
+   "worden twee balgen gebruikt, de ene is open naar het inlaatspruitstuk en de andere is vacuüm en afgedicht.",
+   "worden twee balgen gebruikt, de ene staat in verbinding met het inlaatspruitstuk en de andere met de atmosfeer.",
+   "staat een balg in verbinding met het inlaatspruitstuk.",
+   "worden twee balgen gebruikt, de ene is vacuüm en afgedicht en aangesloten op het inlaatspruitstuk en de andere is open."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-08",
+  "topic": "82.1.1.1.2 Identify pressure measurements applicable to general aviation aircrafts: air pressure (pitot-static), liquid-pressure measurement (fuel, oil, hydraulic), engine-pressure measurement manifold pressure (MAP)",
+  "question": "Als een drukmeter voor het meten van de druk in het inlaatspruitstuk (manifold air pressure, MAP) constant de atmosferische druk aangeeft, komt dit waarschijnlijk door:",
+  "options": [
+   "IJsvorming in het inlaatsysteem",
+   "Gebruik van brandstof met te hoge vluchtigheid",
+   "Een lek in de drukleiding",
+   "Een te hoog vlotterniveau"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-09",
+  "topic": "82.6.1.1.2 State how operational limits are displayed",
+  "question": "De groene boog op een temperatuurmeter is een aanduiding voor:",
+  "options": [
+   "een verboden werkingsgebied.",
+   "een uitzonderlijk werkingsgebied.",
+   "een speciaal werkingsgebied.",
+   "een normaal werkingsgebied."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-10",
+  "topic": "82.1.6.1.2 Describe the operating principle of tachometers: mechanical, electrical (or electronic), and state that some types require electrical power to provide an indication",
+  "question": "De elektronische toerentalsensor bestaat uit:",
+  "options": [
+   "een getand wiel dat voor een elektromagneet draait.",
+   "een ronde magneet met vier polen.",
+   "de rotor van een driefasige wisselstroomgenerator.",
+   "de rotor van een enkel-fasige wisselstroomgenerator."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-11",
+  "topic": "82.2.1.1.1 Define the following pressure measurements and describe their relationship: 'static pressure', 'dynamic pressure', 'total pressure'",
+  "question": "Pitotdruk is een combinatie van:",
+  "options": [
+   "Statische druk en positiefout.",
+   "Statische druk en dynamische druk.",
+   "Dynamische druk en positiefout.",
+   "Statische druk en samendrukbaarheid."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-12",
+  "topic": "82.2.5.2.3 Describe the effects on an ASI of a blockage or leakage in the static or total pressure line",
+  "question": "Tijdens het dalen zorgt een blokkering van de statische bron ervoor dat de snelheidsmeter (ASI):",
+  "options": [
+   "te veel aangeeft",
+   "te weinig aangeeft",
+   "te veel of te weinig aangeeft, afhankelijk van de positie of configuratie.",
+   "geen van beide."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF11-14",
+  "topic": "82.2.3.2.3 Define the terms: 'indicated altitude', 'true altitude', 'pressure altitude', 'density altitude'",
+  "question": "Als de hoogtemeter van een vliegtuig op de grond op 1013 hPa is ingesteld, geeft de hoogtemeter de … aan.",
+  "options": [
+   "drukhoogte.",
+   "dichtheidshoogte.",
+   "vliegveldhoogte.",
+   "ware hoogte."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-15",
+  "topic": "82.2.3.4.3 Interpret example altimeter indications be means of pressure reference setting",
+  "question": "De hoogtemeter van je vliegtuig geeft 16 000 ft aan met een subschaalinstelling van 1013,25 hPa. De QNH is 993 hPa en de buitenluchttemperatuur (OAT) is -3 °C. Wat is de drukhoogte van het vliegtuig?",
+  "options": [
+   "549 hPa",
+   "14 300 ft",
+   "17 700 ft",
+   "16 000 ft"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-16",
+  "topic": "82.2.1.2.4 Describe the associated errors and how to compensate for them: position error, instrument error",
+  "question": "Drukfouten die kunnen worden berekend en grafisch weergegeven zijn in het vliegtuighandboek, zijn onder meer:",
+  "options": [
+   "Positie- en manoeuvreerfouten.",
+   "Positie- en configuratiefouten.",
+   "Configuratie- en manoeuvreerfouten.",
+   "Configuratie-, manoeuvre- en turbulentiefouten."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-17",
+  "topic": "82.2.3.1.1 Define the following barometric references: 'QNH', 'QFE', '1013,25'",
+  "question": "Wat is de QFE van een vliegveld op 1410 ft hoogte, bij een QNH van 1013 hPa? Reken met 30 ft per hPa.",
+  "options": [
+   "1010 hPa",
+   "1037 hPa",
+   "997 hPa",
+   "966 hPa"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-18",
+  "topic": "82.2.3.3.3 Describe meteorological conditions that lead to a higher/lower indicated altitude, compared to the true altitude/FL, with regard to QNH and temperature deviation from ISA",
+  "question": "Een vliegtuig vliegt op een constante aangegeven hoogte in een warme luchtmassa. De aanduiding van de hoogtemeter is:",
+  "options": [
+   "Correct.",
+   "Groter dan de werkelijke hoogte.",
+   "Minder dan de werkelijke hoogte.",
+   "Oscillerend rond de juiste hoogte."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-19",
+  "topic": "82.2.3.1.1 Define the following barometric references: 'QNH', 'QFE', '1013,25'",
+  "question": "QNH is:",
+  "options": [
+   "De luchtdruk op het vliegveld.",
+   "De instelling die geen indicatie geeft op het vliegveld.",
+   "De equivalente druk op het vliegveld ten opzichte van zeeniveau.",
+   "De instelling die de hoogte van het vliegveld aangeeft."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-20",
+  "topic": "82.2.3.3.3 Describe meteorological conditions that lead to a higher/lower indicated altitude, compared to the true altitude/FL, with regard to QNH and temperature deviation from ISA",
+  "question": "Bij het vliegen van een hogedruk- naar een lagedrukgebied zorgt de barometrische fout van een hoogtemeter ervoor dat het instrument:",
+  "options": [
+   "de ware hoogte aangeeft.",
+   "lager dan de ware hoogte aangeeft.",
+   "een hogere dan de werkelijke hoogte aangeeft.",
+   "hoger of lager aangeeft, afhankelijk van de neerslag."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-21",
+  "topic": "82.2.3.2.3 Define the terms: 'indicated altitude', 'true altitude', 'pressure altitude', 'density altitude'",
+  "question": "Wat is de dichtheidshoogte?",
+  "options": [
+   "Hoogte in de standaardatmosfeer waarop de dichtheid gelijk is aan de heersende dichtheid.",
+   "Aangeduide hoogte gecorrigeerd voor de temperatuur (ware hoogte).",
+   "Temperatuurhoogte.",
+   "Drukgecorrigeerde hoogte."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-22",
+  "topic": "82.2.5.2.1 Explain the operating principles of an airspeed indicator (ASI)",
+  "question": "Bij de snelheidsmeter komt de statische druk … binnen.",
+  "options": [
+   "Enkel in de behuizing",
+   "Enkel in de capsule",
+   "In zowel de capsule als de behuizing",
+   "In noch de capsule noch de behuizing"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-23",
+  "topic": "82.2.1.1.1 Define the following pressure measurements and describe their relationship: 'static pressure', 'dynamic pressure', 'total pressure'",
+  "question": "De dichtheid varieert:",
+  "options": [
+   "Recht evenredig met druk en omgekeerd evenredig met temperatuur.",
+   "Recht evenredig met temperatuur en omgekeerd evenredig met druk.",
+   "Recht evenredig met temperatuur en druk",
+   "omgekeerd evenredig met temperatuur en druk"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-24",
+  "topic": "82.2.5.2.1 Explain the operating principles of an airspeed indicator (ASI)",
+  "question": "De behuizing van een snelheidsmeter is verbonden met:",
+  "options": [
+   "De statische druk.",
+   "De pitotdruk.",
+   "Zowel statische als pitotdruk",
+   "Vacuum"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-25",
+  "topic": "82.2.5.1.1 Define the terms: 'IAS', 'CAS', 'TAS'",
+  "question": "Voor een constante EAS, op een bepaalde vlieghoogte, resulteert een temperatuurstijging in:",
+  "options": [
+   "een hogere IAS",
+   "een hogere TAS",
+   "een lagere IAS",
+   "een lagere TAS"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-27",
+  "topic": "82.2.3.3.4 Describe the effects of a blockage or leakage on the static pressure line",
+  "question": "Wat zal het resultaat zijn als de statische drukleiding van het instrument tijdens een cruisevlucht losraakt in een cabine onder druk?",
+  "options": [
+   "De hoogtemeter en de snelheidsmeter zullen beiden een lage aanduiding geven.",
+   "De hoogtemeter en snelheidsmeter zullen beiden een hoge aanduiding geven.",
+   "De hoogtemeter geeft laag aan en de luchtsnelheidsindicator geeft hoog aan.",
+   "De hoogtemeter geeft hoog aan en de luchtsnelheidsindicator geeft laag aan."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF11-28",
+  "topic": "82.2.5.2.3 Describe the effects on an ASI of a blockage or leakage in the static or total pressure line",
+  "question": "Wat gebeurt als bij een snelheidsmeter de pitotbuis en de draineeropening geblokkeerd zijn, maar de statische poort is open?",
+  "options": [
+   "De snelheidsmeter gaat naar nul.",
+   "De snelheidsmeter geeft een te hoge snelheid aan.",
+   "De snelheidsmeter geeft een te lage snelheid aan.",
+   "De snelheidsmeter gedraagt zich als een hoogtemeter."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-29",
+  "topic": "82.2.5.2.3 Describe the effects on an ASI of a blockage or leakage in the static or total pressure line",
+  "question": "Als de pitotbuis lekt (en de pitotdrain geblokkeerd is) in een vliegtuig zonder drukcabine, zal de ASI:",
+  "options": [
+   "Te weinig aanduiden",
+   "Te veel aanduiden",
+   "Te veel aanduiden tijdens een klim, te weinig aanduiden tijdens de daling.",
+   "Te weinig aanduiden tijdens een klim, te veel aanduiden tijdens de daling."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-30",
+  "topic": "82.2.5.2.2 Describe the following ASI errors: instrument error, position error, density error",
+  "question": "ASI-fouten ontstaan onder meer door:",
+  "options": [
+   "dichtheid, vertraging, samendrukbaarheid, instrument.",
+   "dichtheid, samendrukbaarheid, blokkades, hysterese.",
+   "dichtheid, manoeuvre, samendrukbaarheid, precessie, instrument.",
+   "dichtheid, druk, temperatuur, instrument, traagheid."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-32",
+  "topic": "82.2.3.1.1 Define the following barometric references: 'QNH', 'QFE', '1013,25'",
+  "question": "De barometrische druk op vliegveldniveau verlaagd tot MSL met behulp van ISA is de:",
+  "options": [
+   "QNE",
+   "QFE",
+   "Regionale QNH",
+   "Vliegveld QNH"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-33",
+  "topic": "82.2.4.1.3 Describe the effects on a VSI of a blockage or leakage on the static pressure line",
+  "question": "Als gevolg van een geblokkeerde statische bron tijdens een snelle klim geeft de VSI het volgende weer:",
+  "options": [
+   "de juiste stijgsnelheid.",
+   "een te hoge stijgsnelheid.",
+   "geen verticale snelheid.",
+   "een waarschuwingsvlag."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-34",
+  "topic": "82.4.1.2.2 Explain the terms 'rigidity', 'precession', 'drift' and 'wander'",
+  "question": "De mate van standvastigheid of rigiditeit van een gyroscoop hangt af van:",
+  "options": [
+   "Alleen de rotormassa",
+   "Alleen de rotorsnelheid",
+   "De rotorsnelheid en de rotormassa",
+   "De krachtbron"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-35",
+  "topic": "82.4.1.2.2 Explain the terms 'rigidity', 'precession', 'drift' and 'wander'",
+  "question": "Een kracht uitgeoefend op de draaiende as van een rotor heeft een uitwerking:",
+  "options": [
+   "90° verder in de draairichting van de rotor.",
+   "90° verder in de richting van de kracht.",
+   "over een hoek gelijk aan 15,04° × sin(breedtegraad).",
+   "in tegengestelde richtingen op het noordelijk en zuidelijk halfrond."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-36",
+  "topic": "82.4.1.1.1 Define a 'gyro'",
+  "question": "Hoeveel van de volgende instrumenten maken gebruik van een gyroscoop?\n- kunstmatige horizon\n- koersaanwijzer\n- bochtaanwijzer\n- aanvalshoekindicator",
+  "options": [
+   "Vier.",
+   "Drie.",
+   "Twee.",
+   "Eén."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-37",
+  "topic": "82.4.2.1.3 Explain the operating principle of a turn-and-bank indicator and a turn coordinator with regard to: orientation of axis, degrees of freedom, drive",
+  "question": "Het werkingsprincipe van de bochtaanwijzer kan het beste worden omschreven als:",
+  "options": [
+   "een ruimtelijke gyroscoop die de kracht van precessie tegen een veer gebruikt om de draaisnelheid van het vliegtuig af te lezen.",
+   "een enkele cardanische gyroscoop waarvan de primaire precessie wordt tegengegaan door een veer die op zijn beurt een tweede precessie produceert die gelijk is aan en tegengesteld is aan de draaisnelheid van het vliegtuig.",
+   "een enkele cardanische gyroscoop waarin een veer, die de primaire precessie tegenwerkt, op zijn beurt een secundaire precessie produceert die gelijk is aan de draaisnelheid van het vliegtuig.",
+   "een verticale gyroscoop waarin een gekalibreerde veer ervoor zorgt dat de kanteling van de gyroscoop evenredig is met de draaisnelheid van het vliegtuig."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-38",
+  "topic": "82.4.4.1.2 Explain the operating principle of a directional gyro with regard to: orientation of axis, degrees of freedom, drive",
+  "question": "De richtingsgyroscoop (directional gyro) houdt zijn rotatie-as uitgelijnd naar:",
+  "options": [
+   "Het geografisch noorden.",
+   "Het magnetisch noorden.",
+   "Een punt op het aardoppervlak.",
+   "Een punt in de ruimte."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-39",
+  "topic": "82.4.4.1.3 Describe the Horzintal Situation Indicator (HSI) with regard to: power supply, indication",
+  "question": "Het doel van de flux valve is:",
+  "options": [
+   "de sterkte van het aardmagnetisch veld meten.",
+   "de richting van het aardmagnetisch veld ten opzichte van het vliegtuig voelen.",
+   "het automatische master-slave-systeem van stroom voorzien.",
+   "de spaken uitlijnen met het magnetisch veld van de aarde om maximale spanning uit de opnemerspoelen te krijgen."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-40",
+  "topic": "82.4.2.1.2 Define 'rate-1 turn', and describe the relation between bank and TAS for a rate-1-turn",
+  "question": "In een bocht met een constante hellingshoek is de draaisnelheid:",
+  "options": [
+   "Onafhankelijk van gewicht en evenredig met TAS.",
+   "Afhankelijk van het gewicht en omgekeerd evenredig met TAS.",
+   "Onafhankelijk van het gewicht en omgekeerd evenredig met TAS.",
+   "Afhankelijk van gewicht en evenredig met TAS."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-41",
+  "topic": "82.4.2.1.4 Describe the indications of a rate-of-turn and balance (slip) indicator during a balanced, slip or skid turn",
+  "question": "Op een bochtaanwijzer (turn and slip indicator) geven de naald naar links en de bal naar rechts het volgende aan:",
+  "options": [
+   "Bocht naar rechts, niet genoeg helling.",
+   "Bocht naar links, te veel helling.",
+   "Bocht naar links, niet genoeg helling.",
+   "Bocht naar rechts, te veel helling."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-42",
+  "topic": "82.4.3.1.4 Describe the limitations of the ADI with regard to extreme flight situations",
+  "question": "Een vliegtuig met een vacuüm gestuurde kunstmatige horizon vertraagt. Wat verwacht je als aanduiding te zien?",
+  "options": [
+   "een klimmende bocht naar links.",
+   "een klimmende bocht naar rechts.",
+   "een dalende bocht naar rechts.",
+   "een dalende bocht naar links."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-43",
+  "topic": "82.6.2.1.2 Describe the different types of SWS used in general aviation aircraft",
+  "question": "De input voor een standaard overtrekwaarschuwingssysteem (stall warning system) is:",
+  "options": [
+   "Aanvalshoek",
+   "Positie lamel / klep",
+   "IAS",
+   "Grondsnelheid"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF11-44",
+  "topic": "82.7.1.1.2 State the information typically displayed on electronic flight displays: primary flight data and navigational data ('basic-T'), engine parameters",
+  "question": "Het Primary Flight Display (PFD) geeft … weer.",
+  "options": [
+   "informatie over de motoren en bijhorende alarmen.",
+   "informatie over weersituatie.",
+   "informatie over de werking van elektrische en hydraulische systemen.",
+   "de vluchtinformatie"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "MR-01",
+  "topic": "81.2.1.2.2 State that the main spar carries the main loads resulting out of the flight",
+  "question": "Welk element van de structuur draagt de belasting van de vleugel?",
+  "options": [
+   "de hoofdligger of spar",
+   "de ribben en de huid",
+   "de stringers of langsliggers",
+   "de vleugelstutten"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-02",
+  "topic": "81.4.1.1.2 Name and identify the components of a landing gear, and describe their functions",
+  "question": "Wat is een torque link?",
+  "options": [
+   "Een verbinding die ongewenst verdraaien van het neuswiel voorkomt, het opgelijnd houdt en trillingen helpt dempen",
+   "Een onderdeel dat alleen bij heel grote vliegtuigen voorkomt en daar de remmen van het hoofdwiel bedient",
+   "Een stang die het neuswiel rechtstreeks met de pedalen verbindt, zodat je op de grond kunt sturen",
+   "Een veer die de schokbreker van het hoofdlandingsgestel na de landing weer naar buiten duwt"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-03",
+  "topic": "81.2.1.1.3 Name and identify typical parts of the wing and tail- and control surfaces",
+  "question": "Wat zijn de vier belangrijkste elementen van de staartsectie van een vliegtuig?",
+  "options": [
+   "Horizontaal stabilo, hoogteroer, kielvlak en richtingsroer",
+   "Horizontaal stabilo, hoogteroer, rolroeren en flaps",
+   "Kielvlak, richtingsroer, rolroeren en vleugelkleppen",
+   "Hoofdligger, ribben, kielvlak en neuswiel"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-04",
+  "topic": "81.5.1.2.2 State which control surfaces initiates rotation around which axis, and how these movements are called ('roll' / 'pitch' / 'yaw')",
+  "question": "Wat gebeurt er met het vliegtuig als je de rolroeren gebruikt?",
+  "options": [
+   "Het rolt rond de langsas en gaat zo in een bocht",
+   "Het draait rond de dwarsas met de neus op of neer",
+   "Het giert rond de topas zonder te hellen",
+   "Het verliest hoogte zonder van richting te veranderen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-05",
+  "topic": "81.6.1.1.2 Explain the concepts of anti-icing and de-icing",
+  "question": "Welke de-icingsystemen bestaan er?",
+  "options": [
+   "Elektrische, chemische (antivries), pneumatische en mechanische systemen",
+   "Elektrische, warmwater-, onderdruk- en magnetische systemen",
+   "Uitsluitend pneumatische systemen met opblaasbare rubberen boots",
+   "Warmwater-, onderdruk-, stoom- en ultrasone systemen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-06",
+  "topic": "81.9.1.2.1 Explain the general operating principle of a 4-stroke piston engine, and explain the cycles intake, compression, power and exhaust",
+  "question": "Gedurende welke van de vier takten wordt arbeid geleverd?",
+  "options": [
+   "De derde takt",
+   "De eerste takt",
+   "De tweede takt",
+   "De vierde takt"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-07",
+  "topic": "81.9.4.1.5 Explain possible consequences of taxiing or standing on the ground with a running engine which is air-cooled",
+  "question": "Waardoor kan een luchtgekoelde motor oververhit raken?",
+  "options": [
+   "Lang klimmen aan lage snelheid, lang taxiën of proefdraaien met de wind van achteren",
+   "Lang klimmen aan hoge snelheid of snel horizontaal vliegen op lage hoogte",
+   "Lang dalen met weinig vermogen en een hoge snelheid door koude lucht",
+   "Kruisvlucht in koude lucht met het mengsel volledig rijk gezet"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-08",
+  "topic": "81.9.9.1.1 Describe the effect on power output of an piston engine taking into consideration: ambient pressure, temperature, density altitude",
+  "question": "Wat gebeurt er met het beschikbare vermogen van een normaal aangezogen motor bij toenemende hoogte?",
+  "options": [
+   "Het neemt af",
+   "Het neemt toe",
+   "Het blijft onveranderd",
+   "Het neemt eerst toe en daarna af"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-09",
+  "topic": "81.9.9.1.3 Explain the requirement for power augmentation (turbocharging) of a piston engine",
+  "question": "Welk type drukvulling is het meest gunstig op hoogte?",
+  "options": [
+   "Altitude boosted",
+   "Normaal aangezogen",
+   "Intercooler boosted",
+   "Ground boosted"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-10",
+  "topic": "81.9.9.1.3 Explain the requirement for power augmentation (turbocharging) of a piston engine",
+  "question": "Bij een motor met turbo is er een duidelijke vertraging tussen het gasgeven en de reactie in vermogen. Hoe noemt men dit verschijnsel?",
+  "options": [
+   "Turbo lag",
+   "Turbo compressiemoment",
+   "Waste gate",
+   "Turbo piekmoment"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-11",
+  "topic": "81.9.9.1.3 Explain the requirement for power augmentation (turbocharging) of a piston engine",
+  "question": "Wat betekent critical altitude?",
+  "options": [
+   "De maximale hoogte waarop een motor nog zijn nominale vermogen kan leveren",
+   "De hoogte waarboven de motor door ijsvorming uitgeschakeld moet worden",
+   "De minimumhoogte waarop je met een turbo mag vliegen zonder overboost",
+   "De hoogte waarop de cilinderkoptemperatuur zijn rode streep bereikt"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-12",
+  "topic": "81.9.4.1.3 Name the cylinder head temperature indication to monitor engine cooling",
+  "question": "Waarom is koeling belangrijk voor vliegtuigmotoren?",
+  "options": [
+   "Ze voorkomt dat motoronderdelen oververhit raken, vervormen of falen",
+   "Ze zorgt ervoor dat de brandstof in de leidingen niet bevriest",
+   "Ze houdt de olie dik genoeg om bij het starten goed te smeren",
+   "Ze is alleen nodig om de motor op de grond snel op te warmen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-13",
+  "topic": "81.9.4.2.2 Describe the differences with liquid cooling system compared to air cooling systems",
+  "question": "Wat is het verschil tussen actieve en passieve koeling van vliegtuigmotoren?",
+  "options": [
+   "Actief gebruikt mechanische middelen zoals ventilatoren of koelvloeistof; passief alleen natuurlijke luchtstroming of straling",
+   "Actief gebruikt alleen de rijwind langs de koelvinnen; passief gebruikt een pomp met koelvloeistof en een radiator",
+   "Actief werkt alleen tijdens de vlucht; passief werkt alleen op de grond bij een stilstaand vliegtuig",
+   "Actief koelt alleen de motorolie; passief koelt de brandstof voordat ze de carburator bereikt"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-14",
+  "topic": "81.9.4.2.2 Describe the differences with liquid cooling system compared to air cooling systems",
+  "question": "Welke vier voordelen hebben luchtgekoelde motoren?",
+  "options": [
+   "Lichter, minder complex, eenvoudiger onderhoud en geen koelvloeistof die kan lekken",
+   "Gelijkmatigere temperatuur, stiller, zuiniger en geen gevaar voor shock cooling",
+   "Betere koeling op de grond, minder olie, meer vermogen en geen koelvinnen nodig",
+   "Sterkere cilinders, geen cowling nodig, minder lawaai en een hoger toerental"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-15",
+  "topic": "81.9.4.1.1 Describe the design features to enhance cylinder air cooling for aeroplanes",
+  "question": "Wat is de rol van de cowling bij luchtgekoelde motoren?",
+  "options": [
+   "Ze leidt de koellucht over de cilinders en koelvinnen en vermindert de luchtweerstand",
+   "Ze houdt de warmte rond de motor vast, zodat de olie sneller op temperatuur komt",
+   "Ze beschermt alleen tegen regen en vuil en heeft geen invloed op de koeling",
+   "Ze filtert de lucht voordat die de carburator en de cilinders bereikt"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-16",
+  "topic": "81.9.5.1 Lubricants: types, characteristics and limitations",
+  "question": "Welke drie soorten smeerolie worden gebruikt?",
+  "options": [
+   "Minerale, semi-synthetische en synthetische olie",
+   "Plantaardige, dierlijke en minerale olie",
+   "Siliconen-, ricinus- en hydraulische olie",
+   "Diesel-, kerosine- en remolie"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-17",
+  "topic": "81.9.7.1.2 Describe the advantages and disadvantages of weak and rich mixtures",
+  "question": "Wat heeft een te arm mengsel tot gevolg?",
+  "options": [
+   "Hoge temperatuur, kans op detonatie, vermogensverlies en terugslag (backfiring)",
+   "Lage werkingstemperatuur, meer vermogen en een hoger brandstofverbruik",
+   "Veel roetafzetting op de bougies en een lagere cilinderkoptemperatuur",
+   "Een hoger toerental en een koelere motor door de overtollige lucht"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-18",
+  "topic": "81.9.3.3.1 Name the meteorological conditions under which carburettor icing may occur",
+  "question": "Welke voorwaarden verhogen de kans op ijsvorming in de carburator?",
+  "options": [
+   "Positieve temperaturen beneden 15 °C, hoge luchtvochtigheid en laag motorvermogen",
+   "Zeer lage temperaturen rond -15 °C, droge lucht en volgas",
+   "Brandstof met een hoog octaangehalte en regen bij hoge temperaturen",
+   "Temperaturen boven 30 °C, lage luchtvochtigheid en kruisvermogen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-19",
+  "topic": "81.9.7.1.1 Define the following terms: mixture, chemically correct ratio, best power, lean (weak) mixture, rich mixture",
+  "question": "Wanneer spreekt men van een arm mengsel?",
+  "options": [
+   "Bij een dosering lager dan 6,7 % (zuurstofoverschot)",
+   "Bij een dosering hoger dan 6,7 % (zuurstofoverschot)",
+   "Bij een dosering lager dan 6,7 % (zuurstoftekort)",
+   "Bij een dosering hoger dan 6,7 % (zuurstoftekort)"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-20",
+  "topic": "81.9.7.1.1 Define the following terms: mixture, chemically correct ratio, best power, lean (weak) mixture, rich mixture",
+  "question": "Wat is een optimale mengselverhouding?",
+  "options": [
+   "15 kg lucht per 1 kg benzine",
+   "15 liter lucht per 1 liter benzine",
+   "1 liter lucht per 15 liter benzine",
+   "1 kg lucht per 15 kg benzine"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-21",
+  "topic": "81.9.3.3.3 Describe the indications for carburettor icing",
+  "question": "Welke symptomen wijzen op ijsvorming in de carburator?",
+  "options": [
+   "Ruw draaien, afnemend toerental, abnormale reactie op de gashendel en stilvallen",
+   "Een stijgend toerental, een hogere olietemperatuur en een rustiger lopende motor",
+   "Een stijgende inlaatdruk, minder trillingen en een lagere brandstofstroom",
+   "Zwarte rook uit de uitlaat, een dalende oliedruk en een hoger toerental"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-22",
+  "topic": "81.7.1.1 System components: design, operation, degraded modes of operation, indications and warnings",
+  "question": "Wat is vapour lock?",
+  "options": [
+   "Benzine verdampt in de toevoerleiding door hitte of lage druk, waardoor dampbellen de toevoer blokkeren",
+   "Water in de tank bevriest bij lage temperaturen en verstopt de brandstoffilter volledig",
+   "De tankontluchting raakt verstopt, waardoor er onderdruk ontstaat in de brandstoftank",
+   "IJs in de venturi van de carburator blokkeert de luchttoevoer naar de cilinders"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-23",
+  "topic": "81.9.8.2.1 Explain the terms 'RPM', 'torque' and 'manifold absolute pressure (MAP)' and their relationships",
+  "question": "Waarvoor staat de afkorting MAP en wat betekent ze?",
+  "options": [
+   "Manifold Absolute Pressure: de absolute druk in het inlaatspruitstuk",
+   "Maximum Allowable Power: het hoogste vermogen dat je mag gebruiken",
+   "Mixture Adjustment Position: de stand van de mengselhendel",
+   "Mean Atmospheric Pressure: de gemiddelde luchtdruk op zeeniveau"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-24",
+  "topic": "81.8.3.1.1 Explain static electricity, and describe the flying conditions where aircraft are most susceptible to build-up of static electricity",
+  "question": "Het risico op statische lading is hoger:",
+  "options": [
+   "bij lage luchtvochtigheid",
+   "bij hoge luchtvochtigheid",
+   "bij mist of motregen",
+   "tijdens natte winterse dagen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-25",
+  "topic": "81.9.2.2.1 Describe the differences of AVGAS and MOGAS with regard to lead and ethanol content",
+  "question": "Welke stelling over avgas 100LL en mogas is juist?",
+  "options": [
+   "Avgas 100LL bevat relatief veel lood en is lichtblauw; mogas bevat weinig of geen lood en is lichtgeel",
+   "Mogas bevat veel lood en is lichtblauw; avgas 100LL bevat weinig lood en is lichtgeel",
+   "Mogas en avgas 100LL bevatten allebei geen lood en zijn allebei lichtblauw",
+   "Avgas 100LL bevat geen lood en is groen; mogas bevat veel lood en is rood"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-26",
+  "topic": "81.9.7.1 Definition, characteristic mixtures, control instruments, associated control levers and indications",
+  "question": "Welke kleur heeft de mengselregelaar (mixture control)?",
+  "options": [
+   "Rood",
+   "Groen",
+   "Blauw",
+   "Zwart"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-27",
+  "topic": "81.9.6.1 Design, operation, degraded modes of operation",
+  "question": "Een bougie wordt 'heet' genoemd als ze:",
+  "options": [
+   "een betere warmte-isolator is, die meer warmte in de punt van de bougie vasthoudt",
+   "meer warmte uit de punt kan afvoeren, zodat de temperatuur van de punt daalt",
+   "een grotere elektrodenafstand heeft, zodat ze een sterkere vonk geeft",
+   "door de magneto een hogere spanning krijgt dan een gewone bougie"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-28",
+  "topic": "81.9.6.1.3 Describe the purpose and function of the 'magneto check'",
+  "question": "Wat gebeurt er met het toerental van de motor wanneer je bij de magnetotest een magneto uitschakelt?",
+  "options": [
+   "Het toerental daalt licht, met ongeveer 150 RPM",
+   "Het toerental stijgt door de kleinere weerstand",
+   "Er is geen verschil, want de andere magneto werkt nog",
+   "De motor valt meteen volledig stil"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-29",
+  "topic": "81.9.6.1.2 Explain why piston engines are equipped with two electrically independent ignition systems",
+  "question": "Met hoeveel magneto's en met hoeveel bougies is een benzinemotor met vier cilinders uitgerust?",
+  "options": [
+   "2 magneto's en 8 bougies",
+   "1 magneto en 4 bougies",
+   "4 magneto's en 4 bougies",
+   "2 magneto's en 4 bougies"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-30",
+  "topic": "81.9.6.1.1 Describe the working principle of a magneto-ignition system",
+  "question": "Welke stelling over een magneto is juist?",
+  "options": [
+   "Het is een elektromechanisch onderdeel dat door de krukas van de motor aangedreven wordt",
+   "Het is een elektronische module die zijn stroom volledig uit de boordbatterij haalt",
+   "Het is een bobine die alleen werkt zolang de alternator stroom levert",
+   "Het is een magneetschakelaar die de startmotor met de batterij verbindt"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-31",
+  "topic": "81.8.1.1.1 Explain the term 'direct current' (DC), and state that current can only flow in a closed circuit",
+  "question": "Een elektrische stroom die altijd in één richting stroomt (van positief naar negatief) met een constante sterkte noemt men:",
+  "options": [
+   "gelijkstroom",
+   "wisselstroom",
+   "de spanning",
+   "het vermogen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-32",
+  "topic": "81.8.5.1.1 Explain the working principle of a fuse and a circuit breaker",
+  "question": "Wat is het verschil tussen een smeltzekering (fuse) en een stroomonderbreker (circuit breaker)?",
+  "options": [
+   "Een smeltzekering werkt eenmalig; een stroomonderbreker kun je opnieuw inschakelen",
+   "Een stroomonderbreker werkt eenmalig; een smeltzekering kun je opnieuw inschakelen",
+   "Een smeltzekering beschermt tegen te lage spanning; een stroomonderbreker tegen te hoge",
+   "Er is geen verschil: beide moeten na het aanspreken altijd vervangen worden"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy",
+  "fixed": true
+ },
+ {
+  "id": "MR-33",
+  "topic": "81.8.4.1.1 Describe the basic working principle of a simple DC generator or DC alternator",
+  "question": "Wat is een gelijkrichter?",
+  "options": [
+   "Een onderdeel dat wisselstroom omzet naar gelijkstroom",
+   "Een onderdeel dat gelijkstroom omzet naar wisselstroom",
+   "Een schakelaar die de batterijspanning constant houdt",
+   "Een zekering die stroompieken in het boordnet tegenhoudt"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-34",
+  "topic": "81.9.2.1.3 Identify the conditions and power settings leading to 'detonation' for petrol engines",
+  "question": "Welke combinatie bevat drie mogelijke oorzaken van detonatie?",
+  "options": [
+   "Hoge cilinderkoptemperatuur, slechte benzinekwaliteit en een overbelaste motor bij laag toerental",
+   "Lage cilinderkoptemperatuur, brandstof met een hoog octaangetal en een rijk mengsel",
+   "Een rijk mengsel, carburatorverwarming en een lage inlaatdruk bij stationair toerental",
+   "Een koude motor, een nieuwe oliefilter en een lage buitenluchttemperatuur"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-35",
+  "topic": "81.9.8.1.1 State the advantages, and describe the operating principle of a constant-speed propeller system",
+  "question": "De geometrische spoed van een propeller is:",
+  "options": [
+   "de theoretische afstand die de propeller in één omwenteling naar voren zou afleggen",
+   "de afstand die de propeller in één omwenteling werkelijk naar voren aflegt",
+   "de hoek tussen de koorde van het blad en het rotatievlak van de propeller",
+   "het verschil tussen de theoretische en de werkelijke afstand per omwenteling"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-36",
+  "topic": "81.9.8.1.1 State the advantages, and describe the operating principle of a constant-speed propeller system",
+  "question": "Welke spoed (pitch) gebruikt een constant-speed-propeller aan hoge snelheid?",
+  "options": [
+   "Een grote instelhoek (grove spoed)",
+   "Een kleine instelhoek (fijne spoed)",
+   "Een instelhoek van nul graden",
+   "Een negatieve instelhoek (reverse)"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-37",
+  "topic": "81.9.8.1.1 State the advantages, and describe the operating principle of a constant-speed propeller system",
+  "question": "Je vliegt met een constant-speed-propeller en brengt de neus omhoog zonder het vermogen aan te passen. Wat gebeurt er?",
+  "options": [
+   "Het vliegtuig klimt, de snelheid neemt af en de bladhoek van de propeller verkleint",
+   "Het vliegtuig klimt, de snelheid neemt af en het toerental loopt duidelijk op",
+   "Het vliegtuig klimt, de snelheid neemt af en de bladhoek van de propeller vergroot",
+   "Het vliegtuig klimt, de snelheid neemt toe en het toerental daalt duidelijk"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-38",
+  "topic": "82.6.1.1.2 State how operational limits are displayed",
+  "question": "Wat betekent een groene sector op een motorinstrument?",
+  "options": [
+   "Het veilige en normale werkingsbereik van die parameter",
+   "Een waarschuwingsbereik dat je maar kort mag gebruiken",
+   "Een grenswaarde die je nooit mag overschrijden",
+   "Het bereik dat je alleen bij de start mag gebruiken"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-39",
+  "topic": "82.2.4.1.2 Explain the operating principles of a VSI",
+  "question": "Waar heerst er bij het stijgen de hoogste druk: in de capsule of in de instrumentendoos van de vario?",
+  "options": [
+   "In de instrumentendoos",
+   "In de capsule van de vario",
+   "In beide is de druk gelijk",
+   "Afhankelijk van de temperatuur"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy",
+  "fixed": true
+ },
+ {
+  "id": "MR-40",
+  "topic": "82.2.3.3.3 Describe meteorological conditions that lead to a higher/lower indicated altitude, compared to the true altitude/FL, with regard to QNH and temperature deviation from ISA",
+  "question": "Je vliegt van een hogedrukgebied naar een lagedrukgebied zonder je hoogtemeter bij te stellen en houdt dezelfde aangeduide hoogte. Wat doet je werkelijke hoogte?",
+  "options": [
+   "Ze neemt af",
+   "Ze stijgt",
+   "Ze blijft onveranderd",
+   "Dat hangt af van de temperatuur"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-41",
+  "topic": "82.2.4.1.2 Explain the operating principles of a VSI",
+  "question": "Wat doet de VSI?",
+  "options": [
+   "Hij meet de snelheid van stijgen en dalen",
+   "Hij toont de actuele luchtdruk in hPa",
+   "Hij geeft de horizontale snelheid weer",
+   "Hij meet de temperatuur in de cockpit"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-42",
+  "topic": "81.9.8.1.1 State the advantages, and describe the operating principle of a constant-speed propeller system",
+  "question": "Wat is de primaire functie van een CSU?",
+  "options": [
+   "Het handhaven van een constant motortoerental (RPM)",
+   "Het regelen van de luchtsnelheid van het vliegtuig",
+   "Het verhogen van het vermogen van de motor",
+   "Het controleren van de olietemperatuur"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-43",
+  "topic": "81.9.8.1.1 State the advantages, and describe the operating principle of a constant-speed propeller system",
+  "question": "Wat gebeurt er als de belasting op de motor toeneemt, bijvoorbeeld tijdens een klim?",
+  "options": [
+   "De CSU verkleint de bladhoek",
+   "De CSU vergroot de bladhoek",
+   "De CSU verlaagt het toerental van de motor",
+   "De CSU schakelt automatisch uit"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-44",
+  "topic": "81.9.8.2.2 Describe the propeller controls: power lever (black) and prop lever (blue)",
+  "question": "Welke kleur heeft de hendel die het toerental van de propeller regelt?",
+  "options": [
+   "Blauw",
+   "Zwart",
+   "Rood",
+   "Groen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-45",
+  "topic": "82.2.3.2.2 Define the terms 'height', 'altitude' and 'pressure altitude (flight level)'",
+  "question": "Wat wijst de hoogtemeter aan als hij op QNH ingesteld is?",
+  "options": [
+   "Altitude: de hoogte boven gemiddeld zeeniveau",
+   "Height: de hoogte boven het vliegveld",
+   "Elevation: de hoogte van het terrein onder je",
+   "Pressure altitude: de hoogte boven 1013,25 hPa"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-46",
+  "topic": "82.2.3.2.2 Define the terms 'height', 'altitude' and 'pressure altitude (flight level)'",
+  "question": "Wat verstaat men onder een flight level (FL)?",
+  "options": [
+   "Een hoogte gebaseerd op de standaarddruk van 1013,25 hPa",
+   "Een hoogte boven het vliegveld, gebaseerd op de QFE",
+   "Een hoogte boven zeeniveau, gebaseerd op de QNH",
+   "De ware hoogte boven het terrein, gemeten met radar"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-47",
+  "topic": "82.4.2.1.2 Define 'rate-1 turn', and describe the relation between bank and TAS for a rate-1-turn",
+  "question": "Hoe noemt men een standaardbocht, een bocht van 360 graden in 2 minuten, nog?",
+  "options": [
+   "Een rate one turn",
+   "Een rate two turn",
+   "Een steile bocht (steep turn)",
+   "Een gecoördineerde bocht"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-48",
+  "topic": "82.2.1.1.1 Define the following pressure measurements and describe their relationship: 'static pressure', 'dynamic pressure', 'total pressure'",
+  "question": "Wat gebeurt er met de luchtdichtheid naarmate de hoogte toeneemt?",
+  "options": [
+   "De luchtdichtheid neemt af",
+   "De luchtdichtheid neemt toe",
+   "De luchtdichtheid blijft gelijk",
+   "De luchtdichtheid schommelt willekeurig"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-49",
+  "topic": "82.2.5.1.4 Explain the relevance of IAS with regard to speed limitations (stall speed, VNE), and how they change with environmental factors (e.g. altitude, airfield elevation, temperature)",
+  "question": "Waarom blijft de overtreksnelheid in IAS gelijk, ongeacht de hoogte?",
+  "options": [
+   "Omdat de benodigde lift in verhouding blijft tot de dynamische druk, ongeacht de hoogte",
+   "Omdat de luchtdichtheid op geen enkele manier invloed heeft op de overtrek",
+   "Omdat de snelheidsmeter automatisch corrigeert voor de luchtdichtheid",
+   "Omdat bij een overtrek alleen de TAS verandert, maar nooit de IAS"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-50",
+  "topic": "82.3.1.2.2 Explain why a magnetic compass becomes unusable close to Earth's magnetic poles",
+  "question": "Waarom is het magnetisch kompas niet bruikbaar in de poolstreken?",
+  "options": [
+   "Omdat de veldlijnen daar bijna verticaal lopen en de naald naar beneden getrokken wordt",
+   "Omdat de veldlijnen daar volledig horizontaal lopen",
+   "Omdat de deviatie daar te groot is door nabijgelegen magnetische velden",
+   "Omdat de kompasvloeistof daar bevriest door de lage temperaturen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-51",
+  "topic": "82.3.2.1.3 Define 'deviation (DEV)' and 'compass north (CN)'",
+  "question": "Wat geeft de deviatie van het kompas weer?",
+  "options": [
+   "Het effect van magnetische velden in het vliegtuig zelf op het kompas",
+   "Het verschil tussen het ware en het magnetische noorden",
+   "Het verschil tussen magnetisch noorden en kompasrichting door de wind",
+   "De hoek tussen de magnetische veldlijnen en het horizontale vlak"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-52",
+  "topic": "82.3.2.2.3 Describe the indications when accelerating/decerating on east or west headings",
+  "question": "Welke fout treedt op bij versnellen op een oostelijke of westelijke koers?",
+  "options": [
+   "Een schijnbare bocht naar het noorden of het zuiden",
+   "Een tijdelijke aanwijzing van het ware noorden",
+   "Het tijdelijk verdwijnen van de deviatie",
+   "Het blijven staan op de vorige koers"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-53",
+  "topic": "82.3.1.1.2 Define the following terms: 'magnetic variation (VAR)', 'magnetic dip (inclination)'",
+  "question": "Hoe wordt variatie gedefinieerd?",
+  "options": [
+   "De hoek tussen het magnetische noorden en het ware noorden",
+   "Het schommelen van de kompasroos door turbulentie",
+   "Het verschil tussen de kompasstand en de baanrichting",
+   "De afwijking van het kompas door het vliegtuig zelf"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-54",
+  "topic": "82.3.2.1 Design, operation, data processing, accuracy and deviation",
+  "question": "Wat is de oorzaak van oscillatie van het magnetisch kompas?",
+  "options": [
+   "Turbulentie waardoor de kompasroos gaat schommelen",
+   "Magnetische velden van toestellen in de cockpit",
+   "Versnellen en vertragen op een oost- of westkoers",
+   "Het verschil tussen het ware en het magnetische noorden"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-55",
+  "topic": "82.3.2.1.4 Explain the use of deviation tables for correct gyro settings with given examples",
+  "question": "Waarvoor gebruik je een compass correction card?",
+  "options": [
+   "Om de koersafwijkingen door deviatie te corrigeren",
+   "Om de koersafwijkingen door variatie te corrigeren",
+   "Om de magnetische dip te compenseren",
+   "Om de acceleratiefout op oostkoers te berekenen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-56",
+  "topic": "82.3.2.2.2 Describe the 'turning error' and determine required indication the roll out on a desired heading",
+  "question": "Welke fout ontstaat bij het inzetten van een bocht vanuit een noordelijke koers?",
+  "options": [
+   "Het kompas toont eerst een bocht in de tegengestelde richting",
+   "Het kompas wijst tijdelijk naar het ware noorden",
+   "Het kompas toont de juiste richting, maar draait te ver door",
+   "Het kompas reageert pas na het uitrollen van de bocht"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
+ },
+ {
+  "id": "MR-57",
+  "topic": "82.3.2.1 Design, operation, data processing, accuracy and deviation",
+  "question": "Wat moet je vóór het opstijgen met het magnetisch kompas controleren?",
+  "options": [
+   "Of de kompasroos vrij ronddraait en juist reageert bij bochten tijdens het taxiën",
+   "Of de variatie op de kompaskaart correct berekend is",
+   "Of de deviatie op alle koersen permanent nul is",
+   "Of het kompas bij stilstand naar het ware noorden wijst"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Marc Romy"
  }
 ]

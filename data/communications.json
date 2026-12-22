@@ -856,5 +856,374 @@
   ],
   "correct": 0,
   "images": []
+ },
+ {
+  "id": "FF05-01",
+  "topic": "40.1.6.1.5 List  factors which reduce the effective range and quality of VHF radio transmissions (e.g. tranmission power, altitude, thunderstorms etc.)",
+  "question": "U vliegt op 2000 ft boven Tielt en wilt de ATIS van ELLX (terreinhoogte ongeveer 1230 ft) beluisteren. ELLX ligt op 125 NM, de atmosfeer is \"normaal\" (zonder inversie) en de zender heeft een hoog vermogen. Zal het heel waarschijnlijk lukken?",
+  "options": [
+   "neen",
+   "ja",
+   "dat kan ik onmogelijk weten, ik kan het enkel proberen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-03",
+  "topic": "40.1.2.9.1 Explain how to test radio transmission and reception",
+  "question": "U roept een grondstation op en krijgt als antwoord: “station calling: no modulation”: Wat betekent dat en wat zal u dus doen?",
+  "options": [
+   "de verkeersleider kan niet direct antwoorden, u wacht dus en herhaalt uw oproep na een minuut.",
+   "uw radio zendt uit, maar wat u zegt komt niet over. U probeert op een andere frequentie van hetzelfde organisme.",
+   "uw radio zendt uit, maar wat u zegt komt niet over. U probeert met een andere microfoon.",
+   "de verkeersleider begrijpt u niet wegens een slechte transmissie. U herhaalt uw bericht 2 keer, traag sprekend, en voorafgegaan door “words twice”."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-04",
+  "topic": "40.1.2.5.2 Recognise, describe and use the correct standard phraseology for each phase of a VFR flight: before taxi,  taxi,  departure,  en route, circuit, final, landing, after landing",
+  "question": "U stijgt met de OO-VMX op in EBKT met bestemming EBSP. Bij het verlaten van het circuit schakelt u over naar Brussels Information; na het inchecken en het vermelden van uw planning vraagt men uw exacte positie. U antwoordt:",
+  "options": [
+   "one zero miles east of Wevelgem, 1 thousand 7 hundred feet, OMX.",
+   "ten miles out, 1-7-double O feet, OMX.",
+   "overhead Otegem, 1-7-0-0 feet, OMX.",
+   "abeam E-17, 1 decimal 7-0-0 feet, OMX."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-05",
+  "topic": "40.1.2.8.1 Describe the procedure for transfer of communication: by ground station, or by aircraft",
+  "question": "Wat betekent “stand-by on tower 126.450”?",
+  "options": [
+   "blijf op frequentie 126.450.",
+   "ga naar 126.450 en wacht tot men u oproept.",
+   "taxi tot aan de toren, wacht daar en roep op op 126.450.",
+   "blijf op de huidige frequentie tot men u beveelt over te schakelen naar 126.450"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-07",
+  "topic": "40.1.2.10.2 Describe the requirement to read back other data such as runway, secondary surveillance radar (SSR) codes, etc.",
+  "question": "U krijgt van APP een lange reeks gegevens en orders om uw bestemming te bereiken en er te landen. Volgende zaken moeten herhaald worden (read back):",
+  "options": [
+   "QNH, radar vector, zichtbaarheid, squawk, speed",
+   "RWY in use, wind on final, hoogte op downwind, QNH",
+   "QNH, cloud base, uw plaats in downwind (sequence), RWY in use",
+   "RWY in use, squawk, heading, hoogte, verplichte melding over point N, QNH."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-08",
+  "topic": "40.1.2.5.4 State how to make use of radio phraseology to correct errors",
+  "question": "Tijdens het rapporteren van uw positie t.o.v. een VOR vergist u zich in een aantal cijfers; om dit te corrigeren gebruikt u de term (en daarna de juiste cijfers):",
+  "options": [
+   "sorry,…",
+   "I say again,…",
+   "sorry, I repeat:…",
+   "correction,…",
+   "negative, I correct:…."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-09",
+  "topic": "40.1.2.5.2 Recognise, describe and use the correct standard phraseology for each phase of a VFR flight: before taxi,  taxi,  departure,  en route, circuit, final, landing, after landing",
+  "question": "AFIS heeft u bij nadering gezegd \"runway 07 in use, QNH 1012, report overhead\". U komt overhead en ziet op het signalenveld dat runway 25 in gebruik is. Wat is uw reactie?",
+  "options": [
+   "u zegt \"OMX overhead\" en begeeft zich naar downwind 07 (er werd immers gezegd dat deze RWY in gebruik is)",
+   "u zegt \"OMX overhead\" en begeeft zich naar downwind 25 (de signal square toont immers dat deze RWY in gebruik is)",
+   "u draait naar downwind 25 en zegt \"OMX overhead, and by the way: you'd better check the signal square or tell me the right runway in use; should I proceed for RWY 07 or 25 or orbit overhead and wait for further instructions?\"",
+   "u zegt \"OMX overhead, confirm 07 in use, signal square is showing 25\""
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-10",
+  "topic": "40.1.3.2.1 List the sources (VOLMET and ATIS units) of weather information available for aircraft in flight",
+  "question": "Het weer van een belangrijke luchthaven, bv. EBBR, kan langs de radio verkregen worden via (het is niet de bedoeling er te landen):",
+  "options": [
+   "VOLMET, FIC, AFIS",
+   "VOLMET, FIC, ATIS",
+   "AFIS, FIC, ATIS",
+   "AFIS ARR of AFIS DEP naargelang het geval",
+   "delivery of APP naargelang het geval"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-11",
+  "topic": "40.1.2.5.2 Recognise, describe and use the correct standard phraseology for each phase of a VFR flight: before taxi,  taxi,  departure,  en route, circuit, final, landing, after landing",
+  "question": "U staat met de VMY in Hilversum (uncontrolled) aan de threshold, uw laatste checks zijn uitgevoerd en u wilt dus vertrekken. Wat doet u?",
+  "options": [
+   "u zegt “OO-VMY, request take-off” en wacht op toestemming.",
+   "u zegt “OO-VMY, request departure” en wacht op toestemming.",
+   "u zegt “OO-VMY, ready for departure”, kijkt naar final en naar de baan en vertrekt.",
+   "u zegt “OO-VMY, ready for departure”, draait de baan op en wacht op toestemming."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-12",
+  "topic": "40.1.2.2.1 Describe the method of transmission of numbers: pronunciation, single digits, whole hundreds and whole thousands",
+  "question": "Een FIC vraagt bij het inchecken op de frequentie uw positie in “lat & long”. Op uw GPS leest u 51°20’N04°51’E. U zegt:",
+  "options": [
+   "5-1-degrees-2-0-minutes-north-0-4-degrees-5-1-minutes-east.",
+   "5-1-degrees-2-0-minutes-november-0-4-degrees-5-1-minutes-echo.",
+   "fifty-one-twenty-north-0-4-fifty-one east.",
+   "5-1-2-0 north-0-4-5-1-east."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-13",
+  "topic": "40.1.2.5.2 Recognise, describe and use the correct standard phraseology for each phase of a VFR flight: before taxi,  taxi,  departure,  en route, circuit, final, landing, after landing",
+  "question": "TWR gaf u een “O-BU, cleared for take-off”. U geeft vol gas en begint te rollen. Zonder toestemming komt een voertuig ineens de RWY opgereden; hoe zal TWR u vragen uw take-off af te breken?",
+  "options": [
+   "“O-BU, stop immediately, I say again......”",
+   "“O-BU, stop, stop, stop”",
+   "“O-BU, cancel take-off, I say again......”",
+   "“O-BU, stop take-off now, I say again......”",
+   "“O-BU, abort take-off, I say again.....”"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-14",
+  "topic": "40.1.1.4.2 Name the correct priority of radio messages",
+  "question": "Voorrangsregels in de radiogesprekken. U weet bv. dat noodberichten de hoogste prioriteit hebben. Op welke prioriteit staan radiogesprekken tussen een vliegtuig en een APPROACH?",
+  "options": [
+   "tweede.",
+   "derde.",
+   "vierde.",
+   "vijfde."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-15",
+  "topic": "40.1.5.1.2 State the wording used with distress messages ('MAYDAY')",
+  "question": "Uw motor begeeft het definitief op een hoogte van 10 000 ft. Hoe meldt u deze nood-toestand op de radio?",
+  "options": [
+   "\"mayday\" + nodige uitleg",
+   "\"pan pan pan\" + nodige uitleg",
+   "\"emergency\" + nodige uitleg",
+   "\"mayday mayday mayday\" + nodige uitleg"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-16",
+  "topic": "40.1.2.5.3 State how to affirm or negate questions correctly",
+  "question": "Reeds twee organismen meldden u dat uw transponder niet werkt. Bij het inchecken vraagt het derde “are you transponder equipped?” U antwoordt:",
+  "options": [
+   "no",
+   "affirmative, but it doesn’t work",
+   "correct, but unable",
+   "negative transponder"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-17",
+  "topic": "40.1.2.2.3 State how to transmit altitudes, flight levels and heights correctly",
+  "question": "ATC vraagt uw exacte hoogte. Die bedraagt 15 600 ft. U antwoordt:",
+  "options": [
+   "fifteen thousand six hundred foot",
+   "one five thousand six zero zero feet",
+   "one five thousand six hundred feet",
+   "one five six zero zero feet"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-18",
+  "topic": "40.1.2.5.1 Define the meaning of standard words and phrases",
+  "question": "OOSTENDE APPROACH zegt \"OMC look out for opposite traffic 1 o'clock higher\", en terwijl u het luchtruim afspeurt volgt \"OMC, disregard\". Dit betekent:",
+  "options": [
+   "dat u de vorige melding als onbestaand mag beschouwen.",
+   "dat u extra goed moet uitkijken, de situatie kan echt gevaarlijk worden.",
+   "dat u verplicht moet melden wanneer u het andere verkeer ziet.",
+   "dat u zelf verantwoordelijk bent voor de separatie met het andere verkeer."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-19",
+  "topic": "40.1.2.7.1 Describe the composition and transmission of an aircraft call sign",
+  "question": "De roepnaam (callsign) van een vliegtuig mag worden gewijzigd",
+  "options": [
+   "nooit",
+   "door de piloot, als er op dezelfde frequentie een er op lijkende roepnaam bestaat",
+   "door de verkeersleider",
+   "door beide partijen, als één van hen vindt dat het gemakkelijker is."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF05-20",
+  "topic": "40.1.2.5.6 Describe the procedure for 'blind transmissions'",
+  "question": "U bent er na een paar oproepen van overtuigd dat het ontvangstgedeelte van uw radio niet meer werkt. Vanaf dan zal u elk bericht als volgt versturen:",
+  "options": [
+   "voorafgegaan van de uitdrukking “transmitting blind due to receiver failure”",
+   "twee maal",
+   "met vermelding van het vermoedelijke tijdstip van volgende uitzending.",
+   "a, b en c zijn verplicht."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF05-22",
+  "topic": "40.1.1.2.1 Define commonly used ATS abbreviations: flight conditions, airspace, services, time, VFR-related terms",
+  "question": "U landt op een vrij klein vliegveld en alvorens de verbinding te verbreken zegt de vrouw aan de radio: \"report at the ARO\". Wat betekent ARO?",
+  "options": [
+   "Air Reporting Organism.",
+   "Air Traffic Services Reporting Office.",
+   "Aerial Requesting Organisation.",
+   "ATC Reporting for Operations"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-23",
+  "topic": "40.1.2.5.1 Define the meaning of standard words and phrases",
+  "question": "\"Reset 1023\" betekent dat u moet:",
+  "options": [
+   "op uw transponder mode A/1023 herselecteren",
+   "uw hoogtemeter op 1023 instellen",
+   "de frequentie 102.3(00) selecteren",
+   "uw hoogtemeter op 1023 herselecteren"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-24",
+  "topic": "40.1.2.5.2 Recognise, describe and use the correct standard phraseology for each phase of a VFR flight: before taxi,  taxi,  departure,  en route, circuit, final, landing, after landing",
+  "question": "U stijgt op in EBTX op RWY 26, op 500ft AGL draait u 90° naar links en klimt naar downwind voor een touch and go. Een bezoeker checkt in, krijgt van THEUX RADIO de nodige landing information (o.a. “one aircraft in the circuit”), en vraagt u uw positie. U antwoordt:",
+  "options": [
+   "crosswind, climbing passing 800 feet",
+   "between Oneux and Sassor 800 feet",
+   "south of Oneux 800 feet",
+   "proceeding to beginning of downwind"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-25",
+  "topic": "40.1.2.10.3 Give examples of how to correctly read back ATC instructions",
+  "question": "ATC zegt u “PMX turn right 300”. U antwoordt:",
+  "options": [
+   "Roger, PMX",
+   "PMX, wilco",
+   "right 300, PMX",
+   "PMX: 300, wilco",
+   "niets, u draait en ze zullen dat wel opmerken."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-27",
+  "topic": "40.1.2.10.5 State in which cases leaving frequency has to be approved or reported",
+  "question": "U verlaat URSEL RADIO om uit te luisteren op BRUSSELS INFORMATION terwijl u wat gaat oefenen boven het Meetjesland. De correcte uitdrukking is:",
+  "options": [
+   "request to leave your frequency for Brussels Information.",
+   "leaving your frequency to contact Brussels Information.",
+   "leaving your frequency to monitor Brussels Information.",
+   "request to leave your frequency, standing-by on Brussels Information."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-28",
+  "topic": "40.1.2.5.2 Recognise, describe and use the correct standard phraseology for each phase of a VFR flight: before taxi,  taxi,  departure,  en route, circuit, final, landing, after landing",
+  "question": "Op de gegevens van EBBR, waar u straks zult vertrekken voor een VFR-navigatie op 4000 ft, blijkt dat volgende ATS-diensten bestaan: ATIS departure, ATIS arrival, departure, arrival, radar, final, tower, ground, delivery. De TMA begint op 1500 ft. U wilt uiteraard zoveel mogelijk anticiperen op wat zal gebeuren en dus de volgorde vastleggen van de op te roepen diensten en hun frequentie. Wat is de correcte te verwachten volgorde?",
+  "options": [
+   "ATIS departure, ground, tower, delivery, departure.",
+   "ground, delivery, tower, departure.",
+   "ATIS departure, delivery, ground, tower, departure.",
+   "delivery, ground, tower, departure."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-29",
+  "topic": "40.1.3.2.3 Explain the terms 'ATIS' and 'VOLMET' and their relevant content",
+  "question": "Een ATIS kan je beluisteren op:",
+  "options": [
+   "het audiokanaal van sommige VOR en ILS.",
+   "een specifieke ATIS-frequentie.",
+   "een specifieke frequentie én het audiokanaal van sommige VOR en ILS",
+   "een specifieke frequentie én het audiokanaal van sommige VOR."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF05-30",
+  "topic": "40.1.2.5.2 Recognise, describe and use the correct standard phraseology for each phase of a VFR flight: before taxi,  taxi,  departure,  en route, circuit, final, landing, after landing",
+  "question": "Geheel volgens FPL (route o.a. KOK COA) en vooraf ontvangen instructies van EBOS APP komt u boven KOK. U zegt:",
+  "options": [
+   "O-MX overhead K-O-K at 12, estimating COA at 42.",
+   "O-MX overhead Koksy 3500 ft at 12.",
+   "O-MX overhead Koksy 3500 ft at 12, estimating Costa at 42.",
+   "O-MX overhead K-O-K, as filed."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
  }
 ]
