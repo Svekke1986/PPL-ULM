@@ -519,12 +519,22 @@ window.G3X = window.G3X || {};
       case 'CHK': {
         const c = a.checklist; const groups = AV.CHECKLISTS; const g = groups[c.group];
         const doneKey = i => c.group + ':' + i;
-        const allDone = g.items.every((_, i) => c.done[doneKey(i)]);
-        h = head('Checklist — ' + g.name, `${g.items.filter((_, i) => c.done[doneKey(i)]).length}/${g.items.length}`) + `<div class="chk-wrap"><div class="chk-groups">${groups.map((gr, i) => `<button class="item ${i === c.group ? 'on' : ''} ${gr.name.startsWith('EMERG') ? 'emerg' : ''}" data-g="${i}">${esc(gr.name)}</button>`).join('')}</div><div class="page-body chk-items">${g.items.map((it, i) => `<button class="row chk ${c.done[doneKey(i)] ? 'done' : ''}" data-i="${i}"><span class="box">${c.done[doneKey(i)] ? '✓' : ''}</span><span>${esc(it)}</span></button>`).join('')}${allDone ? '<div class="chk-complete">Checklist complete ✓</div>' : ''}<div class="btns"><button class="pbtn resetchk">Reset Checklist</button><button class="pbtn nextchk">Next Checklist</button></div></div></div>`;
+        const isDone = i => !!c.done[doneKey(i)];
+        const checks = g.ref ? [] : g.items.map((it, i) => i).filter(i => g.items[i].c); // opmerkingen en naslag zijn niet aan te vinken
+        const complete = () => checks.length > 0 && checks.every(i => isDone(i) || g.items[i].o); // optionele punten tellen niet mee
+        const cells = it => `<span class="chk-c">${esc(it.c)}</span><span class="chk-r">${esc(it.r)}</span>`;
+        const row = (it, i) => it.n ? `<div class="chk-note ${it.m ? 'mem' : ''}">${esc(it.n)}</div>`
+          : g.ref ? `<div class="row chk-ref">${cells(it)}</div>`
+          : `<button class="row chk ${it.m ? 'mem' : ''} ${it.o ? 'opt' : ''} ${isDone(i) ? 'done' : ''}" data-i="${i}"><span class="box">${isDone(i) ? '✓' : ''}</span>${cells(it)}</button>`;
+        const scroll = ['.chk-groups', '.chk-items'].map(q => P.querySelector(q)?.scrollTop || 0);
+        const sameGroup = P.querySelector('.chk-items')?.dataset.group === String(c.group);
+        h = head('Checklist — ' + g.name, checks.length ? `${checks.filter(isDone).length}/${checks.length}` : '') + `<div class="chk-wrap"><div class="chk-groups">${groups.map((gr, i) => `<button class="item ${i === c.group ? 'on' : ''} ${gr.name.startsWith('EMERG') ? 'emerg' : ''}" data-g="${i}">${esc(gr.name)}</button>`).join('')}</div><div class="page-body chk-items" data-group="${c.group}">${g.items.map(row).join('')}${complete() ? '<div class="chk-complete">Checklist complete ✓</div>' : ''}<div class="btns">${checks.length ? '<button class="pbtn resetchk">Reset Checklist</button>' : ''}<button class="pbtn nextchk">Next Checklist</button></div><p class="muted">${g.extra ? '' : `OO-KWO, update ${G3X.CHECKLIST_REV}. `}AFM always takes precedence. Training use only.</p></div></div>`;
         P.innerHTML = h;
+        P.querySelector('.chk-groups').scrollTop = scroll[0]; if (sameGroup) P.querySelector('.chk-items').scrollTop = scroll[1];
+        else { const gl = P.querySelector('.chk-groups'), on = gl.querySelector('[data-g="' + c.group + '"]'); if (on.offsetTop < gl.scrollTop || on.offsetTop + on.offsetHeight > gl.scrollTop + gl.clientHeight) gl.scrollTop = on.offsetTop - gl.clientHeight / 2; }
         P.querySelectorAll('[data-g]').forEach(b => { b.onclick = () => { c.group = +b.dataset.g; UI.pageBuilt = null; }; });
-        P.querySelectorAll('.chk').forEach(b => { b.onclick = () => { const k = doneKey(+b.dataset.i); c.done[k] = !c.done[k]; bus.emit('chk', { group: g.name, item: +b.dataset.i, done: c.done[k] }); if (g.items.every((_, i) => c.done[doneKey(i)])) bus.emit('chkdone', g.name); UI.pageBuilt = null; }; });
-        P.querySelector('.resetchk').onclick = () => { g.items.forEach((_, i) => delete c.done[doneKey(i)]); UI.pageBuilt = null; };
+        P.querySelectorAll('.chk').forEach(b => { b.onclick = () => { const k = doneKey(+b.dataset.i); c.done[k] = !c.done[k]; bus.emit('chk', { group: g.name, item: +b.dataset.i, done: c.done[k] }); if (complete()) bus.emit('chkdone', g.name); UI.pageBuilt = null; }; });
+        const rst = P.querySelector('.resetchk'); if (rst) rst.onclick = () => { g.items.forEach((_, i) => delete c.done[doneKey(i)]); UI.pageBuilt = null; };
         P.querySelector('.nextchk').onclick = () => { c.group = (c.group + 1) % groups.length; UI.pageBuilt = null; };
         return;
       }
@@ -595,7 +605,7 @@ window.G3X = window.G3X || {};
         // Weight & Balance Tecnam P2008JC: MTOW/MLW 630 kg (optie 650), bagage max 20 kg op +2,42 m, inzittenden op +1,80 m,
         // brandstof 124 L totaal / 120 L bruikbaar, CG-bereik 20–30 % MAC. Leeggewicht, lege-gewichtsarm, brandstofarm, LEMAC en MAC
         // komen uit het weegrapport/AFM van het toestel en zijn hier invulbaar.
-        const wb = a.wb || (a.wb = { empty: 405, emptyArm: 1.70, pilot: 85, pax: 0, bag: 5, fuelArm: 1.80, lemac: 1.60, mac: 1.25, mtow: 630 });
+        const wb = a.wb || (a.wb = { empty: 424, emptyArm: 1.70, pilot: 85, pax: 0, bag: 5, fuelArm: 1.80, lemac: 1.60, mac: 1.25, mtow: 650 });
         const fuelL = S.ac.fuelL + S.ac.fuelR, fuelKg = Math.round(fuelL * 0.72);
         const rows = [['Empty weight', wb.empty, wb.emptyArm, 'empty', 'emptyArm'], ['Pilot', wb.pilot, 1.80, 'pilot', null], ['Passenger', wb.pax, 1.80, 'pax', null], ['Baggage (max 20 kg)', wb.bag, 2.42, 'bag', null], [`Fuel (${Math.round(fuelL)} L × 0.72)`, fuelKg, wb.fuelArm, null, 'fuelArm']];
         const total = rows.reduce((t, r) => t + r[1], 0); const moment = rows.reduce((t, r) => t + r[1] * r[2], 0); const cg = total ? moment / total : 0;
@@ -612,7 +622,7 @@ window.G3X = window.G3X || {};
           ${bagOver ? '<div class="opt-row"><span class="y">Baggage exceeds 20 kg</span></div>' : ''}
           <div class="opt-row"><span>LEMAC from datum</span><div class="opt-vals"><button class="opt-val wbe" data-k="lemac">${wb.macSet ? wb.lemac.toFixed(2) + ' m' : 'set…'}</button></div></div>
           <div class="opt-row"><span>MAC length</span><div class="opt-vals"><button class="opt-val wbe" data-k="mac">${wb.macSet ? wb.mac.toFixed(2) + ' m' : 'set…'}</button></div></div>
-          <p class="muted">Limits per AFM/TCDS: MTOW/MLW 630 kg (650 kg for some certifications), baggage 20 kg at +2.42 m, occupants at +1.80 m, fuel 124 L total / 120 L usable, CG 20–30 % MAC. <b>Empty weight, empty-weight arm and fuel arm are placeholders — enter the values from the aircraft's weighing report; % MAC appears once LEMAC and MAC from the AFM are entered.</b></p></div>`;
+          <p class="muted">Limits per AFM/TCDS: MTOW/MLW 650 kg for OO-KWO (630 kg for some certifications), baggage 20 kg at +2.42 m, occupants at +1.80 m, fuel 124 L total / 120 L usable, CG 20–30 % MAC. <b>Empty weight 424 kg is from the OO-KWO checklist; empty-weight arm and fuel arm are placeholders — enter the values from the aircraft's weighing report; % MAC appears once LEMAC and MAC from the AFM are entered.</b></p></div>`;
         P.innerHTML = h;
         P.querySelectorAll('.wbe').forEach(b => { b.onclick = () => { const k = b.dataset.k; const isArm = /Arm|lemac|mac/.test(k); numpad({ title: isArm ? `${k} (m)` : b.closest('.wb-grid') ? b.previousElementSibling.textContent : k, maxLen: isArm ? 4 : 3, unit: isArm ? 'm (cm as digits, e.g. 170 = 1.70)' : 'kg', display: v => v || (isArm ? String(Math.round(wb[k] * 100)) : String(wb[k])), onEnter: v => { if (v) { wb[k] = isArm ? parseInt(v, 10) / 100 : parseInt(v, 10); if (k === 'lemac' || k === 'mac') wb.macSet = true; UI.pageBuilt = null; } } }); }; });
         P.querySelectorAll('.wbm').forEach(b => { b.onclick = () => { wb.mtow = +b.dataset.v; UI.pageBuilt = null; }; });

@@ -438,24 +438,8 @@ window.G3X = window.G3X || {};
   AV.indAlt = () => SIM.indicatedAlt(AV.A.baroStd ? 1013.25 : AV.A.baro);
   AV.baroShown = () => AV.A.baroStd ? 1013 : AV.A.baro;
 
-  // Checklists Tecnam P2008 JC (vereenvoudigd, trainingsdoeleinden)
-  AV.CHECKLISTS = [
-    { name: 'Before Engine Start', items: ['Preflight inspection — COMPLETED', 'Seats & belts — ADJUSTED, FASTENED', 'Parking brake — SET', 'Fuel selector — LEFT or RIGHT (fullest tank)', 'Throttle — IDLE', 'Choke — AS REQUIRED', 'Avionics master — OFF', 'Master switch — ON', 'Fuel pump — ON, pressure check'] },
-    { name: 'Engine Start', items: ['Propeller area — CLEAR', 'Ignition — BOTH', 'Starter — ENGAGE (max 10 s)', 'Oil pressure — RISING within 10 s', 'Throttle — 800–1000 RPM warm-up', 'Avionics master — ON', 'G3X — SET (baro, fuel on board)', 'Transponder — STBY / code set'] },
-    { name: 'Before Takeoff', items: ['Engine run-up 1650 RPM — ignition check (max 125 RPM drop, 50 diff)', 'Oil temp — min 50 °C', 'Oil press — green', 'Flight controls — FREE & CORRECT', 'Trim — TAKEOFF', 'Flaps — T/O', 'Fuel selector — FULLEST TANK, fuel pump ON', 'Baro — SET QNH', 'Transponder — ALT', 'Heading bug / altitude — SET'] },
-    { name: 'After Takeoff / Climb', items: ['Flaps — UP above 60 KIAS (300 ft AGL)', 'Fuel pump — OFF above 1000 ft AGL', 'Climb speed — Vy 69 KIAS', 'Engine instruments — GREEN', 'Altimeter — CROSS-CHECK'] },
-    { name: 'Cruise', items: ['Power — 2000–2150 RPM', 'Fuel — SWITCH TANK every 30 min, balance', 'Engine instruments — GREEN', 'Fuel quantity & endurance — CHECK', 'Navigation / radios — SET', 'Altimeter — QNH of region'] },
-    { name: 'Descent / Approach', items: ['ATIS / field info — OBTAINED', 'Baro — SET QNH', 'Fuel selector — FULLEST TANK', 'Fuel pump — ON', 'Approach briefing — COMPLETE', 'Minimums (if applicable) — SET'] },
-    { name: 'Before Landing', items: ['Fuel pump — ON', 'Flaps — AS REQUIRED (VFE 71 KIAS)', 'Approach speed — 60–65 KIAS', 'Trim — SET', 'Landing light — ON'] },
-    { name: 'After Landing', items: ['Flaps — UP', 'Fuel pump — OFF', 'Transponder — STBY (per lokale regels)', 'Landing light — OFF'] },
-    { name: 'Shutdown', items: ['Parking brake — SET', 'Throttle — IDLE', 'Avionics master — OFF', 'Ignition — OFF', 'Master switch — OFF', 'Fuel selector — OFF'] },
-    { name: 'EMERG: Engine Failure in Flight', items: ['Airspeed — BEST GLIDE 65 KIAS', 'Landing field — SELECT (G3X NRST)', 'Fuel selector — SWITCH TANK', 'Fuel pump — ON', 'Ignition — BOTH, check', 'Throttle — CYCLE', 'Restart — ATTEMPT if altitude permits', 'Transponder — 7700', 'Radio — 121.500 MAYDAY', 'Master — OFF before touchdown'] },
-    { name: 'EMERG: Oil Pressure Low', items: ['Oil temperature — CHECK', 'If temperature rising: Power — REDUCE', 'Land — AS SOON AS POSSIBLE (NRST)', 'Be prepared for engine failure'] },
-    { name: 'EMERG: High CHT / Oil Temp', items: ['Power — REDUCE', 'Airspeed — INCREASE (better cooling)', 'Climb — DISCONTINUE', 'If not decreasing: Land — AS SOON AS PRACTICAL'] },
-    { name: 'EMERG: Alternator Failure', items: ['Circuit breaker — CHECK', 'Non-essential electrical — OFF (load shedding)', 'Battery endurance — ca. 30 min', 'Land — AS SOON AS PRACTICAL', 'Transponder / radio — KEEP ON'] },
-    { name: 'EMERG: Radio Failure', items: ['Volume / squelch — CHECK', 'Headset — CHECK', 'COM2 — TRY', 'Transponder — 7600', 'Continue VFR, join circuit, watch light signals'] },
-    { name: 'EMERG: AHRS / ADC Failure', items: ['Cross-check — standby instruments', 'Attitude — REFERENCE HORIZON (VMC)', 'Autopilot — DISCONNECT (if attitude unreliable)', 'Avoid IMC', 'Land — AS SOON AS PRACTICAL'] },
-  ];
+  // Checklists OO-KWO: zie checklists.js
+  AV.CHECKLISTS = G3X.CHECKLISTS;
 
   G3X.avionics = AV;
 })();

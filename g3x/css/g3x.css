@@ -288,3 +288,10 @@ body.explore .stick, body.explore .flight, body.explore #statusline, body.explor
 .wb-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 4px 10px; align-items: center; font-size: 14px; color: #cfd6de; margin-bottom: 8px; }
 .wb-grid .wb-h { font-size: 11px; color: #8c9bb0; text-transform: uppercase; border-bottom: 1px solid #2a3340; padding-bottom: 3px; }
 .wb-grid .opt-val { width: 100%; text-align: left; }
+
+/* checklist OO-KWO: controlepunt links, antwoord rechts; vet = memory item, grijs = optioneel */
+.chk-c { flex: 1; min-width: 0; } .chk-r { text-align: right; max-width: 55%; }
+.row.chk { display: flex; align-items: center; gap: 10px; } .row.chk .box { flex: none; }
+.row.chk.mem .chk-c, .row.chk.mem .chk-r, .chk-note.mem { font-weight: 700; } .row.chk.opt:not(.done) { color: #8c9bb0; }
+.chk-note { padding: 7px 4px; text-align: center; font-style: italic; color: #cfd6de; }
+.chk-ref { display: flex; gap: 10px; border-bottom: 1px solid #1f2733; }
