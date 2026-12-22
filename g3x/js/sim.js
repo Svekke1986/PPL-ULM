@@ -9,8 +9,8 @@ window.G3X = window.G3X || {};
     name: 'Tecnam P2008 JC MkII', engine: 'Rotax 912 S2 (100 pk)',
     massKg: 600, wingAreaM2: 14.8, powerW: 73500, propEta: 0.78, staticThrustN: 2300,
     cd0: 0.031, kInd: 0.078, clMaxClean: 1.35, clMaxFlaps: [1.35, 1.6, 1.85], flapCd0: [0, 0.015, 0.045], flapNames: ['UP', 'T/O', 'LDG'],
-    // snelheden (KIAS) — bij benadering, raadpleeg de POH
-    vs0: 40, vs1: 48, vfe: 71, vfeTo: 93, vno: 113, vne: 145, va: 99, vo: 99, vx: 60, vy: 69, vr: 48, vapp: 62, vglide: 65,
+    // snelheden (KIAS) uit de checklist van OO-KWO (12 DEC 2026, MTOW 650 kg)
+    vs0: 40, vs1: 49, vfe: 71, vfeTo: 71, vno: 111, vne: 143, va: 98, vo: 98, vx: 63, vy: 67, vr: 50, vapp: 60, vglide: 71,
     fuelTankL: 62, fuelUsablePerTank: 60, // liter
     bankRateMax: 40, pitchRateMax: 10,
   };
