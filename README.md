@@ -2,7 +2,7 @@
 
 Onofficieel oefenplatform voor de theorie-examens **PPL(A)** (EASA Part-FCL, BCAA/DGLV) en **ULM** (nationale vergunning, DGLV).
 
-> ⚠️ Dit is **geen officieel platform**. Het is niet verbonden aan EASA, de BCAA of het DGLV en geeft **geen garantie** op slagen voor het echte examen.
+> ⚠️ Dit is **geen officieel platform**. Het is niet verbonden aan EASA, de BCAA, het DGLV of DTO Aero Kiewit en geeft **geen garantie** op slagen voor het echte examen.
 
 ## Functies
 - Keuze tussen **PPL** en **ULM**, daarna de vakken van die opleiding.
