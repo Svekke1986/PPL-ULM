@@ -13,7 +13,7 @@
   const SUBJECTS = window.SUBJECTS;
   const LICENCES = window.LICENCES;
   const app = document.getElementById('app');
-  const LETTERS = ['A', 'B', 'C', 'D'];
+  const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
   // ---------- helpers ----------
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -84,7 +84,7 @@
   // Present options in random order (like the real exam) while remembering the correct one.
   function present(q) {
     if (q.vast) return Object.assign({}, q);  // vaste volgorde (opties verwijzen naar elkaar, bv. "A en B zijn juist")
-    const order = shuffle([0, 1, 2, 3]);
+    const order = shuffle(q.o.map((_, i) => i));  // ook vragen met 3 of 5 opties
     return Object.assign({}, q, { o: order.map(i => q.o[i]), c: order.indexOf(q.c) });
   }
 

@@ -1362,5 +1362,765 @@
   ],
   "correct": 2,
   "images": []
+ },
+ {
+  "id": "FF04-01",
+  "topic": "30.1.1.2.1 State that the troposphere contains water vapour responsible for weather phenomena",
+  "question": "Het weer- en vlieggebeuren speelt zich hoofdzakelijk af in de...",
+  "options": [
+   "Stratosfeer.",
+   "Mesosfeer.",
+   "Troposfeer.",
+   "Thermosfeer."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-04",
+  "topic": "30.1.2.5.2 Describe an 'isothermal layer' as a layer with constant temperature with increasing height",
+  "question": "Men spreekt van een \"isotherme\" laag als...",
+  "options": [
+   "De temperatuur bij hoogtetoename toeneemt.",
+   "De temperatuur bij hoogtetoename afneemt.",
+   "De temperatuur bij hoogtetoename niet verandert.",
+   "De temperatuur bij 0°C stabiel blijft."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-05",
+  "topic": "30.1.5.1.2 List the values of the ICAO standard atmosphere at MSL with +15 deg C, 1013.25 hPa, 1.225 kg/m3 and 0% relative humidity",
+  "question": "Hoe kan de \"ISA\" worden omschreven?",
+  "options": [
+   "Op MSL een temperatuur van 15°C en een druk van 1013,25 hPa. Een temperatuurafname van 0,65°C per 100 m en dit tot op een hoogte van +/- 11.000 ft waar er een temperatuur heerst van -71,5°C.",
+   "Op 0 ft QFE een temperatuur van 15°C en een druk van 1013,25 hPa. Een temperatuurafname van ongeveer 2°C per 1000 ft.",
+   "Op MSL een druk van 1013,25 hPa, een drukafname van 1 hPa per 30 ft en een temperatuurafname van 2°F per 1000 ft.",
+   "Op MSL een druk van 1013,25 hPa en dit bij een temperatuur van 15°C. Deze temperatuur neemt af met 1,98°C per 1000 ft tot op een hoogte van 36.090 ft, waar ze de waarde -56,5°C bereikt."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-06",
+  "topic": "30.1.5.1.1 State the rate of decrease in temperature with altitude altitude in the ISA Troposphere as 0.65 deg C/100 m or 2 deg C/1000 ft",
+  "question": "Hoeveel bedraagt volgens de \"ISA\" ongeveer de temperatuur op een hoogte van 6000 ft?",
+  "options": [
+   "15°C.",
+   "13°C.",
+   "3°C.",
+   "12°C."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-07",
+  "topic": "30.1.4.1.2 Describe the relationship between air density, temperature and pressure",
+  "question": "De dichtheid (\"density\") van de atmosfeer neemt af bij een toename van de...",
+  "options": [
+   "Druk.",
+   "Relatieve vochtigheid.",
+   "Stabiliteit.",
+   "Wind."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-08",
+  "topic": "30.1.4.1.2 Describe the relationship between air density, temperature and pressure",
+  "question": "Welke omstandigheden zijn het meest nadelig om op te stijgen?",
+  "options": [
+   "Hoog, droog, koud.",
+   "Laag, droog, koud.",
+   "Hoog, vochtig, warm.",
+   "Laag, vochtig, warm."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-09",
+  "topic": "30.1.2.3.1 State conduction and latent heat as primary factors for tranfer of heat within the Troposphere",
+  "question": "Warmtetransport kan plaatsvinden door...",
+  "options": [
+   "Straling.",
+   "Geleiding.",
+   "Convectie.",
+   "A, B en C zijn juist."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF04-10",
+  "topic": "30.1.2.6.2 Explain the differences in rate of temperature change of ground surfaces depending on the amount of water content",
+  "question": "Tijdens een windstille en wolkenloze nacht zal de temperatuur het sterkst dalen boven...",
+  "options": [
+   "Een droge zandgrond.",
+   "Een moerassige omgeving.",
+   "De zee.",
+   "Een stadskern."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-11",
+  "topic": "30.1.2.6 Temperature near the earth’s surface, surface effects, diurnal and seasonal variation, effect of clouds and effect of wind",
+  "question": "Welke onderstaande vaststelling is juist?",
+  "options": [
+   "Water is een goede warmtegeleider.",
+   "De lucht wordt opgewarmd door zonnestraling.",
+   "De hoogste temperatuur van de dag bij een wolkeloze hemel doet zich voor bij de hoogste zonnestand, dus op het middaguur.",
+   "Bij bewolking is de minimumtemperatuur 's nachts hoger dan zonder bewolking."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-12",
+  "topic": "30.10.1.1.1 State that 'surface observation' shows various atmospheric parameters taken on a specific time",
+  "question": "De temperatuur wordt door de meteorologische diensten voor de luchtvaart gemeten...",
+  "options": [
+   "Op 10 meter boven de grond.",
+   "Via een meetpunt in de verkeerstoren.",
+   "In een thermometerhut op een hoogte van 1,00 meter boven het aardoppervlak.",
+   "In een thermometerhut op een hoogte van 1,50 meter boven het aardoppervlak."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-13",
+  "topic": "30.1.3.1.1 Define pressure and list units of pressure used in flight meteorology (mbar, hPa, inHg)",
+  "question": "In de luchtvaart gebruikt men als eenheid van de atmosferische druk...",
+  "options": [
+   "mm kwik.",
+   "°F.",
+   "Hectopascal.",
+   "°C."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-14",
+  "topic": "30.1.3.2.1 State the decrease in air pressure with increasing altitude as approximately by 1/2 every 5.500 m or 18.000 ft",
+  "question": "1 hPa komt op MSL bij benadering overeen met ... ft?",
+  "options": [
+   "1 ft.",
+   "50 ft.",
+   "33 ft.",
+   "27 ft."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-15",
+  "topic": "30.1.3.1.3 Define isobars as lines connecting positions of equal barometric pressure at MSL, as shown on surface (analytic) charts",
+  "question": "Een isobaar is een lijn die plaatsen verbindt met gelijke...",
+  "options": [
+   "Vochtigheid.",
+   "Temperatuur.",
+   "Windsnelheid.",
+   "Druk."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-18",
+  "topic": "30.1.6.2.3 Convert QFE into QNH, using airfield elevation and MSL barometric lapse rate of 30 ft/hPa",
+  "question": "Een foutieve instelling van een hoogtemeter geeft per hPa een foutaanduiding van ongeveer...",
+  "options": [
+   "6,5 meter.",
+   "30 feet.",
+   "30 meter.",
+   "8,6 feet."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-19",
+  "topic": "30.2.1.1.2 List the units used for reporting wind speed in flight meteorology as kt or m/s",
+  "question": "In meteorologische berichten zoals METAR en TAF wordt de wind uitgedrukt in...",
+  "options": [
+   "Ware richting en knopen.",
+   "Ware richting en km/h.",
+   "Magnetische richting en knopen.",
+   "Magnetische richting en km/h."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-20",
+  "topic": "30.10.2.2.4 Describe the wind direction to be expected on a chart showing high and low pressure areas and isobars",
+  "question": "Op de figuur stellen we vast dat voor punt \"A\"...",
+  "options": [
+   "De druk er 1026 hPa is, de richting van de wind kan niet worden vastgesteld.",
+   "De wind aan de grond uit het noorden komt en de druk niet kan worden vastgesteld.",
+   "De druk er 1026 hPa is en de wind op 2000 ft uit een noordelijke richting blaast.",
+   "De wind aan de grond uit het noorden komt en op 2000 ft uit de richting 030°."
+  ],
+  "correct": 2,
+  "images": [
+   "img/meteorology/ff04-20.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-21",
+  "topic": "30.2.2.2.1 Explain the influence of surface friction on wind direction in the friction layer",
+  "question": "In de wrijvingslaag van een lagedrukgebied draait de wind...",
+  "options": [
+   "Rechtsom en convergerend.",
+   "Rechtsom en divergerend.",
+   "Linksom en convergerend.",
+   "Linksom en divergerend."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-22",
+  "topic": "30.2.1.1.1 Describe how wind is measured for flight meteorological purposes",
+  "question": "De grondwind wordt gemeten met een...",
+  "options": [
+   "Transmissiometer.",
+   "Ceilometer.",
+   "Anemometer.",
+   "Hygrometer."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-23",
+  "topic": "30.2.4.1.5 Explain the effect of sea breeze and land breeze with change of daytime",
+  "question": "Tijdens een zonnige dag kan aan de kust een zeebries ontstaan doordat...",
+  "options": [
+   "Het zeewater warmer wordt dan het land.",
+   "Boven land een thermisch lagedrukgebied ontstaat.",
+   "Het landoppervlak warmer wordt dan het zeewater.",
+   "B en C zijn juist."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF04-24",
+  "topic": "30.2.4.1.1 Define the terms 'anabatic' and 'katabatic winds', and 'mountain' and 'valley winds'",
+  "question": "Als een bergwand direct door de zon wordt beschenen, dan zal...",
+  "options": [
+   "Aan de zonnekant een opwaartse en aan de schaduwkant een neerwaartse luchtstroming ontstaan.",
+   "Aan de zonnekant een neerwaartse en aan de schaduwkant een opwaartse luchtstroming ontstaan.",
+   "Aan beide zijden van de bergwand een neerwaartse luchtstroming ontstaan.",
+   "Aan beide zijden van de bergwand een opwaartse luchtstroming ontstaan."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF04-25",
+  "topic": "30.9.2.1.2 List typical zones with turbulence and how to avoid them, e.g. below Cu clouds, shower downdrafts, mountain waves, inversions",
+  "question": "Turbulentie zal het meest voorkomen...",
+  "options": [
+   "In een stabiele luchtmassa.",
+   "In een onstabiele luchtmassa bij sterke wind.",
+   "In een onstabiele luchtmassa bij zwakke wind.",
+   "Gedurende een heldere, windstille nacht."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-26",
+  "topic": "30.3.1.2.4 Describe the dependence of saturation humidity on air temperature",
+  "question": "Lucht bevat steeds een hoeveelheid waterdamp. Bovendien kan lucht steeds verder verzadigd raken met waterdamp door...",
+  "options": [
+   "Afkoeling en/of toevoeging van waterdamp.",
+   "Opwarming en/of toevoeging van waterdamp.",
+   "Afkoeling en dit enkel in een lagedrukgebied.",
+   "Toevoeging van condensatiekernen."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-27",
+  "topic": "30.3.1.2.3 Define 'relative humidity' as ratio of absolute to saturation humidity, ranging from 0 to 100%",
+  "question": "Met \"relatieve\" vochtigheid bedoelt men...",
+  "options": [
+   "De hoeveelheid waterdamp aanwezig in droge lucht, uitgedrukt in g/kg.",
+   "De mengverhouding bij verzadiging.",
+   "De druk uitgeoefend door de waterdamp.",
+   "De verhouding in % tussen de mengverhouding en de verzadigde mengverhouding."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-28",
+  "topic": "30.3.2.1.1 Explain the change between aggretation states of water (solid, liquid, gaseous) with respect to heat released or required",
+  "question": "Met \"sublimatie\" bedoelt men...",
+  "options": [
+   "De overgang van waterdamp naar water.",
+   "De overgang van water naar waterdamp.",
+   "De overgang van ijs naar water.",
+   "De overgang van ijs naar waterdamp."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-29",
+  "topic": "30.3.1.2.4 Describe the dependence of saturation humidity on air temperature",
+  "question": "In lucht met een relatieve vochtigheid van 100 % zal de meeste waterdamp voorkomen bij een temperatuur van...",
+  "options": [
+   "+5°C.",
+   "0°C.",
+   "-12°C.",
+   "-25°C."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-30",
+  "topic": "30.3.2.1.1 Explain the change between aggretation states of water (solid, liquid, gaseous) with respect to heat released or required",
+  "question": "Condensatie is de overgang van...",
+  "options": [
+   "Vaste naar vloeibare toestand.",
+   "Gasvormige naar vaste toestand.",
+   "Vloeibare naar vaste toestand.",
+   "Gasvormige naar vloeibare toestand."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-31",
+  "topic": "30.4.1.2.6 List the lettercodes for typical cloud types, e.g. Cu, Ac, St, As, Cb, Ci, Ns",
+  "question": "Tot welke groep behoren Ac, As en Ns?",
+  "options": [
+   "Hoge wolken.",
+   "Wolken in het middengebied.",
+   "Lage wolken.",
+   "Wolken met verticale opbouw."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-32",
+  "topic": "30.4.1.2.2 Describe cloud types based on type of water content as liquid, supercooled (alto) and ice (cirrus)",
+  "question": "Welke wolkensoort treft men enkel en alleen aan op de hoogste niveaus?",
+  "options": [
+   "Cb.",
+   "Ci.",
+   "Ns.",
+   "As."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-33",
+  "topic": "30.4.1.2.5 Identify clouds forming across multiple layers (nimbo)",
+  "question": "De nimbostratus komt voor in welke wolkenlaag?",
+  "options": [
+   "De middelhoge laag.",
+   "De lagere laag.",
+   "De hogere laag.",
+   "Zowel de lagere, de middelhoge als de hogere laag."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-34",
+  "topic": "30.4.1.2.4 Identifiy low/alto/cirro clouds on a given picture",
+  "question": "Welke bewolking kan in onze gematigde streken voorkomen op 8000 ft?",
+  "options": [
+   "Nimbostratus.",
+   "Altocumulus.",
+   "Stratocumulus.",
+   "A en B zijn juist."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF04-35",
+  "topic": "30.9.6.1.1 Describe the effect of topography on frontal activity and formation of clouds",
+  "question": "Orografische bewolking ontstaat door...",
+  "options": [
+   "Daling van de lucht in bergachtige gebieden.",
+   "Afkoeling tijdens de nacht.",
+   "Stijgende lucht in bergachtige gebieden.",
+   "Afkoeling boven de zee tijdens de nacht."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-36",
+  "topic": "30.6.1.1.2 Describe and identify air masses with respect to origin (tropical/polar) and track (maritime/continental)",
+  "question": "Een luchtsoort heeft de neiging te ontstaan boven een gebied met...",
+  "options": [
+   "Hevige wind.",
+   "Een grote verscheidenheid aan land- en wateroppervlakken.",
+   "Een homogeen aardoppervlak met weinig of geen wind.",
+   "Weinig wind; de aard van het aardoppervlak speelt hier geen rol."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-37",
+  "topic": "30.6.1.1.2 Describe and identify air masses with respect to origin (tropical/polar) and track (maritime/continental)",
+  "question": "Een luchtsoort afkomstig van het Azorenhoog (\"Azores High\") wordt afgekort als...",
+  "options": [
+   "Tc.",
+   "Tm.",
+   "Pm.",
+   "A."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-38",
+  "topic": "30.6.1.1.2 Describe and identify air masses with respect to origin (tropical/polar) and track (maritime/continental)",
+  "question": "Pc-luchtstromingen die rechtstreeks over land aankomen, brengen ons overdag bij opwarming van de grond...",
+  "options": [
+   "Lage stratus.",
+   "Hoge stratus.",
+   "Kleine cumuli.",
+   "Grote cumuli."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-39",
+  "topic": "30.6.1.1.2 Describe and identify air masses with respect to origin (tropical/polar) and track (maritime/continental)",
+  "question": "Bij een aanvoer van \"A\"-lucht verwachten we...",
+  "options": [
+   "Zeer goed zicht buiten de buien, Cu en Cb, buiig weer en hevige turbulentie.",
+   "Goed zicht, hevige tot zeer hevige turbulentie, geen neerslag en als bewolking mooiweercumulus.",
+   "Een stabiele atmosfeer, matig tot slecht zicht, kans op mistvorming.",
+   "Droge lucht, weinig wolken, goed zicht, onstabiele atmosfeer."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-40",
+  "topic": "30.6.1.2.1 Describe how properties of air masses (humidity, temperature and stability) may change along their tracks",
+  "question": "Men spreekt van een \"warme luchtmassa\" als...",
+  "options": [
+   "De luchtmassa uit een warm brongebied afkomstig is.",
+   "De luchtmassa warm is.",
+   "De luchtmassa warm is en bovendien erg vochtig.",
+   "De temperatuur van de luchtmassa hoger is dan die van het onderliggende aardoppervlak."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-41",
+  "topic": "30.6.2.2.6 Name and identify warm fronts on surface weather charts",
+  "question": "Het warmtefront bevindt zich het dichtst bij punt...",
+  "options": [
+   "Punt \"A\".",
+   "Punt \"C\".",
+   "Punt \"B\".",
+   "Punt \"D\"."
+  ],
+  "correct": 2,
+  "images": [
+   "img/meteorology/ff04-41.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-42",
+  "topic": "30.6.2.2.2 List typical clouds and precipitation associated with a warm front",
+  "question": "De doortocht van een warmtefront wordt voorspeld. Dit wordt bevestigd door...",
+  "options": [
+   "Cumulus en cumulonimbus.",
+   "Cirrus, cirrostratus, altostratus, nimbostratus, stratus.",
+   "Stratus.",
+   "Cirrus, cirrocumulus, altocumulus, cumulonimbus, cumulus."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-43",
+  "topic": "30.6.2.4.1 Describe the typical weather phenomena and visual meteorological flight conditions after a warm front has passed with regards to clouds, precipitation, turbulence and visibility",
+  "question": "De warme sector is...",
+  "options": [
+   "Het gebied vóór het warmtefront.",
+   "Het gebied na het koufront.",
+   "Het gebied tussen het warmtefront en het koufront.",
+   "Een gebied met warme lucht."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-44",
+  "topic": "30.6.2.3.6 Name and identify cold fronts on surface weather charts",
+  "question": "Het koufront bevindt zich het dichtst bij punt...",
+  "options": [
+   "Punt \"A\".",
+   "Punt \"B\".",
+   "Punt \"D\".",
+   "Punt \"E\"."
+  ],
+  "correct": 2,
+  "images": [
+   "img/meteorology/ff04-44.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-45",
+  "topic": "30.6.2.9.1 Describe the changes in air pressure, temperature and approximate wind direction with the passage of a polar front low",
+  "question": "Een vliegtuig kruist een front. Wat moet de piloot doen om na de doortocht van het front dezelfde route te volgen?",
+  "options": [
+   "Zijn koers wijzigen naar links.",
+   "Zijn koers wijzigen naar rechts.",
+   "Zijn koers ongewijzigd laten.",
+   "Zijn te volgen koers is afhankelijk van het type front."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-46",
+  "topic": "30.4.2.1.3 Explain the difference between 'haze' (HZ) and 'mist' (BR)",
+  "question": "Nevel...",
+  "options": [
+   "Het zicht is minder dan 3 km en er is veel kans op turbulentie.",
+   "Het zicht is matig tot slecht en er gelden rustige vliegvoorwaarden.",
+   "Het zicht is matig tot slecht en dit wegens een onstabiele atmosfeer.",
+   "Het zicht is minder dan 1 km en dit bij een stabiele atmosfeer."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-47",
+  "topic": "30.4.2.3.1 Explain the formation of advection fog",
+  "question": "De meest aanhoudende mist is gewoonlijk...",
+  "options": [
+   "Stralingsmist.",
+   "Advectiemist.",
+   "Slootmist.",
+   "Merenmist."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-49",
+  "topic": "30.5.2.1.1 Explain the correlation of different types of precipitation (rain or showers of rain) with cloud type (St or Cu)",
+  "question": "Hagel komt het meest voor bij welke soort wolk?",
+  "options": [
+   "As.",
+   "Ac.",
+   "Ns.",
+   "Cb."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-51",
+  "topic": "30.9.4.2.3 Describe the possible hazards from thunderstorm with regard to turbulence, wind shear and eletrical discharges",
+  "question": "In een Cb kan men de volgende verschijnselen tegenkomen:",
+  "options": [
+   "Bliksem, onderkoelde regen, stabiele vliegvoorwaarden, windstoten.",
+   "Motregen, regen, sneeuw, hagel, bliksem, turbulentie.",
+   "Horizontale luchtstromingen, hagel, sublimatie.",
+   "Hagel, ijsvorming, hevige turbulentie, windstoten."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-52",
+  "topic": "30.9.4.1.2 List typical weather situations where thunderstorms are likely to occur as single-cell storm or along frontal and squall lines",
+  "question": "Warmteonweders ontstaan...",
+  "options": [
+   "Overdag, boven zee, bij weinig wind.",
+   "'s Nachts, boven land, op een warme dag met weinig wind.",
+   "Overdag, boven land, op een warme dag met weinig wind.",
+   "Alleen in een tropische omgeving."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-53",
+  "topic": "30.10.3.1.4 List and interpret the lettergroups for METAR and TAF commonly used in Europe",
+  "question": "10/03 in een METAR betekent...",
+  "options": [
+   "De luchtdruk is 1003 hPa.",
+   "Tussen 10.00 en 03.00 uur UTC zal er een weersverandering optreden zoals vermeld.",
+   "De waarneming werd gedaan op de 10de van de maand om 03.00 uur UTC.",
+   "De temperatuur en dauwpunttemperatuur zijn respectievelijk 10°C en 03°C."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-54",
+  "topic": "30.10.3.1.4 List and interpret the lettergroups for METAR and TAF commonly used in Europe",
+  "question": "METAR EBOS 101015Z 00000KT 0100 FG SCT002 11/11 Q1001=\nUit dit bericht leiden we af voor het vliegveld van Oostende:",
+  "options": [
+   "Zicht 0 meter, in de mist.",
+   "Wolken op 200 ft boven de grond.",
+   "QNH 1015.",
+   "Bericht geldig tussen 10.00 en 15.00 UTC."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-55",
+  "topic": "30.10.3.1.2 Define TAF and describe content with structure, time of issue and validity period",
+  "question": "Wat betekent TAF?",
+  "options": [
+   "Tactical Area Forecast.",
+   "Vliegveldvoorspelling.",
+   "Waarschuwing voor onweer.",
+   "Berichten over de intensiteit betreffende gevaren voor de luchtvaart."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-56",
+  "topic": "30.10.2.1.3 Interpret chart symbolics for significant weather, weather areas ('bubbles') and lower and upper interval limits of turbulence and icing",
+  "question": "Wat betekent het symbool in de figuur op een weerkaart?",
+  "options": [
+   "Zware ijsafzetting.",
+   "Matige turbulentie.",
+   "Zware turbulentie.",
+   "Onderkoelde mist."
+  ],
+  "correct": 2,
+  "images": [
+   "img/meteorology/ff04-56.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-58",
+  "topic": "30.10.2.2.1 Describe the basic contents shown in surface weather charts (synoptic or analytic charts)",
+  "question": "Op de grondkaart in de figuur worden de isobaren getekend met een interval van...",
+  "options": [
+   "2 hPa.",
+   "5 hPa.",
+   "4 hPa.",
+   "8 hPa."
+  ],
+  "correct": 2,
+  "images": [
+   "img/meteorology/ff04-58.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-59",
+  "topic": "30.10.2.2.4 Describe the wind direction to be expected on a chart showing high and low pressure areas and isobars",
+  "question": "Welke wind verwacht je tijdens een vlucht van Londen naar Oostende volgens de grondkaart in de figuur?",
+  "options": [
+   "Wind van rechts achter.",
+   "Wind van links.",
+   "Kopwind.",
+   "Noordoostenwind."
+  ],
+  "correct": 0,
+  "images": [
+   "img/meteorology/ff04-59.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF04-60",
+  "topic": "30.10.2.2.2 Interpret chart symbolic from surface weather charts with regard to pressure areas and fronts",
+  "question": "Op de grondkaart in de figuur ligt boven centraal Spanje een kern van hoge druk. Die bedraagt...",
+  "options": [
+   "993 hPa.",
+   "1030 hPa.",
+   "1024 hPa.",
+   "1028 hPa."
+  ],
+  "correct": 1,
+  "images": [
+   "img/meteorology/ff04-60.png"
+  ],
+  "author": "Flying First"
  }
 ]

@@ -3077,5 +3077,628 @@
   "images": [],
   "author": "Jeroen Huygen",
   "exam": "Test Aerodynamica 3"
+ },
+ {
+  "id": "FF06-02",
+  "topic": "51.1.1.4.5 State and explain advantages and disadvantages of a symmetric airfoil and its common usage",
+  "question": "Bij een symmetrisch profiel zal bij een aanvalshoek van nul graden de liftcoëfficiënt:",
+  "options": [
+   "Nog steeds positief zijn",
+   "Ook nul zijn",
+   "Altijd negatief zijn",
+   "Positief zijn, indien het drukpunt samenvalt met het zwaartepunt"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-03",
+  "topic": "51.6.1.5.5 Determine or state approximately the load factor during turns at 30°, 45° or 60° bank angle",
+  "question": "De vleugelbelasting (belastingsfactor) verdubbelt bij een hellingshoek (rolhoek) van:",
+  "options": [
+   "30 graden",
+   "45 graden",
+   "60 graden",
+   "90 graden"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-04",
+  "topic": "51.1.4.2.1 Explain the formation of induced drag and tip vortices",
+  "question": "De weerstand die ontstaat ten gevolge van de liftproductie noemt men de:",
+  "options": [
+   "Totale weerstand",
+   "Geïnduceerde weerstand",
+   "Interferentieweerstand",
+   "Schadelijke weerstand"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-05",
+  "topic": "51.5.3.2.1 Determine the direction of effect, given the propeller’s sense of rotation",
+  "question": "Een enkelmotorig vliegtuig heeft een, vanuit de cockpit gezien, rechtsom draaiende propeller. Wat zal de reactie van het vliegtuig zijn als het motorvermogen wordt verhoogd?",
+  "options": [
+   "De neus van het vliegtuig gaat naar links en omhoog",
+   "De neus van het vliegtuig gaat naar rechts en omhoog",
+   "De neus van het vliegtuig gaat naar links en omlaag",
+   "De neus van het vliegtuig gaat naar rechts en omlaag"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-07",
+  "topic": "51.2.3.2.2 Explain the effect of the CG location on pitch manoeuvrability and longitudinal stability",
+  "question": "Het beladen van een vliegtuig tegen zijn maximale achterliggende zwaartepunt veroorzaakt dat het vliegtuig:",
+  "options": [
+   "Minder stabiel wordt bij alle snelheden",
+   "Minder stabiel wordt bij lage snelheden, maar stabieler wordt bij hoge snelheden",
+   "Stabieler wordt bij lage snelheden en minder stabiel wordt bij hoge snelheden",
+   "Stabieler wordt bij alle snelheden"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-08",
+  "topic": "51.3.4.2.3 Describe technical (aerodynamic) means to reduce adverse yaw by frise ailerons",
+  "question": "Het toepassen van Frise-rolroeren heeft tot doel:",
+  "options": [
+   "Het liftverlies van de vleugel waarvan het rolroer tijdens het rollen omhoog gaat, te verminderen",
+   "Het haakeffect tijdens het rollen te verminderen",
+   "Extra weerstand te creëren bij de naar beneden uitslaande rolroeren",
+   "B en C zijn juist"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF06-10",
+  "topic": "51.1.1.1.3 Describe the relationship of IAS and TAS with dynamic pressure",
+  "question": "Het verschil tussen CAS en TAS hangt af van:",
+  "options": [
+   "De positie- en instrumentcorrectie",
+   "De barometerstand",
+   "De drukhoogte en luchttemperatuur",
+   "A en C zijn juist"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF06-12",
+  "topic": "51.2.3.1.1 Explain 'static stability'",
+  "question": "Indien een vliegtuig onverschillig (indifferent) stabiel is, wil dit zeggen dat:",
+  "options": [
+   "Het vliegtuig de neiging heeft met de neus naar beneden te duiken",
+   "Het vliegtuig de neiging heeft in een stall te geraken",
+   "Het vliegtuig bij een standverandering de neiging heeft deze nieuwe stand vast te houden",
+   "Het vliegtuig de neiging heeft bij iedere standverandering zeer snel ongecontroleerd te vallen"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-13",
+  "topic": "51.2.3.2.2 Explain the effect of the CG location on pitch manoeuvrability and longitudinal stability",
+  "question": "Indien u door een verkeerde belading het zwaartepunt van uw vliegtuig te ver naar voren heeft gebracht:",
+  "options": [
+   "Zal het vliegtuig stabieler worden en vooral bij lage snelheden de neiging hebben ongecontroleerd naar beneden te duiken",
+   "Zal het vliegtuig onstabieler worden en vooral bij lage snelheden de neiging hebben ongecontroleerd naar beneden te duiken",
+   "Zal het vliegtuig stabieler worden en vooral bij lage snelheden de neiging hebben ongecontroleerd in een stall te geraken",
+   "Zal het vliegtuig onstabieler worden en vooral bij lage snelheden de neiging hebben ongecontroleerd in een stall te geraken"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-14",
+  "topic": "51.2.4.1.2 Explain the influence of the vertical stabilizer on directional stability",
+  "question": "De richtingsstabiliteit van een vliegtuig verbetert naarmate het zwaartepunt:",
+  "options": [
+   "Lager ligt",
+   "Meer naar achteren ligt",
+   "Hoger ligt",
+   "Meer naar voren ligt"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-15",
+  "topic": "51.1.7.2.6 Explain why the stall speed (IAS) is independent of altitude",
+  "question": "Bij toename van vlieghoogte zal:",
+  "options": [
+   "De luchtdichtheid (Rho) afnemen",
+   "Bij constante ware luchtsnelheid (TAS) de aanvalshoek kleiner worden",
+   "De overtreksnelheid (uitgedrukt in IAS) niet veranderen",
+   "A en C zijn juist"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF06-16",
+  "topic": "51.1.7.2.1 Explain the stall speed (IAS) from the factors speed and cL in the lift formula",
+  "question": "Vermeerderen van vermogen zal:",
+  "options": [
+   "Het zwaartepunt verleggen",
+   "De overtreksnelheid verlagen",
+   "De overtreksnelheid verhogen",
+   "Geen invloed hebben op de overtreksnelheid"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-17",
+  "topic": "51.5.3.2.4 Describe actions by the pilot to counteract the 'slipstream effect'",
+  "question": "Met welk(e) roer(en) neutraliseren we het effect van de schroefwind (bij take off)?",
+  "options": [
+   "De rolroeren",
+   "Het hoogteroer",
+   "Het richtingsroer",
+   "Niet nodig, dit neutraliseert vanzelf"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-18",
+  "topic": "51.1.7.5.2 List flight situations that might lead to a spin",
+  "question": "Tijdens een dalende bocht zal de binnenvleugel:",
+  "options": [
+   "In het geheel niet willen overtrekken",
+   "Gelijk met de buitenvleugel overtrekken",
+   "Later overtrekken dan de buitenvleugel",
+   "Eerder overtrekken dan de buitenvleugel"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-19",
+  "topic": "51.1.7.3.1 Describe the influence of washout on an aircraft's stall characteristics",
+  "question": "Om te voorkomen dat de vleugeltip eerder overtrekt dan de rest van de vleugel kan de constructeur:",
+  "options": [
+   "De instelhoek van de vleugeltip vergroten",
+   "De instelhoek van de vleugeltip verkleinen",
+   "De vleugel slanker maken",
+   "Slats aanbrengen"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-20",
+  "topic": "51.1.7.2.4 State for which airplane weight the stall speed marking on the air speed indicator is applicable",
+  "question": "De overtreksnelheid weergegeven in het vliegtuighandboek is weergegeven voor:",
+  "options": [
+   "Het leeggewicht",
+   "Het maximum gewicht",
+   "Het gemiddelde gewicht",
+   "Onbepaald, overtrekken (stall) heeft niets te maken met het gewicht"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-21",
+  "topic": "51.1.2.5.1 Describe the change in lift coefficient (cL) with angle of attack",
+  "question": "Bij gelijkblijvende snelheid neemt de lift van een vleugel toe bij vergroting van de aanvalshoek:",
+  "options": [
+   "Dit is juist, ook wanneer de kritieke aanvalshoek wordt overschreden",
+   "Dit is niet juist",
+   "Dit is juist, zolang de kritieke aanvalshoek niet wordt overschreden",
+   "Dit is niet juist, lift neemt alleen toe bij toename van de snelheid"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-22",
+  "topic": "51.1.7.2.6 Explain why the stall speed (IAS) is independent of altitude",
+  "question": "Ten opzichte van het vliegen op een lage hoogte zal bij het vliegen op een grote hoogte:",
+  "options": [
+   "Het vliegtuig overtrekken bij eenzelfde IAS",
+   "Het vliegtuig overtrekken bij een hogere TAS",
+   "Het vliegtuig overtrekken bij een lagere TAS",
+   "A en B zijn juist"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF06-25",
+  "topic": "51.5.1.1.4 Describe the differences between a fixed pitch propeller, constant speed propeller and variable pitch propeller",
+  "question": "Voorzichtigheid is geboden bij een motor die is uitgerust met een constant-speed-propeller, waarbij je moet voorkomen dat:",
+  "options": [
+   "Een hoog toerental met een hoge inlaatdruk (manifold pressure) wordt geselecteerd",
+   "Een hoge inlaatdruk wordt gecombineerd met lage toeren",
+   "Je vaak een rijk mengsel selecteert met hoge toeren",
+   "Lage inlaatdruk wordt gecombineerd met lage toeren"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-28",
+  "topic": "51.1.7.5.1 Describe the 'spin' and 'spiral dive' flight states",
+  "question": "Wat is het zichtbare verschil tussen een spin en een spiraalduikvlucht (spiral dive)?",
+  "options": [
+   "De rolhoek van een spin is groter dan die van een spiraalduikvlucht",
+   "Bij een spin blijft de snelheid gelijk terwijl bij een spiraalduikvlucht de snelheid toeneemt",
+   "Bij een spin draait het vliegtuig één kant op terwijl bij een spiraalduikvlucht het vliegtuig beide kanten opdraait",
+   "A en B zijn juist"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF06-29",
+  "topic": "51.1.4.2.1 Explain the formation of induced drag and tip vortices",
+  "question": "Indien een profiel in een luchtstroom geen lift produceert, zal er:",
+  "options": [
+   "Wel geïnduceerde weerstand zijn",
+   "Geen geïnduceerde weerstand, maar wel profielweerstand zijn",
+   "In het geheel geen weerstand worden opgewekt.",
+   "Bij een positieve instelhoek toch geïnduceerde weerstand zijn"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-30",
+  "topic": "51.1.7.2.9 List situations during which the load factor increases, e.g. during stall recovery, aerobatics, turns or gusts",
+  "question": "Welk vliegmanoeuvre verhoogt de load factor (n) op een vliegtuig, ten opzichte van een horizontale vlucht?",
+  "options": [
+   "Een stall",
+   "Een klimvlucht",
+   "Een glijvlucht",
+   "Een bocht"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-31",
+  "topic": "51.1.3.1.2 State the formula for lift qualitatively (factors, dependencies, no calculations)",
+  "question": "Welke snelheid wordt in de liftformule bedoeld/gebruikt:",
+  "options": [
+   "IAS",
+   "TAS",
+   "CAS",
+   "GS"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-32",
+  "topic": "51.1.7.2.1 Explain the stall speed (IAS) from the factors speed and cL in the lift formula",
+  "question": "Welke van de onderstaande factoren beïnvloeden de overtreksnelheid?",
+  "options": [
+   "Gewichtsveranderingen, zwaartepuntligging",
+   "Belastingfactor, motorvermogen",
+   "Gebruik van flaps en slats",
+   "A, B en C zijn juist"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF06-33",
+  "topic": "51.1.1 Basic concepts, laws and definitions",
+  "question": "Een vliegtuig met zuigermotor vliegt in de laag van de atmosfeer die men noemt:",
+  "options": [
+   "De troposfeer.",
+   "De stratosfeer.",
+   "De mesosfeer.",
+   "De tropopauze."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-35",
+  "topic": "51.1.1.3.6 Describe how lift and drag change with changing AOA or modifications of the airfoil (e.g. when extending high-lift devices)",
+  "question": "Door de aanvalshoek van een vleugel te veranderen, kan de piloot het volgende beïnvloeden:",
+  "options": [
+   "Lift, luchtsnelheid en weerstand.",
+   "Lift en luchtsnelheid, maar geen weerstand.",
+   "Lift, brutogewicht en weerstand.",
+   "Lift en weerstand, maar geen luchtsnelheid."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-36",
+  "topic": "51.1.2.7.1 Describe the relationship of angle of attack (AOA) with lift coefficient (cL) by use of the cL/AOA graph",
+  "question": "Een positief gewelfde vleugel begint lift te produceren vanaf een aanvalshoek van ongeveer:",
+  "options": [
+   "Min 4 graden.",
+   "0 graden.",
+   "4 tot 6 graden.",
+   "16 graden."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-37",
+  "topic": "51.1.2.7.1 Describe the relationship of angle of attack (AOA) with lift coefficient (cL) by use of the cL/AOA graph",
+  "question": "De maximale waarde van de liftcoëfficiënt wordt gevonden bij een aanvalshoek van ongeveer:",
+  "options": [
+   "16 graden.",
+   "Minus 4 graden.",
+   "0 graden.",
+   "4 tot 6 graden."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-38",
+  "topic": "51.3.2.3.2 Explain how the manoeuvrability stability changes with longitudinal CG position",
+  "question": "Een iets naar achteren verschoven zwaartepunt geeft:",
+  "options": [
+   "Verhoogde doeltreffendheid van het hoogteroer bij de afronding (flare) van de landing.",
+   "Verhoogde langsstabiliteit.",
+   "Zware krachten voor stuurbewegingen.",
+   "Langere startafstanden."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-39",
+  "topic": "51.6.1.4.3 Define and explain the terms 'glide path angle' and 'glide ratio'",
+  "question": "De maximale glijafstand vanaf een hoogte van 6000 voet voor een vliegtuig in een standaardconfiguratie met een lift/weerstandsverhouding van 8:1 is ongeveer 8 zeemijl. Als de flaps worden uitgezet:",
+  "options": [
+   "zal de maximale glijafstand kleiner zijn.",
+   "zal de maximale glijafstand toenemen.",
+   "wordt de lift/weerstandsverhouding niet beïnvloed, maar wordt ze bereikt bij een lagere luchtsnelheid.",
+   "blijft de maximale glijafstand ongewijzigd."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-40",
+  "topic": "51.1.8.1.2 Describe the effect of extending flaps with regard to the cL-alpha-graph",
+  "question": "Een piloot zet de flaps uit terwijl de luchtsnelheid constant blijft. Om een horizontale vlucht te behouden, moet de aanvalshoek:",
+  "options": [
+   "worden verminderd.",
+   "worden verhoogd.",
+   "constant worden gehouden maar het vermogen moet worden verhoogd.",
+   "constant worden gehouden samen met het vereiste vermogen."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-41",
+  "topic": "51.1.8.1.6 Explain the usage of flaps for take-off and landing",
+  "question": "Flaps uitzetten tijdens een landingsnadering:",
+  "options": [
+   "vergroot de daalhoek zonder de luchtsnelheid te verhogen.",
+   "maakt naderingen mogelijk met een hogere aangegeven vliegsnelheid.",
+   "verlaagt de daalhoek zonder het vermogen te vergroten.",
+   "elimineert zweven."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-42",
+  "topic": "51.3.3.1.2 Explain the aerodynamic basics of yaw control",
+  "question": "De primaire en secundaire effecten van het toepassen van alleen het linker richtingsroer zijn:",
+  "options": [
+   "Links gieren en links rollen.",
+   "Links gieren en rechts rollen.",
+   "Rechts gieren en links rollen.",
+   "Rechts gieren en rechts rollen."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-43",
+  "topic": "51.3.1.2.1 Explain the influence of local AOA change by movement of a control surface",
+  "question": "Als de snelheid toeneemt, zal de doeltreffendheid van de roeren:",
+  "options": [
+   "Stijgen tot aan de snelheid van grootste fijnheid",
+   "Toenemen",
+   "Gelijk blijven",
+   "Dalen"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-44",
+  "topic": "51.1.8.1.6 Explain the usage of flaps for take-off and landing",
+  "question": "Bij het opstijgen met een klassiek vliegtuig zal het uitzetten van de flaps de volgende gevolgen hebben:",
+  "options": [
+   "De rolafstand neemt toe, de klimmaat daalt",
+   "De rolafstand daalt, de klimmaat neemt toe",
+   "De rolafstand daalt, de klimmaat daalt",
+   "De rolafstand stijgt, klimmaat stijgt"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-47",
+  "topic": "51.1.3.3.1 Explain the correlation of cL and cD for various flight phases using the cL-cD diagram",
+  "question": "De vleugelpolaire geeft weer",
+  "options": [
+   "Lift (L) in functie van Weerstand (D)",
+   "CD in functie van CL",
+   "CL in functie van de aanvalshoek",
+   "CD in functie van de Lift (L)"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-48",
+  "topic": "51.1.1.3.4 State that the drag force acts opposite to the direction of the flight path",
+  "question": "De weerstand:",
+  "options": [
+   "Staat loodrecht op de vleugelkoorde",
+   "Is evenwijdig met de relatieve wind",
+   "Staat loodrecht op de relatieve wind",
+   "Is evenwijdig met de vleugelkoorde"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-50",
+  "topic": "51.1.8.1.6 Explain the usage of flaps for take-off and landing",
+  "question": "In finale heeft je bemoeizieke passagier volle flaps gezet, terwijl je 10 graden flaps wou zetten. Wat ga je doen?",
+  "options": [
+   "Terug 10 graden zetten en de passagier verwijtend bekijken",
+   "Volle flaps laten staan en meer motorvermogen geven",
+   "Terug 10 graden zetten en meer motorvermogen geven",
+   "Volle flaps laten staan en aan de stuurknuppel trekken om de baan te halen"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-51",
+  "topic": "51.1.7.5.1 Describe the 'spin' and 'spiral dive' flight states",
+  "question": "In het begin van een spin naar links:",
+  "options": [
+   "Rechtervleugel overtrokken, linker niet",
+   "Beide vleugels overtrokken",
+   "Linkervleugel overtrokken en rechter niet (of minder)",
+   "Geen enkele vleugel overtrokken"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF06-52",
+  "topic": "51.1.7.5.2 List flight situations that might lead to a spin",
+  "question": "In welke vluchttoestand moet men een vliegtuig brengen om het in een spin te brengen?",
+  "options": [
+   "Gedeeltelijke stall, 1 vleugel omlaag",
+   "Hoge neusstand",
+   "Brutale spiraalduik",
+   "Stall"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-54",
+  "topic": "51.1.2.6.1 Explain the reduction in lift (cL) beyond a critical angle of attack by beginning of flow separation",
+  "question": "Een overtrek (stall) zal zich voordoen door:",
+  "options": [
+   "Een wervelende luchtstroom over de bovenkant van de vleugel, die verkleinde lift veroorzaakt",
+   "Versnelling van de luchtstroom aan de onderkant van de vleugel, die verkleinde lift veroorzaakt",
+   "Loskomen van de luchtstroom aan de onderkant van de vleugel, die verkleinde lift veroorzaakt",
+   "Versnelling van de luchtstroom aan de bovenkant van de vleugel, die verkleinde lift veroorzaakt"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-55",
+  "topic": "51.3.1.1.1 Name the axis (Lon/Lat/V) and the corresponding movements (roll, yaw, pitch) of an aircraft",
+  "question": "Een beweging van de stuurknuppel naar rechts doet het vliegtuig naar rechts hellen rond de:",
+  "options": [
+   "Dwarsas",
+   "Langsas",
+   "Topas",
+   "As van de wielen"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-56",
+  "topic": "51.4.1.3.1 Describe the velocities vNO and vNE and how they are indicated",
+  "question": "Welke snelheid is VNE?",
+  "options": [
+   "De snelheid die nooit mag overschreden worden",
+   "De maximale snelheid die de structuur aankan in kruisvlucht",
+   "De snelheid waarbij het landingsgestel wordt neergelaten",
+   "De snelheid waaraan flaps worden neergelaten"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF06-58",
+  "topic": "51.1.1.2.2 Apply Bernoulli's law to the airflow around an aerofoil with regard to speed and change in static and dynamic pressure",
+  "question": "Welke van de vier antwoordopties maakt de zin het meest correct af? Toenemende snelheid verhoogt ook de lift omdat:",
+  "options": [
+   "de verhoogde snelheid van de lucht die over het bovenoppervlak van een vleugel gaat, de statische druk boven de vleugel verlaagt waardoor een groter drukverschil ontstaat tussen het boven- en onderoppervlak.",
+   "lift recht evenredig is met de snelheid.",
+   "de verhoogde snelheid van de relatieve wind de verhoogde weerstand overwint.",
+   "toenemende snelheid de weerstand vermindert."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
  }
 ]

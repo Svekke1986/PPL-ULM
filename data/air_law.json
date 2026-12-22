@@ -836,5 +836,617 @@
   ],
   "correct": 2,
   "images": []
+ },
+ {
+  "id": "FF01-01",
+  "topic": "10.1.1.2.1 Describe the objectives of ICAO",
+  "question": "Hoe heet de organisatie die wereldwijd instaat voor de organisatie en beveiliging van de luchtvaart?",
+  "options": [
+   "FAA",
+   "ICAO",
+   "EASA",
+   "NTSB"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-02",
+  "topic": "10.1.2.1.4 List the most significant parts of EU aviation legislation for private pilots (e.g. FCL, SERA)",
+  "question": "Welke publicatie in de regelgeving moet de Europese piloot naleven?",
+  "options": [
+   "SERA",
+   "SARP",
+   "EASA",
+   "ICAO"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-03",
+  "topic": "10.8.2.1.1 State the primary purpose of the AIP",
+  "question": "Waarmee wordt de regelgeving aan de piloot overgemaakt?",
+  "options": [
+   "SERA",
+   "SARP",
+   "Circulaires",
+   "AIP"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-04",
+  "topic": "10.8.1.1.2 Recall the following definitions aeronautical information circular (AIC), aeronautical information publication (AIP), aeronautical information regulation and control (AIRAC), NOTAM, pre-flight information bulletin (PIB)",
+  "question": "Waarmee wordt een definitieve wijziging aan het AIP doorgevoerd?",
+  "options": [
+   "NOTAM",
+   "AIP supplement",
+   "AIRAC",
+   "Amendement"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-05",
+  "topic": "10.8.2.2.1 Summarise the essential information which leads to the issue of a NOTAM",
+  "question": "Wanneer moeten de NOTAM worden nagekeken?",
+  "options": [
+   "Vóór het uitvoeren van eender welke vlucht",
+   "Enkel vóór het uitvoeren van een IFR-vlucht",
+   "Enkel als het een vlucht betreft die door gecontroleerd luchtruim gepland is",
+   "Enkel als het een vlucht betreft waarvoor een vluchtplan ingediend moet worden"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-06",
+  "topic": "10.8.2.2.1 Summarise the essential information which leads to the issue of a NOTAM",
+  "question": "Wat kondigt men aan met een TRIGGER NOTAM?",
+  "options": [
+   "Een belangrijke gebeurtenis",
+   "Speciale vluchten die zullen uitgevoerd worden",
+   "Militaire vluchten die in het burgerluchtruim zullen plaats vinden",
+   "De publicatie van een amendement"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-07",
+  "topic": "10.7.1.3.13 Describe the purpose for establishing flight information regions (FIRs)",
+  "question": "Wat is de benaming van het Belgische luchtruim?",
+  "options": [
+   "Belgian airspace",
+   "Brussels airspace",
+   "Belgian FIR",
+   "Brussels FIR"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-08",
+  "topic": "10.7.1.3.13 Describe the purpose for establishing flight information regions (FIRs)",
+  "question": "Welke zijn de grenzen van het Belgisch luchtruim?",
+  "options": [
+   "De landsgrenzen van België",
+   "De landsgrenzen van België en het Groothertogdom Luxemburg",
+   "De landsgrenzen van België en het Groothertogdom Luxemburg en 12 NM over zee",
+   "Die zijn er niet aangezien België deel uitmaakt van het Europese luchtruim"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-10",
+  "topic": "10.7.1.3.1 Explain the difference between controlled and uncontrolled airspace",
+  "question": "Wat is een fundamenteel verschil tussen gecontroleerd en niet-gecontroleerd luchtruim?",
+  "options": [
+   "In gecontroleerd luchtruim is er geen afwijking mogelijk van de voorziene route, in niet-gecontroleerd luchtruim wel",
+   "In niet-gecontroleerd luchtruim hoeft nergens rekening mee gehouden te worden, in gecontroleerd luchtruim wel.",
+   "In niet-gecontroleerd luchtruim vliegt geen IFR verkeer, in gecontroleerd luchtruim wel",
+   "In niet-gecontroleerd luchtruim krijg ik informatie, in gecontroleerd luchtruim instructies"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-12",
+  "topic": "10.9.3.1.5 Interpret indications and signals that may be used in a signal area",
+  "question": "Op welke hoogte moet het seinvak van een niet-gecontroleerd vliegveld overvlogen worden?",
+  "options": [
+   "1000 ft AGL",
+   "Dit staat vermeld op de kaart van het veld",
+   "Minimum 500 ft boven de circuithoogte",
+   "1000 ft AMSL"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-13",
+  "topic": "10.9.3.1.5 Interpret indications and signals that may be used in a signal area",
+  "question": "Welk symbool wordt in het seinvak getoond als er zweefvluchten aan de gang zijn?",
+  "options": [
+   "Een halter met twee witte bollen",
+   "Een dubbel wit kruis",
+   "Een halter met twee witte bollen met zwarte streep",
+   "Een dubbel geel kruis"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-14",
+  "topic": "10.9.1.1.2 State the different parts of the 'traffic pattern' (or 'traffic circuit')",
+  "question": "Een standaard circuit wordt gevlogen:",
+  "options": [
+   "Alle bochten naar rechts op 1500 ft AMSL",
+   "Alle bochten naar links op 1500 ft AMSL",
+   "Alle bochten naar rechts op 1000 ft AGL",
+   "Alle bochten naar links op 1000 ft AGL"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-15",
+  "topic": "10.7.1.7.1 State for which aircraft FIS shall be provided",
+  "question": "Een AFIS-veld is een niet-gecontroleerd veld. Wat is het verschil tussen een AFIS-veld en een niet-gecontroleerd veld dat geen AFIS is?",
+  "options": [
+   "Op een AFIS-veld krijg je over de radio officiële vluchtinformatie van een erkende dienst. Op een niet-AFIS-veld niet.",
+   "Er is geen verschil, ze zijn allebei niet-gecontroleerd.",
+   "Op een niet-AFIS-veld mogen ook IFR-vluchten landen.",
+   "Een AFIS-veld heeft geen seinvak"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-16",
+  "topic": "10.7.1.3.6 Describe the dimension and significance of Control Zones (CTR) and the pilot's obigations before/at entering a CTR",
+  "question": "Approach (APP) beheert het luchtruim rond de CTR, zoals de TMA. Welke frequenties zijn daarnaast meestal actief voor de luchthaven van een grote CTR zelf? Duid de meest volledige mogelijkheid aan.",
+  "options": [
+   "Ground - tower",
+   "Approach – ground – tower",
+   "ATIS – approach – ground – tower",
+   "ATIS – ground – tower"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-17",
+  "topic": "10.7.1.3.6 Describe the dimension and significance of Control Zones (CTR) and the pilot's obigations before/at entering a CTR",
+  "question": "Mag een niet-militaire VFR vlucht door een actieve militaire CTR vliegen?",
+  "options": [
+   "Neen.",
+   "Ja, op voorwaarde dat hiervoor toelating wordt verkregen van de betrokken militaire ATC eenheid",
+   "Ja. Zonder specifieke toelating, militair gebied geldt niet voor de burgerluchtvaart.",
+   "Ja, zonder specifieke toelating, op voorwaarde dat er niet binnen een straal van 2 Nm rond het veld wordt gevlogen."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-18",
+  "topic": "10.7.1.3.2 Describe the general structure of the airspace with classes of airspace A-G and their lower/upper horizontal limits",
+  "question": "Welke van volgende stellingen is fout?",
+  "options": [
+   "Een luchthaven kan meer dan één TMA hebben",
+   "Een TMA kan aanzien worden als de “op- of afrit” van een airway.",
+   "Een TMA vindt zijn oorsprong altijd op de grond.",
+   "Om een TMA van klasse C of D binnen te vliegen heb ik toelating nodig."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF01-19",
+  "topic": "10.7.1.3.6 Describe the dimension and significance of Control Zones (CTR) and the pilot's obigations before/at entering a CTR",
+  "question": "De CTR's van de Belgische regionale luchthavens (Antwerpen, Charleroi, Luik, Oostende-Brugge) zijn:",
+  "options": [
+   "Luchtruim klasse A",
+   "Luchtruim klasse C",
+   "Luchtruim klasse D",
+   "Elk van deze CTR's heeft een andere klasse"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-20",
+  "topic": "10.7.1.3.2 Describe the general structure of the airspace with classes of airspace A-G and their lower/upper horizontal limits",
+  "question": "Welke luchtruimklassen leggen geen snelheidsbeperking op?",
+  "options": [
+   "Luchtruim klasse A",
+   "Luchtruim klasse A en B",
+   "Alle gecontroleerde luchtruimklassen",
+   "Enkel de niet-gecontroleerde luchtruimklassen"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF01-24",
+  "topic": "10.6.2.1.1 State when and where the pilot shall operate the transponder",
+  "question": "Om als VFR-vlucht te worden toegelaten in Belgisch civiel gecontroleerd luchtruim van klasse C of D, moet het toestel uitgerust zijn met:",
+  "options": [
+   "Enkel radio",
+   "Enkel transponder",
+   "Transponder met mode S en radio",
+   "Transponder met mode A of C of S en radio"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF01-25",
+  "topic": "10.7.1.8.1 Explain the procedure for communication failure",
+  "question": "Welke van onderstaande handelingen behoort niet tot deze die moeten uitgevoerd worden bij een VFR vlucht, die te maken krijgt met radio uitval in gecontroleerd luchtruim?",
+  "options": [
+   "Transponder op 7600 zetten",
+   "Verder vliegen maar dan volgens de IFR-regels",
+   "Landen op het dichtstbijzijnde veld",
+   "Na het landen zo snel mogelijk een ATC-eenheid verwittigen dat men veilig geland is"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-27",
+  "topic": "10.9.1.1.1 Define the terms 'aerdrome traffic', 'aerodrome elevation', 'runway', 'taxi holding point'",
+  "question": "Welke van onderstaande delen van een luchthaven behoren tot het manoeuvreerterrein?",
+  "options": [
+   "Baan – taxibaan",
+   "Baan – taxibaan – platform",
+   "Platform – bewegingsgebied",
+   "Alle plaatsen op het luchtvaartterrein maken daar deel van uit"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-28",
+  "topic": "10.9.3.2.3 Describe the characteristics of: RWY-centre-line markings, THR markings, touchdown-zone (TDZ) markings, RWY-side-stripe markings; TWY-centre-line markings, RWY holding position markings, aircraft-stand markings",
+  "question": "Wat betekent onderstaande markering indien ontmoet op een gecontroleerd veld?",
+  "options": [
+   "Men mag de volle lijnen voorbij op eigen verantwoordelijkheid, nadat er eerst een stilstand voor werd gemaakt. De streeplijnen mag men voorbij zonder voorafgaande stilstand.",
+   "Aan de volle lijn moet er gestopt worden. Om deze voorbij te rijden moet er toelating zijn van ATC. De streeplijn mag voorbijgereden worden zonder stoppen.",
+   "Men mag deze lijnen in beide richtingen voorbij zonder toelating van ATC op voorwaarde dat de baan vrij is.",
+   "In beide richtingen is een toelating van ATC vereist om de lijnen te mogen voorbijrijden."
+  ],
+  "correct": 1,
+  "images": [
+   "img/air_law/ff01-28.png"
+  ],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF01-30",
+  "topic": "10.5.5 Signals and interception of civil aircraft",
+  "question": "De seingever (marshaller) brengt beide armen op een normaal tempo tot boven het hoofd tot ze elkaar kruisen. Wat is hiervan de betekenis?",
+  "options": [
+   "Stop",
+   "Emergency stop",
+   "Stopblokken zijn geplaatst",
+   "Vertraag"
+  ],
+  "correct": 0,
+  "images": [
+   "img/air_law/ff01-30.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-31",
+  "topic": "10.9.5.1.2 Describe the pre-THR marking (including colours) when the surface before the THR should not be used",
+  "question": "Vóór een baandrempel liggen meerdere gele pijlvormige markeringen. Wat is hiervan de betekenis?",
+  "options": [
+   "Dit is extra ruimte die enkel mag gebruikt worden om tot stilstand te komen wanneer de take off van een vliegtuig (vanuit de tegenovergestelde richting) afgebroken wordt.",
+   "Mag enkel gebruikt worden voor taxiën en opstijgen",
+   "Mag enkel gebruikt worden tijdens het taxiën",
+   "Ze duiden een verplaatste baandrempel aan"
+  ],
+  "correct": 0,
+  "images": [
+   "img/air_law/ff01-31.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-32",
+  "topic": "10.9.3.3.4 Explain the characteristics (color and fixed/flashing) of: RWY-edge lights; RWY-THR and wing-bar lights, RWY-end lights, RWY-centre-line lights, RWY-lead-in lights, RWY-TDZ lights, TWY-centre-line lights, TWY-edge lights, stop bars",
+  "question": "In welke kleur worden 's nachts de uiterste randen van een taxibaan weergegeven?",
+  "options": [
+   "Geel",
+   "Groen",
+   "Blauw",
+   "Rood"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-33",
+  "topic": "10.9.3.3.4 Explain the characteristics (color and fixed/flashing) of: RWY-edge lights; RWY-THR and wing-bar lights, RWY-end lights, RWY-centre-line lights, RWY-lead-in lights, RWY-TDZ lights, TWY-centre-line lights, TWY-edge lights, stop bars",
+  "question": "Met welke kleur wordt 's nachts het einde van de baan aangeduid?",
+  "options": [
+   "Geel",
+   "Groen",
+   "Blauw",
+   "Rood"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-35",
+  "topic": "10.6.1.2.2 Explain when a flight altitude should be selected in terms of ALT and when in terms of FLs, and when to switch between ALT and FL",
+  "question": "Een vlucht in niet-gecontroleerd luchtruim gaat door op 2000 ft AGL. Welke luchtdrukinstelling hebben we hier op de hoogtemeter?",
+  "options": [
+   "QNH",
+   "QFE",
+   "QNH of QFE",
+   "Druk van de standaardatmosfeer"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-36",
+  "topic": "10.6.1.2.4 State the correct flight altitude with regard to semi-circular rules for a given routing",
+  "question": "Welk kruisniveau is juist voor een VFR-vlucht in Belgisch gecontroleerd luchtruim met een magnetische track van 090°, als ATC niets anders opdraagt?",
+  "options": [
+   "4500 ft",
+   "FL 75",
+   "FL 80",
+   "FL 70"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-37",
+  "topic": "10.5.3.1 Rules - SERA",
+  "question": "Wat vul je in het vluchtplan in vak 15 (level) in als je een vlucht wilt maken op 2000 ft AGL in het niet-gecontroleerde luchtruim?",
+  "options": [
+   "A020",
+   "F020",
+   "VFR",
+   "A002"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-39",
+  "topic": "10.7.1.3.11 Describe the characteristics of a Radio Mandatory Zone (RMZ) and the pilot's obigations before/at entering a RMZ",
+  "question": "Wat verstaat men onder een RMZ en een TMZ?",
+  "options": [
+   "RMZ: radio is toegelaten / TMZ: transponder is toegelaten",
+   "RMZ: radio is verplicht / TMZ: transponder is verplicht",
+   "RMZ: radio is toegelaten / TMZ: transponder is verplicht",
+   "RMZ: radio is verplicht / TMZ: transponder is toegelaten"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-40",
+  "topic": "10.7.1.3.7 Explain the implications of danger-, restricted- and prohibited areas to the planned routing",
+  "question": "Wanneer is een verboden gebied (prohibited area) verboden?",
+  "options": [
+   "Tijdens de uren vermeld in de AIP en aangekondigd in de NOTAM",
+   "Tussen zonsopgang en zonsondergang",
+   "Altijd",
+   "Enkel op weekdagen"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-41",
+  "topic": "10.7.1.3.9 Describe how to obtain information about activation status of restricted areas (e.g. NOTAMs and interpretation thereof)",
+  "question": "Wanneer zijn militaire gebieden zoals LFA, HTA, ... actief?",
+  "options": [
+   "Tijdens de uren vermeld in de AIP en aangekondigd in de NOTAM",
+   "Tussen zonsopgang en zonsondergang",
+   "Altijd",
+   "Enkel op weekdagen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-44",
+  "topic": "10.5.4.1.3 Apply the right-of-way- and collision aviodance rules to given examples",
+  "question": "Welke van onderstaande verkeersregels is correct met betrekking tot verkeer op de grond?",
+  "options": [
+   "Wegverkeer heeft altijd voorrang op vliegverkeer",
+   "Landende en opstijgende vliegtuigen hebben altijd voorrang op verkeer op de grond",
+   "Een luchtballon klaar om op te stijgen heeft voorrang op een landend vliegtuig",
+   "De follow me car heeft altijd voorrang op taxiënde vliegtuigen"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-45",
+  "topic": "10.5.3.1.5 Explain the difference between 'populated' and 'unpopulated areas'",
+  "question": "Wat is de minimum hoogte die moet aangehouden worden bij het overvliegen van een grote bijeenkomst van personen?",
+  "options": [
+   "1000 ft AMSL",
+   "500 ft AMSL",
+   "1000 ft AGL",
+   "500 ft AGL"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-46",
+  "topic": "10.5.4.1.1 State the flight visibility to be maintained during VFR flight in a given airspace",
+  "question": "Wat is het minimale vliegzicht dat je in luchtruim klasse G onder 10 000 ft AMSL moet hebben om aan de zichtvoorschriften (VMC) te voldoen?",
+  "options": [
+   "8000m",
+   "5000 ft",
+   "5000m",
+   "8000ft"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-47",
+  "topic": "10.4.1.1.5 List the duties and responsibilities of the PIC with regard to NCO.GEN.105",
+  "question": "Welk van onderstaande is geen verplicht instrument/apparaat dat bij een VFR vlucht aan boord moet zijn?",
+  "options": [
+   "Een kunstmatige horizon",
+   "Een klok die uren, minuten en seconden aanduidt",
+   "Een snelheidsmeter",
+   "Een hoogtemeter"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-49",
+  "topic": "10.5.3.1.2 Describe the lights, including their angles, to be displayed by aircraft",
+  "question": "Vanuit de cockpit zie je 's nachts bij een ander toestel tegelijk een rood en een groen navigatielicht. Wat besluit je hieruit?",
+  "options": [
+   "Er vliegt een toestel naar mij toe",
+   "Er vliegt een toestel van mij weg",
+   "Er vliegt een toestel naar links",
+   "Er vliegt een toestel naar rechts"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-50",
+  "topic": "10.4.2.3.7 State the period of validity of a SEP(land) / TMG class rating or or helicopter type rating",
+  "question": "Na een bepaalde tijd moet elke piloot een bekwaamheidsproef (proficiency check) afleggen met een examinator. Wat vervalt er indien dit niet gebeurd is?",
+  "options": [
+   "Het medisch certificaat",
+   "De vergunning",
+   "De vergunning en de bevoegdverklaring",
+   "De bevoegdverklaring"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-52",
+  "topic": "10.4.2.3.14 State the flight experience required for a pilot to carry passengers",
+  "question": "Indien een piloot niet voldoet aan de 90-dagenregel, wat zijn dan de gevolgen?",
+  "options": [
+   "Hij/zij mag niet meer vliegen alvorens een testvlucht met instructeur/examinator te hebben gedaan",
+   "Hij/zij moet opnieuw een aantal uren vliegles volgen. Het aantal hangt af van de duur van de periode waarin niet is gevlogen",
+   "Hij/zij mag wel nog vliegen maar geen passagiers meer meenemen. Dit kan opnieuw na het nodige aantal opstijgingen en landingen te hebben gedaan om aan het minimum aantal te voldoen, en dit zonder instructeur/examinator.",
+   "Hij/zij mag wel nog vliegen maar geen passagiers meer meenemen. Dit kan opnieuw enkel na het nodige aantal opstijgingen en landingen te hebben gedaan om aan het minimum aantal te voldoen, verplicht met instructeur/examinator."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-56",
+  "topic": "10.10.1.1.2 Recall the definitions of the following terms: INCERFA, ALERFA, DETRESFA",
+  "question": "Welke is de juiste volgorde van de verschillende alarmfases?",
+  "options": [
+   "INCERFA – ALERFA – DETRESFA",
+   "ALERFA – INCERFA – DETRESFA",
+   "DETRESFA – ALERFA – INCERFA",
+   "ALERFA – DETRESFA – INCERFA"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-57",
+  "topic": "10.7.1.8 Procedures related to emergencies, communication failure and contingencies",
+  "question": "Op welke frequentie moet men de mayday call maken in geval van nood?",
+  "options": [
+   "Op de frequentie die geselecteerd staat tijdens het voorval",
+   "Op de noodfrequentie 121,5 MHz",
+   "Op de frequentie van de ELT (emergency locator transmitter)",
+   "Op een frequentie naar keuze"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-58",
+  "topic": "10.10.3.1.1 Explain the 'ground-air visual signal code' for use by survivors",
+  "question": "Met welk symbool geeft een persoon in nood aan dat hij/zij medische hulp nodig heeft?",
+  "options": [
+   "L",
+   "V",
+   "X",
+   "++"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF01-59",
+  "topic": "10.10.3.1.1 Explain the 'ground-air visual signal code' for use by survivors",
+  "question": "Met welke symbolen geeft de SAR eenheid weer dat de operatie voltooid is?",
+  "options": [
+   "++",
+   "XX",
+   "LL",
+   "LLL"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
  }
 ]

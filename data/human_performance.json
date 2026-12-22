@@ -548,5 +548,595 @@
   "images": [
    "img/human_performance/665670_0.jpeg"
   ]
+ },
+ {
+  "id": "FF02-01",
+  "topic": "20.2.1.1.3 State the effects of increasing altitude on the overall pressure and partial pressures of the various gases in the atmosphere",
+  "question": "Zuurstof in de atmosfeer: welke stelling is juist?",
+  "options": [
+   "Het procentuele zuurstofgehalte daalt met de hoogte.",
+   "Het procentuele zuurstofgehalte blijft gelijk, maar de partiële zuurstofdruk daalt evenredig met de afname van de barometrische druk, tot op zeer grote hoogte.",
+   "De partiële zuurstofdruk blijft behouden tot op 10 000 ft.",
+   "Geen enkele van de vorige stellingen is juist."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-02",
+  "topic": "20.2.1.2.3 Explain the role of carbon dioxide in the control and regulation of respiration",
+  "question": "Van zeeniveau tot 10 000 ft MSL stuurt het ademhalingscentrum de ademhaling aan op basis van:",
+  "options": [
+   "het koolzuurgasgehalte (CO2) in het bloed",
+   "het zuurstofgehalte in het bloed",
+   "het bloedsuikergehalte in het bloed",
+   "de luchtdruk"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-03",
+  "topic": "20.2.1.2.5 State that healthy people are able to compensate for altitudes up to approximately 10.000-12.000 ft ('disturbence threshold')",
+  "question": "Vanaf welke hoogte begint het zuurstofgehalte van ons bloed gevoelig te dalen en moeten we voorzorgen nemen tegen hypoxie?",
+  "options": [
+   "6 000 ft MSL",
+   "10 000 ft MSL",
+   "18 000 ft MSL",
+   "34 000 ft MSL"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-04",
+  "topic": "20.2.1.2.13 State the symptoms of hypoxia",
+  "question": "Waardoor brengt hypoxie op grote hoogte de vliegveiligheid in gevaar?",
+  "options": [
+   "Door uitschakeling (incapacitatie) door bonzende hoofdpijn, misselijkheid tot braken.",
+   "Door duizeligheid, tintelingen, hartkloppingen en spiertrekkingen.",
+   "Door het risico op een plots bewustzijnsverlies en bij ouderen het risico op een hartinfarct.",
+   "Door geheugenstoornissen, trager denken, meer fouten maken, verkeerde inschattingen en verminderde zelfkritiek, terwijl je dit allemaal niet beseft en verder geen last ondervindt."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-05",
+  "topic": "20.2.1.1.3 State the effects of increasing altitude on the overall pressure and partial pressures of the various gases in the atmosphere",
+  "question": "Fysiologische hoogtegrenzen: het ademen van gewone lucht op zeeniveau geeft hetzelfde zuurstofaanbod als het ademen van zuivere zuurstof tot op een hoogte van:",
+  "options": [
+   "10 000 ft",
+   "18 000 ft",
+   "34 000 ft",
+   "40 000 ft"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-06",
+  "topic": "20.2.1.2.15 List the factors that cause hyperventilation",
+  "question": "Hyperventilatie:",
+  "options": [
+   "is altijd het gevolg van emotie, angst, pijn of ongemak.",
+   "leidt tot een zuurstofvergiftiging.",
+   "is volkomen goedaardig.",
+   "wordt vaak veroorzaakt door een emotie, maar is ook een onvermijdelijk gevolg van hypobare hypoxie."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-07",
+  "topic": "20.2.1.2.13 State the symptoms of hypoxia",
+  "question": "Je vliegt met een copiloot op 18 000 ft in een niet-gepressuriseerde cockpit en jullie dragen een zuurstofmasker. Na enige tijd voel je een zwaar gevoel in je hoofd, je wordt suf, draaierig, loom en moe, met tintelingen rond de mond. Wat doe je?",
+  "options": [
+   "Dit is hypoxie tot het tegendeel bewezen is: daal onmiddellijk tot de MSA (minimum safe altitude), indien mogelijk tot 10 000 ft of lager, en zet de zuurstofconcentratie op maximaal.",
+   "Het gaat zeker om een CO-vergiftiging: zet de cabineverwarming af, ventileer maximaal, voer de zuurstofconcentratie op tot 100 % en wijk uit naar het dichtstbijzijnde geschikte vliegveld.",
+   "Als je collega geen klachten heeft, is er geen risico: laat hem of haar overnemen en neem wat rust; de vlucht kan verdergezet worden zoals gepland.",
+   "Dit zijn de typische symptomen van hyperventilatie en het probleem is dus goedaardig: laat je collega overnemen en probeer rustig te ademen."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-08",
+  "topic": "20.2.1.1.3 State the effects of increasing altitude on the overall pressure and partial pressures of the various gases in the atmosphere",
+  "question": "Tijdens de kruisvlucht is de cabinedruk in een gepressuriseerd verkeersvliegtuig ongeveer gelijk aan de barometrische druk op een hoogte van:",
+  "options": [
+   "MSL",
+   "6 000 tot 8 000 ft",
+   "10 000 ft",
+   "25 000 ft"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-09",
+  "topic": "20.2.1.2.6 Explain which body functions are impaired above the disturbence threshold",
+  "question": "Wat moet je doen bij een plotse decompressie op 30 000 ft?",
+  "options": [
+   "Onmiddellijk een zuurstofmasker voor je houden en daarbij eerst voor de passagiers zorgen.",
+   "Een zuurstofmasker opzetten en goed bevestigen, snel dalen en dan voor de passagiers zorgen.",
+   "Maximaal ventileren en na de landing uit voorzorg een arts raadplegen tegen decompressieziekte.",
+   "Dit hangt af van de tijd van nuttig bewustzijn in functie van de hoogte."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-10",
+  "topic": "20.2.1.2.20 List the effects of positive and negative acceleration (G-load)",
+  "question": "Tolerantie voor g-krachten tijdens vliegmanoeuvres: welke combinatie wordt het minst goed verdragen, bij eenzelfde grootte van de g-kracht?",
+  "options": [
+   "negatieve g-krachten van korte duur (< 1 s)",
+   "negatieve g-krachten van langere duur (≥ 10 s)",
+   "positieve g-krachten van korte duur (< 1 s)",
+   "positieve g-krachten van langere duur (≥ 10 s)"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-11",
+  "topic": "20.2.1.1.4 State the physiological significance of the following laws: Boyle's Law, Dalton's Law, Henry's Laws, the General Gas Law",
+  "question": "Decompressieziekte kan optreden:",
+  "options": [
+   "vanaf een hoogte van 10 000 ft.",
+   "vanaf een hoogte van 18 000 ft.",
+   "vanaf 18 000 ft, of ook lager kort na het (diep)zeeduiken.",
+   "op elke hoogte: de stijgsnelheid is bepalend."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-12",
+  "topic": "20.2.3.1.1 State the pilot's responsibility of assessing his/her own health status before attempting the flight",
+  "question": "Voor een vlucht na een diepzeeduik geldt het volgende:",
+  "options": [
+   "Er is geen wachttijd nodig wanneer je trapsgewijs uit het water bent opgestegen.",
+   "Een wachttijd van 24 uur is voldoende.",
+   "Voor een vlucht in een gepressuriseerd vliegtuig is geen wachttijd nodig.",
+   "Als je regelmatig duikt, is een wachttijd van 12 uur voldoende."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-13",
+  "topic": "20.2.2.2.3 Define 'accommodation'",
+  "question": "Accommodatie van het oog in een leeg gezichtsveld (grote hoogte, nevel, nacht ...): als je je niet op een bepaald punt concentreert, stellen de ogen zich automatisch scherp op:",
+  "options": [
+   "1 tot 2 m",
+   "10 m",
+   "1 nautical mile",
+   "oneindig"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-14",
+  "topic": "20.2.2.2.3 Define 'accommodation'",
+  "question": "Presbyopie:",
+  "options": [
+   "wordt vanaf de leeftijd van ongeveer 45 jaar verholpen met een leesbril.",
+   "is de wetenschappelijke term voor bijziendheid.",
+   "betekent nachtblindheid.",
+   "betekent gehoorverlies op oudere leeftijd."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-15",
+  "topic": "20.2.3.1.1 State the pilot's responsibility of assessing his/her own health status before attempting the flight",
+  "question": "Welke regel geldt voor piloten die een bril of contactlenzen dragen?",
+  "options": [
+   "Vermelding op het medisch certificaat en een reservebril bij de hand.",
+   "Een reservebril bij de hand.",
+   "Vermelding op het medisch certificaat en een reservebril of reservecontactlenzen bij de hand.",
+   "Alleen bij een correctie voor bijziendheid mag je met een bril blijven vliegen."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-16",
+  "topic": "20.2.2.2.11 List the factors that may degrade visual acuity and the importance of 'lookout'",
+  "question": "Wat moet je weten om andere vliegtuigen tijdig op te merken en botsingen te vermijden?",
+  "options": [
+   "Verleg regelmatig je blik en kijk bij mistig weer of nevel regelmatig naar een vleugeltip.",
+   "Alles wat niet beweegt of niet groter wordt in je gezichtsveld, vormt geen gevaar.",
+   "Als je bij nacht een lichtpunt ziet, blijf je ernaar kijken en verlies je het nooit uit het oog.",
+   "Vertrouw op je ervaring en laat je nooit afleiden door passagiers."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-17",
+  "topic": "20.2.3.3.7 Explain why the effects of otic barotrauma can be worse in the descent",
+  "question": "Het risico op aerotitis (barotrauma van het middenoor) is het grootst:",
+  "options": [
+   "tijdens het dalen",
+   "tijdens het stijgen",
+   "na inname van een antihistaminicum (onder andere tegen luchtziekte)",
+   "in een lagedrukgebied"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-18",
+  "topic": "20.2.2.5.4 Describe the term 'illusion' and give examples",
+  "question": "Autokinese betekent:",
+  "options": [
+   "bewegingsziekte.",
+   "de diepe gevoeligheid of proprioceptie.",
+   "een illusie die ertoe kan leiden dat de piloot een toestand van autorotatie niet kan stoppen.",
+   "de illusie waarbij een geïsoleerd lichtpunt waarop je je fixeert, lijkt te bewegen."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-19",
+  "topic": "20.2.2.5.8 List approach and landing illusions for slope of the runway, black-hole approach and terrain around runway",
+  "question": "Op basis van afstand en afgelezen hoogte zit je in de eindnadering op het juiste daalpad, met andere woorden op een glideslope van 3°. Welke situatie kan je de valse indruk geven dat je te hoog aanvliegt?",
+  "options": [
+   "Regen en een landingsbaan in een verlaten omgeving.",
+   "Een bredere landingsbaan dan gewoonlijk.",
+   "Een landingsbaan die iets naar beneden helt.",
+   "Geen enkele van de vorige situaties."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-21",
+  "topic": "20.2.2.4.4 Describe suitable actions to counteract the symptoms of air sickness",
+  "question": "Luchtziekte: welke stelling is juist?",
+  "options": [
+   "Als je er gevoelig voor bent, ben je niet geschikt voor een loopbaan als piloot.",
+   "Als je leert vliegen, vlieg je beter eerst een paar keer mee voor je zelf begint te leren sturen.",
+   "Als je solo vliegt, mag je geen medicatie tegen luchtziekte genomen hebben.",
+   "Als je er gevoelig voor bent, eet je beter niets meer in de uren voor de vlucht."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF02-22",
+  "topic": "20.2.3.4.6 State considerations to be made when using self-medication, e.g. prior contact to an aeromedical examiner",
+  "question": "Je mag vliegen terwijl je medicatie neemt:",
+  "options": [
+   "als de arts die ze voorschreef weet dat je piloot bent.",
+   "zolang die medicatie ook zonder voorschrift verkrijgbaar is.",
+   "als je geen bijwerkingen ondervindt van die medicatie (terug te vinden op de bijsluiter).",
+   "mits akkoord van een luchtvaartgeneeskundige (AME)."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-01",
+  "topic": "20.3.2.1.1 Name and explain the factors that influence human reliability",
+  "question": "Uit statistieken blijkt dat de menselijke factor verantwoordelijk is voor:",
+  "options": [
+   "50 % van de vliegtuigongevallen",
+   "70 % van de vliegtuigongevallen",
+   "30 % van de vliegtuigongevallen",
+   "geen enkel vliegtuigongeval"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-02",
+  "topic": "20.3.3.1.3 Describe the main error sources and limits in an individual's decision-making mechanism",
+  "question": "Vliegtuigongevallen zijn meestal het gevolg van een tekort aan:",
+  "options": [
+   "een goede beoordeling of beslissing",
+   "veilig vliegtuigonderhoud",
+   "interpersoonlijke relaties",
+   "fysieke en mentale vaardigheden"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-03",
+  "topic": "20.3.4.1.1 Explain the need for being aware of not only one's own performance but that of others before and during a flight and the possible consequences or risks",
+  "question": "Wie is verantwoordelijk voor de veiligheid in de luchtvaart?",
+  "options": [
+   "de piloot",
+   "de piloot en het onderhoudspersoneel",
+   "het grondpersoneel en ATC",
+   "alle mogelijke betrokkenen"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-04",
+  "topic": "20.3.1.1.2 Differentiate between 'selective' and 'divided' attention",
+  "question": "Welke handelingen kunnen gelijktijdig uitgevoerd worden zonder dat ze elkaar beïnvloeden?",
+  "options": [
+   "een horizontale vlucht rechtdoor aanhouden en ondertussen een complex probleem oplossen",
+   "gelijktijdig aandachtig lezen en luisteren",
+   "frequenties in het werkgeheugen onthouden terwijl je praat",
+   "een complex probleem oplossen terwijl je praat"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-06",
+  "topic": "20.3.3.1.3 Describe the main error sources and limits in an individual's decision-making mechanism",
+  "question": "Welke van de volgende uitspraken zijn correct?\nUitspraak 1. De eerste informatie bepaalt vaak hoe de volgende informatie zal worden geëvalueerd.\nUitspraak 2. Als iemand een besluit heeft genomen, zal tegenstrijdige informatie niet gemakkelijk de aandacht krijgen die ze nodig heeft.\nUitspraak 3. Bij veel stress heeft de aandacht de neiging zich te vernauwen en vermindert de informatiestroom naar de centrale beslisser.",
+  "options": [
+   "1, 2 en 3 zijn correct.",
+   "2 en 3 zijn correct.",
+   "1 en 2 zijn correct.",
+   "1 en 3 zijn correct."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-07",
+  "topic": "20.3.5.1.2 Describe the factors that determine an individual's behaviour",
+  "question": "Het op een na laagste niveau van de behoeftepiramide van Maslow is:",
+  "options": [
+   "fysiologische behoeften",
+   "behoefte aan veiligheid en zekerheid",
+   "behoefte aan liefde en genegenheid (sociale behoeften)",
+   "behoefte aan waardering (zelfrespect)"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-08",
+  "topic": "20.3.5.1.2 Describe the factors that determine an individual's behaviour",
+  "question": "De behoeftehiërarchie van Maslow stelt het volgende:",
+  "options": [
+   "behoeften hoger in de hiërarchie worden eerst gewekt en moeten eerst worden vervuld",
+   "behoeften in het midden van de hiërarchie worden eerst gewekt en moeten eerst worden vervuld",
+   "behoeften lager in de hiërarchie worden eerst gewekt en moeten eerst worden vervuld",
+   "elk niveau kan worden gewekt en het maakt niet uit welk eerst vervuld wordt"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-09",
+  "topic": "20.3.5.1.1 Define and distinguish between 'personality', 'attitude' and 'behaviour'",
+  "question": "Persoonlijkheid is gebaseerd op: 1. erfelijkheid; 2. kinderjaren; 3. opvoeding; 4. ervaring.",
+  "options": [
+   "geen van de bovengenoemde",
+   "1, 2 en 4",
+   "alle bovengenoemde",
+   "2, 3 en 4"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF03-10",
+  "topic": "20.3.5.1.1 Define and distinguish between 'personality', 'attitude' and 'behaviour'",
+  "question": "Een attitude of houding is:",
+  "options": [
+   "een deel van iemands persoonlijkheid en kan bij een volwassene niet worden veranderd",
+   "de gebruikelijke reactie van iemand op een situatie, persoon of object",
+   "hetzelfde als gedrag",
+   "stabiel en kan bij een volwassene niet worden gewijzigd"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-11",
+  "topic": "20.3.5.1.1 Define and distinguish between 'personality', 'attitude' and 'behaviour'",
+  "question": "Welke van de volgende uitspraken is juist?",
+  "options": [
+   "Persoonlijkheid is gemakkelijk te veranderen.",
+   "Attitudes veranderen op lange termijn niet.",
+   "Gedrag is het uiterlijke resultaat van persoonlijkheid en attitudes.",
+   "Houding is het uiterlijke resultaat van gedrag en persoonlijkheid."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-12",
+  "topic": "20.3.6.1.5 State that the stress experienced as a result of particular demands varies among individuals",
+  "question": "Je hebt een stressvolle situatie één keer met succes overwonnen. Hoe zal je reageren als je een tweede keer in dezelfde of een vergelijkbare situatie terechtkomt?",
+  "options": [
+   "Er zal weinig verschil zijn.",
+   "Je weet wat je te wachten staat en bent al vooraf gestrest, waardoor de stress toeneemt.",
+   "Je voelt je zelfzekerder en daardoor vermindert de stress.",
+   "Het hangt af van het individu."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-13",
+  "topic": "20.2.2.1.1 Describe the role of the autonomic nervous system",
+  "question": "Het sympathische zenuwstelsel veroorzaakt bij stress de volgende reacties:",
+  "options": [
+   "gebrek aan concentratie, mentale blokkades of fixatie, vergeetachtigheid, onvermogen om prioriteiten te stellen of beslissingen te nemen",
+   "rusteloosheid, nerveus gelach, beven, impulsief en agressief gedrag, prikkelbaarheid, taken trager of niet uitvoeren, gejaagde gebaren",
+   "misselijkheid, indigestie, diarree",
+   "droge mond, opvliegers, zweten, verhoogde hartslag en ademhalingsproblemen"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-14",
+  "topic": "20.3.6.1.3 Describe the relationship between stress and performance",
+  "question": "Welke vorm heeft de grafiek die het verband toont tussen opwinding (stress) en prestatie?",
+  "options": [
+   "een U-vormige grafiek",
+   "een omgekeerde U-vormige grafiek",
+   "een rechte lijn van 45°",
+   "een M-vormige grafiek"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-15",
+  "topic": "20.3.6.1.1 Explain the term 'stress' and why stress is a natural human reaction",
+  "question": "Stressoren zijn:",
+  "options": [
+   "alleen externe factoren",
+   "alleen interne factoren",
+   "noch externe noch interne factoren",
+   "zowel interne als externe factoren"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-16",
+  "topic": "20.3.3.1.4 Describe the influences exerted by other group members on an individuals decision-making process ('risky shift')",
+  "question": "Als een groep met gemiddelde vaardigheden een beslissing neemt, is die dan waarschijnlijk beter of slechter dan de beslissing die de individuele leden nemen?",
+  "options": [
+   "slechter",
+   "het kan beide kanten op",
+   "in 75 % van de gevallen beter",
+   "beter"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF03-17",
+  "topic": "20.3.4.2.2 State the importance and problems of non-verbal communication",
+  "question": "Metacommunicatie:",
+  "options": [
+   "is niet van belang in de cockpit",
+   "bestaat uit snelkoppelingen",
+   "vormt een belemmering voor interne conflicten",
+   "is aanvullend (complementair) aan verbale communicatie"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-18",
+  "topic": "20.3.4.1.3 Identify factors that influence one's situation awareness both positively and negatively",
+  "question": "Een van de belangrijkste factoren die het situationeel bewustzijn kunnen verstoren, is:",
+  "options": [
+   "weerpatronen",
+   "interpersoonlijke verschillen",
+   "hoop, wensen en verlangens",
+   "een slechte lay-out van de instrumenten"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-19",
+  "topic": "20.3.6.1.5 State that the stress experienced as a result of particular demands varies among individuals",
+  "question": "De manier waarop iemand stress ervaart:",
+  "options": [
+   "hangt alleen af van de huidige situatie",
+   "is de objectieve beoordeling van een situatie en van het ingeschatte vermogen om ermee om te gaan",
+   "is de subjectieve beoordeling van een situatie en van het ervaren vermogen om ermee om te gaan",
+   "hangt af van het opwindingsniveau van de persoon"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-20",
+  "topic": "20.3.4.2.1 Define the terms 'communication' and 'closed-loop'",
+  "question": "Welk element in communicatie laat zien dat informatie ontvangen en begrepen is?",
+  "options": [
+   "codering",
+   "decodering",
+   "synchronisatie",
+   "feedback"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-21",
+  "topic": "20.3.2.2.1 Explain the concept of the 'error chain' ('swiss cheese' model)",
+  "question": "Een systeem is fouttolerant wanneer:",
+  "options": [
+   "zijn veiligheidssysteem te foutgevoelig is.",
+   "zijn veiligheidssysteem rekening heeft gehouden met alle statistisch waarschijnlijke fouten.",
+   "het gevolg van een fout de veiligheid niet ernstig in gevaar brengt.",
+   "latente fouten geen ernstige gevolgen hebben voor de veiligheid."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF03-22",
+  "topic": "20.3.5.2.1 Explain dangerous attitudes in aviation, e.g. impulsivity, invulnerability, complacency, resignation",
+  "question": "Zelfgenoegzaamheid (complacency) bij automatisering betekent dat:",
+  "options": [
+   "het bewaken van de situatie en het kruiscontroleren afnemen omdat men gelooft dat het automatische systeem onfeilbaar is.",
+   "automatisering vaak voor grotere vertragingen zorgt tussen de handelingen van de bemanning en het uiteindelijke effect.",
+   "het bewaken van de situatie en het kruiscontroleren afnemen door de complexiteit van het systeem en het slechte mentale beeld van de onderliggende werking.",
+   "automatisering het vliegtuig vlotter en nauwkeuriger bestuurt dan een mens."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
  }
 ]

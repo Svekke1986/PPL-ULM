@@ -1191,5 +1191,1106 @@
   ],
   "correct": 1,
   "images": []
+ },
+ {
+  "id": "FF12-01",
+  "topic": "91.3.2.4.1 Calculate fuel consumption from appropriate values given, using an electronic calculator or the mechanical flight calculator",
+  "question": "Het gemiddeld brandstofverbruik van een vliegtuig bedraagt 262 pond per uur. Bepaal hoeveel extra vliegtijd de installatie van een extra brandstoftank van 124 Amerikaanse gallons (US gallon) kan opleveren. Het vliegtuig gebruikt brandstof van het type 100LL AVGAS met een dichtheid of specifieke massa van 0,72 (specific gravity 0.72).",
+  "options": [
+   "02 uur 43 minuten",
+   "05 uur 35 minuten",
+   "02 uur 51 minuten",
+   "02 uur 26 minuten"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-02",
+  "topic": "91.3.2.4.1 Calculate fuel consumption from appropriate values given, using an electronic calculator or the mechanical flight calculator",
+  "question": "Wanneer het brandstofverbruik 91 pond per uur bedraagt bij een snelheid van 168 knopen, hoeveel massa aan brandstof is er dan nodig om een afstand van 200 Engelse landmijlen (Statute Miles) te overbruggen? De brandstofdichtheid bedraagt 0.91.",
+  "options": [
+   "103,42 pond",
+   "88,37 pond",
+   "94,11 pond",
+   "108,33 pond"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-03",
+  "topic": "91.1.2.2.6 List examples from the earth's coordinate grid for great circles, small circles and rhumb lines",
+  "question": "Breedtecirkels of parallelcirkels, behalve de Evenaar, zijn:",
+  "options": [
+   "Zowel loxodromen (Rhumb Lines) als orthodromen (grote cirkels)",
+   "Orthodromen of grote cirkels",
+   "Loxodromen (Rhumb Lines)",
+   "Noch loxodromen (Rhumb Lines), noch orthodromen (grote cirkels)"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-06",
+  "topic": "91.1.5.3.2 Calculate distances along any meridian with latitudes given between to positions",
+  "question": "De afstand tussen het punt A (N51°26,3' E003°13,0') en het punt B (N49°44,7' E003°13,0') bedraagt:",
+  "options": [
+   "100,6 kilometer",
+   "188,2 kilometer",
+   "201,2 kilometer",
+   "152,3 kilometer"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-07",
+  "topic": "91.1.3.2.3 State that a difference in longitude of 15 degrees corresponds to the angle the earth is turning around its axis within 1 hour",
+  "question": "Wat is de overeenstemmende UTC-tijd met 10u30 LMT van een waarnemer op 45° westerlengte?",
+  "options": [
+   "10:30 uur UTC",
+   "08:30 uur UTC",
+   "07:30 uur UTC",
+   "13:30 uur UTC"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-08",
+  "topic": "91.3.2.6.1 With CAS, OAT and Pressure ALT given, determine TAS using the mechanical flight calculator and vice versa",
+  "question": "De drukhoogte (Pressure Altitude) bedraagt 5 000 voet en de (verbeterde) buitentemperatuur (Corrected Outside Air Temperature – COAT) bedraagt + 20°C. Bepaal de ware luchtsnelheid (True Airspeed – TAS) wanneer de aangeduide snelheid (Indicated Airspeed – IAS) 140 knopen bedraagt. Het vliegtuig vliegt rechtlijnig horizontaal in normale configuratie.",
+  "options": [
+   "155 knopen",
+   "150 knopen",
+   "140 knopen",
+   "127 knopen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-09",
+  "topic": "91.3.2.6.1 With CAS, OAT and Pressure ALT given, determine TAS using the mechanical flight calculator and vice versa",
+  "question": "De ware luchtsnelheid (True Airspeed – TAS) bedraagt 110 knopen en gekalibreerde luchtsnelheid (Calibrated Airspeed – CAS) bedraagt 100 knopen. Het vliegtuig bevindt zich op een drukhoogte (Pressure Altitude) van 5 000 voet. Wat zal de (verbeterde) buitentemperatuur (Corrected Outside Air Temperature – COAT) zijn?",
+  "options": [
+   "+ 17° C",
+   "+ 20 ° C",
+   "+ 25 ° C",
+   "+ 8 ° C"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-11",
+  "topic": "91.1.4.1.11 Calculate compass values (C) from magnetic values (M) and vice versa using DEV",
+  "question": "Op het kaartje waarop de deviaties genoteerd staan (compass swing card) lezen we dat, indien we de magnetische richting 357 wensen aan te houden, we 002 moeten sturen. Wat is de deviatie in dit geval?",
+  "options": [
+   "5°West",
+   "5°Oost",
+   "3°West",
+   "7°Oost"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-12",
+  "topic": "91.1.4.2.1 Describe how local variation can be obtained from different charts: using isogonal lines (enroute charts) or MN arrows (e.g. on airport charts)",
+  "question": "Je ware richting is 360° en je magnetische richting 360°. Dit betekent:",
+  "options": [
+   "Hiermee zal een kompasrichting van 360° overeenstemmen",
+   "Er is geen wind",
+   "Op de plaats waar je bent, bevindt zich een agoon",
+   "Het vliegtuig verplaatst zich over één en dezelfde meridiaan noordwaarts."
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-13",
+  "topic": "91.3.3.4.1 With heading/TAS and wind/velocity given, resolve the TOV for track and GS using a mechanical flight calculator",
+  "question": "Gegeven ware neusrichting (True Heading – TH) 120°, 210 knopen ware luchtsnelheid (True Airspeed – TAS), windrichting en -snelheid (Wind Direction/Velocity – W/V) 250/30. Bepaal de drift en ware koers (True Course of True Track – TC of TT).",
+  "options": [
+   "Drift 6° rechts – ware koers 126°",
+   "Drift 6° links – ware koers 120°",
+   "Drift 6° links – ware koers 114°",
+   "Drift 6° rechts – ware koers 120°"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-14",
+  "topic": "91.3.1.3.2 Apply HWC and TWC to determine GS from TAS and vice versa",
+  "question": "Je stijgt op van startbaan 19. De toren geeft je een wind van 230°/20 kt. Bepaal de tegenwind- en dwarswindcomponenten.",
+  "options": [
+   "13 knopen - 15 knopen linkse dwarswind",
+   "15 knopen - 13 knopen linkse dwarswind",
+   "13 knopen - 15 knopen rechtse dwarswind",
+   "15 knopen - 13 knopen rechtse dwarswind"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-15",
+  "topic": "91.3.1.1.2 With appropriate values given, calculate between heading and track and different direction references (T), (M), (C)",
+  "question": "Je vliegt met een kompasneusrichting (Compass Heading – CH) van 001 en een ware koers (True Track – TT) van 357. De magnetische variatie bedraagt 9°W en de windrichting en -snelheid (W/V) bedragen 215/25. De ware luchtsnelheid bedraagt 126 mph. Bepaal de kompasdeviatie.",
+  "options": [
+   "2°W",
+   "5°W",
+   "2°E",
+   "3°W"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-16",
+  "topic": "91.3.2.7.1 Eplain the difference in altimeter indication between standard (1013) and QNH setting",
+  "question": "QNH 1028 hPa. Wanneer de standaardinstelling 1013 hPa (QNE) in het Kollsman-venster van de barometrische hoogtemeter wordt geplaatst, leest de hoogtemeter 1 550 ft. Bepaal de hoogte van het vliegveld.",
+  "options": [
+   "1 550 voet",
+   "2 000 voet",
+   "2 450 voet",
+   "1 050 voet"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-17",
+  "topic": "91.3.2.7.3 Calculate ISA standard temperatures for pressure altitudes using the formula T(ISA) in degrees C = 15 - 2 x FL/10",
+  "question": "Vliegniveau (flight level) FL55, ware buitentemperatuur +30°C. Bepaal de dichtheidshoogte (density altitude).",
+  "options": [
+   "6 980 voet",
+   "7 750 voet",
+   "8 620 voet",
+   "10 020 voet"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-18",
+  "topic": "91.2.3.3.1 Name and identify features on an aeronautical chart using ICAO symbology (see ICAO Annex 4), e.g. obstacles, aerodromes, mountains and passes",
+  "question": "Je ICAO-kaart 1:250 000 van België vermeldt een symbool bestaande uit een hoofdletter 'H' in een vierkantje. De kleur is blauw. Wat betekent dit?",
+  "options": [
+   "Een veld dat voorzien is als helikopter landingsplaats",
+   "Een veld dat voorzien is als helikopter landingsplaats voor sanitaire evacuaties (Sanevac)",
+   "Een meer dat voorzien is als landingsplaats voor watervliegtuigen (Hydravions)",
+   "Een meer dat voorzien is als helikopter landingsplaats"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-19",
+  "topic": "91.3.3.3.1 With heading/TAS and track/GS given, resolve the TOV for wind/velocity using a mechanical flight calculator",
+  "question": "De windcomponent (GS − TAS) bedraagt +24 kt bij een ware koers van 098° en een ware luchtsnelheid van 98 kt. Welke wind (in kt) komt hiermee overeen?",
+  "options": [
+   "130/20",
+   "320/34",
+   "135/30",
+   "310/30"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-20",
+  "topic": "91.3.1.3.3 Perform GS, distance and time calculations, e.g. calculate average GS based on observed fixes",
+  "question": "Je overvliegt het meldpunt 'Kos' om 09:53 uur. Je ware koers (True Track – TT) bedraagt 272. De ware luchtsnelheid bedraagt 129 mph (Engelse mijl per uur). De wind die je ervaart is 270/29 kt. Je moet terug melden boven 'Kos' om 11:06 uur. Na hoeveel kilometer voorbij Kos dien je terug te keren?",
+  "options": [
+   "117 km",
+   "108 km",
+   "69 km",
+   "64 km"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-21",
+  "topic": "91.1.4.1.8 Define 'compass north' (CN)  and corresponding directions (CH)",
+  "question": "Op het noordelijk halfrond vliegt vliegtuig A in oostelijke richting en draait naar links om finaal 360 te sturen. Op het zuidelijk halfrond vliegt vliegtuig B in westelijke richting en draait naar rechts om finaal 360 te sturen. Op welke richting moeten ze best uitrollen om vervolgens het kompas te laten stabiliseren op 360?",
+  "options": [
+   "A en B rollen uit op 010.",
+   "A rolt uit op 350 en B op 010",
+   "A rolt uit op 010 en B op 350",
+   "A en B rollen uit op 350"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF12-22",
+  "topic": "91.2.1.1.2 With given values, calculate between scale, chart distance and (real) earth distance",
+  "question": "Op een kaart staat '1 duim = 30 zeemijl'. Bepaal de schaal.",
+  "options": [
+   "1/30 000 000",
+   "1/1 181 100",
+   "1/2 187 400",
+   "1/218 740"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-23",
+  "topic": "91.2.2.2.1 Describe the shape and alignment of merdians and parallels of latitude on a Lambert conformal chart",
+  "question": "Een kaart van het type Lambert op gemiddelde breedtegraden, wordt gekenmerkt door:",
+  "options": [
+   "Parallel lopende meridianen",
+   "Een rechte lijn getekend op de kaart stelt een loxodroom voor",
+   "Breedtecirkels zijn rechten",
+   "Convergerende meridianen"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-24",
+  "topic": "91.4.2.1.2 Calculate the track error at an off-course fix using the 1:60 rule",
+  "question": "Na 180 zeemijlen ben je 9 zeemijlen lateraal afgeweken van je koers. Met hoeveel graden ben je afgeweken van je koers?",
+  "options": [
+   "9°",
+   "6°",
+   "7°",
+   "3°"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-25",
+  "topic": "91.4.2.1.3 Calculate the heading change at an off-course fix to directly reach the next waypoint using the 1:60 rule",
+  "question": "Je magnetische koers bedraagt 253° en je kompasneusrichting 265° (deviatie 1°W). Je bent 4 zeemijl lateraal naar rechts afgeweken na 20 zeemijl gevlogen te hebben. Welke neusrichting moet je aanhouden om na nog eens 40 zeemijl (gerekend vanaf je huidige positie) terug op koers te zijn?",
+  "options": [
+   "Magnetische neusrichting 235°",
+   "Kompas neusrichting 253°",
+   "Magnetische neusrichting 246°",
+   "Kompas neusrichting 250°"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-26",
+  "topic": "91.2.3.5.1 Explain the terms 'QTE', 'QUJ', 'QDM', 'QDR' and 'relative bearing (RB)' used for plotting positions",
+  "question": "Welke uitdrukking is correct?",
+  "options": [
+   "QDM is een ware peiling vanop de positie van het vliegtuig naar het radiobaken",
+   "QDM is een relatieve peiling om naar een radiobaken te vliegen. Als de peiling 0 graden is, ligt het baken in de langsas van het vliegtuig",
+   "QDM is een magnetische peiling vanop de positie van het vliegtuig naar het radiobaken. Men moet echter nog rekening houden met de wind om de juiste koers naar het baken te vliegen",
+   "QDM is een magnetische peiling vanop de positie van het vliegtuig naar het radiobaken. Als er geen wind staat en je vliegt deze koers op het kompas, dan kom je uit op het baken"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-28",
+  "topic": "91.1.4.1.12 Explain the usage of deviation tables",
+  "question": "Een onmiddellijk afleesbaar kompas dient opnieuw gecompenseerd te worden:",
+  "options": [
+   "Wanneer het vliegtuig lange tijd in een loods is blijven staan en dikwijls verplaatst werd.",
+   "Wanneer het vliegtuig onderworpen is geweest aan plaatwerkherstellingen.",
+   "Bij iedere onderhoudsbeurt.",
+   "Na 6000 uren."
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-29",
+  "topic": "91.3.1.3.3 Perform GS, distance and time calculations, e.g. calculate average GS based on observed fixes",
+  "question": "De afstand tussen A en B bedraagt 147 zeemijl en de ware koers 202°. Je zal vliegen aan 141 km/h ware luchtsnelheid. De windrichting en -snelheid (W/V) bedragen 256/23. Je vliegbereik is 3:20 uur, waarbij je rekening dient te houden met een reserve van 30 minuten eens aangekomen boven de bestemming B. Bepaal het punt waarop geen terugkeer meer mogelijk is (point of no return).",
+  "options": [
+   "198 kilometer",
+   "186 kilometer",
+   "103 zeemijl",
+   "108 kilometer"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-30",
+  "topic": "91.2.3.3.1 Name and identify features on an aeronautical chart using ICAO symbology (see ICAO Annex 4), e.g. obstacles, aerodromes, mountains and passes",
+  "question": "Je ICAO-kaart 1:250 000 van België vermeldt onderstaand paars symbool. Wat betekent dit?",
+  "options": [
+   "Dit wijst op een zone waar je laagvliegende militaire vliegtuigen mag verwachten in de richting van de pijl.",
+   "Dit wijst op een zone waar je verplicht bent te vliegen in de richting van de pijl.",
+   "Dit wijst op een bijzonder aandachtspunt, zoals een uitzonderlijke hoogte, verboden gebied, enz.",
+   "Dit wijst op een zone waar je ULM-vliegtuigen mag verwachten in de richting van de pijl."
+  ],
+  "correct": 0,
+  "images": [
+   "img/navigation/ff12-30.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-31",
+  "topic": "91.2.3.2.1 Describe the use of 'contour lines' and 'layer tinting' (colour gradient)  for depiction of topography on a chart",
+  "question": "De afstand tussen twee hoogtelijnen van 1 150 voet en 3 250 voet bedraagt 740 meter. Bepaal de hellingshoek en de gradiënt.",
+  "options": [
+   "Hellingshoek 41° - gradiënt 86 %",
+   "Hellingshoek 49° - gradiënt 115 %",
+   "Hellingshoek 49° - gradiënt 86 %",
+   "Hellingshoek 41° - gradiënt 115 %"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-32",
+  "topic": "91.4.1.2.1 Explain which elements would make a ground feature suitable for use for VFR navigation, and give examples",
+  "question": "Wanneer je van A naar B wenst te vliegen tijdens een zichtnavigatie met 8 kilometer zicht, zal je uitkijken naar gemakkelijk te identificeren punten in het landschap. We gaan ervan uit dat je netjes op koers bent. Welke van onderstaande punten zal je zo goed als zeker NIET kunnen identificeren?",
+  "options": [
+   "Atomium",
+   "Verkeerswisselaar van Zwijnaarde",
+   "Wegenkruispunt in bosrijk gebied van de Ardennen",
+   "Havendok"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-33",
+  "topic": "91.3.2.7.4 With Pressure ALT, OAT (or temperature deviation from ISA) and QNH given, calculate the true altitude (TA) using: 30 ft/hPa for QNH correction and 4% per 10 degrees deviation from ISA for temperature correction",
+  "question": "Je vliegt boven de woestijn op 2 000 voet. De ware buitentemperatuur bedraagt + 40° C. De QNH bedraagt 1013,25 hPa. Wat is de ware hoogte waarop je vliegt?",
+  "options": [
+   "2 200 voet",
+   "1 820 voet",
+   "2 000 voet",
+   "1 920 voet"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-34",
+  "topic": "91.3.2.7.4 With Pressure ALT, OAT (or temperature deviation from ISA) and QNH given, calculate the true altitude (TA) using: 30 ft/hPa for QNH correction and 4% per 10 degrees deviation from ISA for temperature correction",
+  "question": "QNH-hoogte 2 500 voet, ware buitentemperatuur +20°C, QNH 1013,5 hPa. Bepaal de ware hoogte.",
+  "options": [
+   "2 500 voet",
+   "2 508 voet",
+   "2 580 voet",
+   "3 070 voet"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-35",
+  "topic": "91.2.3.2.1 Describe the use of 'contour lines' and 'layer tinting' (colour gradient)  for depiction of topography on a chart",
+  "question": "Hoogtelijnen op een kaart geven een beeld van het reliëf. Ze zijn gebaseerd op:",
+  "options": [
+   "De wiskundige of ware hoogte",
+   "QNH-hoogte",
+   "QFE-hoogte",
+   "QNE-hoogte"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-36",
+  "topic": "91.3.3.4.1 With heading/TAS and wind/velocity given, resolve the TOV for track and GS using a mechanical flight calculator",
+  "question": "Gegeven ware neusrichting (True Heading – TH) 100°, 100 knopen ware luchtsnelheid (True Airspeed – TAS), windrichting en -snelheid (Wind Direction/Velocity – W/V) 100/30. Bepaal de drift, de ware koers (True Course of True Track – TC of TT) en de grondsnelheid.",
+  "options": [
+   "Drift 0° – ware koers 100° - 130 knopen",
+   "Drift 3° links – ware koers 097° - 100 knopen",
+   "Drift 0° – ware koers 100° - 70 knopen",
+   "Drift 3° rechts – ware koers 103° - 100 knopen"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-37",
+  "topic": "91.3.3.2.1 With course or track, TAS and wind/velocity given, resolve the TOV for heading/WCA and GS using a mechanical flight calculator (flight planning situation)",
+  "question": "Gegeven: ware luchtsnelheid (True Airspeed – TAS) 120 knopen, gewenste ware koers (True Course – TC) 300°, windrichting en -snelheid 080/20. Bepaal de magnetische neusrichting (Magnetic Heading – MH) en de grondsnelheid. De magnetische variatie bedraagt 5° West.",
+  "options": [
+   "Magnetische neusrichting 311 – grondsnelheid 134 knopen",
+   "Magnetische neusrichting 294 – grondsnelheid 104 knopen",
+   "Magnetische neusrichting 306 – grondsnelheid 84 knopen",
+   "Magnetische neusrichting 299 – grondsnelheid 134 knopen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-38",
+  "topic": "91.3.1.2.2 Explain the relevance of the speeds (IAS/CAS, TAS) for different phases of flight preparation and flight conduction",
+  "question": "Bestudeer onderstaande figuur.",
+  "options": [
+   "Dit is een snelheidsmeter van het type 'aangeduide luchtsnelheid' (Indicated Airspeed – IAS)",
+   "Dit is een snelheidsmeter van het type 'ware luchtsnelheid' (True Airspeed – TAS)",
+   "Dit is een snelheidsmeter die de aangeduide luchtsnelheid (Indicated Airspeed – IAS) en de ware luchtsnelheid (True Airspeed – TAS) tegelijkertijd laat aflezen.",
+   "Dit is een gekalibreerde snelheidsmeter om zowel knopen als miles per hour (mph) te kunnen aflezen."
+  ],
+  "correct": 2,
+  "images": [
+   "img/navigation/ff12-38.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-39",
+  "topic": "91.3.1.2.2 Explain the relevance of the speeds (IAS/CAS, TAS) for different phases of flight preparation and flight conduction",
+  "question": "Wat is het verband tussen de gekalibreerde luchtsnelheid (Calibrated Airspeed – CAS) en aangeduide snelheid (Indicated Airspeed – IAS)?",
+  "options": [
+   "Geen, ze worden onafhankelijk van elkaar gemeten",
+   "De gekalibreerde luchtsnelheid is altijd 5% lager dan de aangeduide snelheid",
+   "De gekalibreerde luchtsnelheid is altijd 5% hoger dan de aangeduide snelheid",
+   "De gekalibreerde luchtsnelheid is de aangeduide snelheid gecorrigeerd voor instrument- en positiefouten (kalibratietabel in het vlieghandboek)"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-40",
+  "topic": "91.3.2.6.1 With CAS, OAT and Pressure ALT given, determine TAS using the mechanical flight calculator and vice versa",
+  "question": "De ware luchtsnelheid (True Airspeed – TAS) bedraagt 70 knopen en de gekalibreerde luchtsnelheid (Calibrated Airspeed – CAS) bedraagt eveneens 70 knopen. De (verbeterde) buitentemperatuur (Corrected Outside Air Temperature – COAT) bedraagt +15°C. Op welke drukhoogte bevindt het vliegtuig zich?",
+  "options": [
+   "7 000 voet",
+   "1 500 voet",
+   "Gemiddeld zeeniveau (Mean Sea Level- MSL)",
+   "0 voet"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-41",
+  "topic": "91.1.3.2.3 State that a difference in longitude of 15 degrees corresponds to the angle the earth is turning around its axis within 1 hour",
+  "question": "Wat is de plaatselijke gemiddelde tijd (LMT) van een waarnemer op 60° oosterlengte wanneer het 20:00 uur UTC (universeel gecoördineerde tijd) is?",
+  "options": [
+   "15:00 uur LMT",
+   "16:00 uur LMT",
+   "17:30 uur LMT",
+   "24:00 uur LMT"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-42",
+  "topic": "91.1.2.5.2 State that meridians and parallels of latitude intersect with 90 degrees all over the globe",
+  "question": "Een kromme snijdt de meridianen 030 West, de nulmeridiaan en 030 Oost telkens onder een hoek van 90°. De kromme ...",
+  "options": [
+   "Is de Evenaar",
+   "Kan zowel de Evenaar zijn als eender welke breedtecirkel.",
+   "Kan eender welke breedtecirkel zijn, maar nooit de Evenaar",
+   "Geen enkel bovenstaand antwoord is juist"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF12-44",
+  "topic": "91.3.2.5.1 Convert between units used in navigation (km/NM/SM, m/ft, liters/USGAL/IMPGAL), using an electronic calculator or the mechanical flight calculator",
+  "question": "De afstand Brussel – Parijs bedraagt 152 zeemijl. Bepaal de vliegduur bij een snelheid van 114 Engelse landmijl per uur (statute miles per hour – mph). De wind is kalm.",
+  "options": [
+   "1 uur 53 minuten",
+   "1 uur 32 minuten",
+   "1 uur 40 minuten",
+   "1 uur 20 minuten"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-02",
+  "topic": "92.1.1.1.3 Explain the following terms and their relationship: 'amplitude', 'frequency', 'wavelength', 'phase angle', 'phase angle difference/shift'",
+  "question": "Stijgende frequentie betekent:",
+  "options": [
+   "dalende golflengte",
+   "stijgende golflengte",
+   "hogere amplitude",
+   "lagere amplitude"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-03",
+  "topic": "92.1.1.2.3 Describe the terms: 'amplitude modulation', 'frequency modulation', 'pulse modulation'",
+  "question": "Welke van volgende uitdrukkingen is juist?",
+  "options": [
+   "PAM is storingsgevoeliger dan AM",
+   "FM is minder storingsgevoelig dan AM",
+   "AM is minder storingsgevoelig dan FM",
+   "De drie aangegeven modulatietechnieken zijn even storingsgevoelig"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-04",
+  "topic": "92.1.2.1.5 State that VHF waves (and higher frequencies) only propagate as 'direct wave'",
+  "question": "Wat kan men zeggen over het bereik van VHF-signalen?",
+  "options": [
+   "Ze gedragen zich LOS (line of sight)",
+   "Ze gedragen zich slechter dan LOS",
+   "Ze gedragen zich iets beter dan LOS",
+   "Met voldoende vermogen kunnen ze zich rond de aarde voortplanten"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-05",
+  "topic": "92.2.1.1.1 Describe the use of a ground DF",
+  "question": "Met welke Q-code vraag je een daalprocedure door de wolken met behulp van een grondpeilstation (VDF of homer)?",
+  "options": [
+   "HOM",
+   "QDF",
+   "QDR",
+   "QGH"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-06",
+  "topic": "92.2.1.2.1 Define 'QDM': the magnetic bearing TO the station",
+  "question": "Welke uitdrukking is juist?",
+  "options": [
+   "Een QDM is de hoek tussen de langsas van het vliegtuig en het radiobaken",
+   "Een QDR geeft een magnetische peiling van de vliegtuigpositie naar het radiobaken aan",
+   "Een QDM geeft een magnetische peiling van de vliegtuigpositie naar het radiobaken aan",
+   "Een QDM geeft een ware peiling van de vliegtuigpositie naar het radiobaken aan"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-07",
+  "topic": "91.2.3.5.2 With appropriate values given, convert between QTE/QUJ and QDM/QDR",
+  "question": "Welke uitdrukking is fout?",
+  "options": [
+   "QDM = QUJ + westelijke magnetische variatie",
+   "QDM = QUJ − oostelijke magnetische variatie",
+   "QDM = QUJ + oostelijke magnetische variatie",
+   "QDM = QUJ − (algebraïsche) magnetische variatie"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-08",
+  "topic": "92.2.1.1.1 Describe the use of a ground DF",
+  "question": "Je ontvangt een QDM 130, klasse B-peiling. Dit betekent:",
+  "options": [
+   "De werkelijke QDM ligt tussen 125 en 135",
+   "De werkelijke QDM ligt tussen 120 en 140",
+   "De werkelijke QDM is ofwel 130, ofwel 310 (180 graden onzekerheid)",
+   "Je moet hoger gaan vliegen om een hogere klasse peiling te krijgen"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-09",
+  "topic": "92.2.2.2.2 Interpret the indications given on RMI, fixed-card and moving-card ADF display with regard to relative bearning (RB) and QDM/QDR",
+  "question": "Wat is een 'relatieve peiling' (relative bearing)?",
+  "options": [
+   "Het is een naalduitslag op een instrument in de richting van een niet-directioneel radiobaken (Non-Directional Beacon – NDB) die een richting tussen 0° en 360° zal aanwijzen. De 0°-richting stemt overeen met de neusrichting",
+   "Het is een naalduitslag op een instrument in de richting van een directioneel radiobaken (Directional Beacon – DB) die een richting tussen 0° en 360° zal aanwijzen, overeenstemmend met de gegeven richting van het radiobaken.",
+   "Het is een naalduitslag op een kompas in de richting van een radiostation die een richting tussen 0° en 360° zal aanwijzen. De referentierichting stemt overeen met de neusrichting",
+   "Het is hetzelfde als een magnetische peiling, zonder rekening te houden met de kompasdeviatie."
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-10",
+  "topic": "92.2.2.4.2 State that static electricity from CB clouds and lightning may result in erroneous ADF bearing indication",
+  "question": "Welke van onderstaande factoren zal de naalduitslag van je ADF (Automatic Direction Finder) het meest foutief beïnvloeden?",
+  "options": [
+   "Kust effect",
+   "Elektrische ontladingen (bliksem) bij onweer",
+   "Magnetische variatie",
+   "Nacht effect"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-11",
+  "topic": "92.2.2.2.2 Interpret the indications given on RMI, fixed-card and moving-card ADF display with regard to relative bearning (RB) and QDM/QDR",
+  "question": "Bepaal de QDM wanneer de relatieve peiling 245 bedraagt en de kompasneusrichting 030°. De bijhorende deviatiekaart geeft voor de richting 030 een deviatie van '+3'.",
+  "options": [
+   "275",
+   "278",
+   "272",
+   "213"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-12",
+  "topic": "92.2.3.2.2 State that the deviation indication on a CDI or HSI corresponds to the angular displacement from the selected course",
+  "question": "Een vliegtuig is 30 zeemijl verwijderd van een VOR-grondstation. De koersafwijkingsnaald (Course Deviation Indicator – CDI) staat drie punten uit het centrum. Ieder punt staat voor 2°. Hoeveel zeemijl ben je lateraal verwijderd van de geselecteerde radiaal?",
+  "options": [
+   "3 zeemijl",
+   "6 zeemijl",
+   "12 zeemijl",
+   "30 zeemijl"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-13",
+  "topic": "92.2.3.2.8 Describe how to fly the following in-flight VOR procedures: tracking, interceptions of a radial, determining station passage",
+  "question": "Je wenst VOR-radiaal 170 te onderscheppen onder een hoek van 30°, waarbij je een magnetische neusrichting van 140° vliegt. Op het ogenblik dat je de radiaal onderschept, wat zal je RMI-naald dan aanwijzen?",
+  "options": [
+   "140",
+   "030",
+   "210",
+   "350"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-14",
+  "topic": "92.2.3.2.7 Read and interpret VOR information (selected course, deviation, flag) as displayed on CDI, HSI and RMI",
+  "question": "Je HSI ziet eruit als onderstaande figuur (1 punt = 2°). Wat is de geselecteerde QDM/QDR en waar bevindt het vliegtuig zich bij deze selectie?",
+  "options": [
+   "QDM 100 geselecteerd; vliegtuig bevindt zich op radiaal 284",
+   "Geselecteerde radiaal 280; vliegtuig bevindt zich op radiaal 096",
+   "QDM 100 geselecteerd; vliegtuig bevindt zich op radiaal 276",
+   "Geselecteerde radiaal 280; vliegtuig bevindt zich op radiaal 284"
+  ],
+  "correct": 2,
+  "images": [
+   "img/navigation/ff13-14.png"
+  ],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-15",
+  "topic": "92.3.2.2.2 State that an aircraft can be identified by a unique code",
+  "question": "Een secundaire toezichtsradar (Secondary Surveillance Radar – SSR) is speciaal ontworpen voor .... om vliegtuigen snel .... te kunnen identificeren op een radarscherm.",
+  "options": [
+   "Luchtverkeersleiders - individueel",
+   "Piloten - in de onmiddellijke nabijheid",
+   "Luchtverkeersleiders - collectief",
+   "Piloten - in het ongecontroleerde luchtruim"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-17",
+  "topic": "92.3.2.3.1 State what information is provided by a transponder in modes A, C and S",
+  "question": "Wanneer een vliegtuig uitgerust met een SSR mode S-transponder wordt ondervraagd in de 'All Call'-modus, betekent dit:",
+  "options": [
+   "Dit is een “selective interrogation” naar een individueel vliegtuig, welke dan antwoordt met een 24-bit Mode S adres",
+   "Dit is een “broadcast interrogation” naar alle vliegtuigen, welke allen antwoorden met hun 24-bit Mode S adres. Afstand en azimuth zijn dan nog niet bekend",
+   "Dit is een “selective interrogation” naar een individueel vliegtuig, welke dan antwoordt met informatie zoals IAS, magnetische heading en climb rate",
+   "Dit is een “broadcast interrogation” naar alle vliegtuigen, welke allen antwoorden met hun 24-bit Mode S adres. Afstand en azimuth zijn op dat moment ook reeds bekend."
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-18",
+  "topic": "92.2.4.1.3 State the VOR and DME can be co-located to provide bearing and distance at the same time",
+  "question": "Wat is een gecoloceerde VOR/DME?",
+  "options": [
+   "Dit is een VOR/DME combinatie waarbij VOR en DME zich steeds op dezelfde verticale as bevinden",
+   "Dit is een VOR/DME combinatie. Het nadeel is dat wanneer de VOR uitvalt, de DME ook steeds onbruikbaar wordt",
+   "Dit is een VOR/DME combinatie waarbij VOR en DME zich op minder dan 600 m van elkaar bevinden",
+   "Dit is een VOR/DME combinatie waarbij VOR en DME zich op minder dan 600 m van elkaar bevinden. Daardoor kunnen ze een verschillende identificatiecode bevatten"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-19",
+  "topic": "92.3.1.1.1 Describe the pulse technique and echo principle used by primary radar systems",
+  "question": "De heen-en-weertijd van een grondradarpuls die terugkeert als echo van een vliegtuig bedraagt 500 µs. Op hoeveel zeemijl bevindt het vliegtuig zich van het grondradarstation?",
+  "options": [
+   "40,5 zeemijl",
+   "75 zeemijl",
+   "81 zeemijl",
+   "150 zeemijl"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-20",
+  "topic": "92.3.1.2.1 State that primary radar only provides bearing and distance of targets",
+  "question": "Wat van onderstaande is niet correct in verband met een primaire puls-toezichtsradar?",
+  "options": [
+   "Het vliegtuig heeft geen boorduitrusting nodig om te kunnen worden waargenomen door een puls-grondradar",
+   "Het is een zelfstandig systeem zonder eender welke externe hulp",
+   "Slechts één gemeenschappelijke antenne is nodig voor zenden en ontvangen",
+   "Het is een gemakkelijk hulpmiddel om de koersen van vliegtuigen constant te volgen"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-21",
+  "topic": "92.3.1.4.1 State that the chance for being detected by primary radar depends on the height of aircraft, height of antenna and frequency used",
+  "question": "Een kustgrondradar staat op een hoogte van 50 meter. Vanaf welke afstand in zeemijl kan je verwachten dat deze radar je zal kunnen waarnemen wanneer je op een hoogte van 2 000 voet vliegt?",
+  "options": [
+   "63 NM",
+   "70 NM",
+   "100 NM",
+   "179 NM"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-22",
+  "topic": "92.4.1.1.1 State that Global Navigation Satellite Systems (GNSS) consist of a constellation of satellites which can be used by a suitably equipped receiver to determine position",
+  "question": "Wat is het Global Positioning System (GPS) in essentie?",
+  "options": [
+   "Een Amerikaans militair satellietnavigatiesysteem",
+   "Een NAVO-militair satellietnavigatiesysteem",
+   "Een Amerikaans burgerlijk satellietnavigatiesysteem",
+   "Een VN-burgerlijk satellietnavigatiesysteem"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-24",
+  "topic": "92.4.1.1.1 State that Global Navigation Satellite Systems (GNSS) consist of a constellation of satellites which can be used by a suitably equipped receiver to determine position",
+  "question": "Welk systeem draagt in Europa bij tot een verhoogde nauwkeurigheid van het Global Positioning System (GPS)?",
+  "options": [
+   "EGNOS",
+   "Galileo",
+   "WAAS",
+   "GLONASS"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-25",
+  "topic": "92.2.1.2.4 With example QDM/QDR information given, determine the aprroximate location of the aircraft in relation to the station",
+  "question": "Vliegend met een magnetische neusrichting van 275° bekom je een QDM van 095°. Kort nadien bekom je een QDM van 090°. Uit welke richting komt de wind?",
+  "options": [
+   "Van links",
+   "Uit het zuiden",
+   "Van rechts",
+   "Uit het zuid-oosten"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-26",
+  "topic": "92.1.1.1.4 Describe the 'Doppler effect' an a phenomenon where the frequency of a wave will increase or decrease if there is relative motion between the transmitter and the receiver",
+  "question": "Het dopplereffect treedt op ...",
+  "options": [
+   "Wanneer 2 waarnemers van dezelfde signaalbron te dicht bij elkaar zijn",
+   "Wanneer de waarnemer beweegt ten opzichte van de signaalbron",
+   "Wanneer een waarnemer zich pal boven de signaalbron bevindt",
+   "In geen van deze gevallen"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF13-27",
+  "topic": "92.2.1.1.2 State that, besides a VHF radio, no further airborne equipment is required",
+  "question": "Wat kan men zeggen van een grondpeiler (Ground Direction Finder – GDF)?",
+  "options": [
+   "Hij moet gebruikt worden in samenwerking met een radar",
+   "Hij gebruikt frequenties in de UHF-band",
+   "Men moet enkel een VHF-communicatieradio aan boord hebben om er gebruik van te maken",
+   "Het is een synoniem voor ADF"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-28",
+  "topic": "92.1.1.2.1 List the most importand bands of the frequency spectrum for electromagnetic waves for ground based systems used in VFR flights: low frequency (LF): 30-300 kHz, medium frequency (MF): 300-3 000 kHz, very high frequency (VHF): 30-300 MHz",
+  "question": "GPS-signalen behoren tot welk frequentiespectrum?",
+  "options": [
+   "VHF",
+   "UHF",
+   "SHF",
+   "EHF"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-29",
+  "topic": "92.2.2.1.3 State that the NDB operates in the LF and MF frequency bands (190-1750 kHz)",
+  "question": "Over NDB's kan men het volgende zeggen:",
+  "options": [
+   "Ze werken in een frequentieband tussen 190 kHz en 1750 kHz",
+   "Ze maken gebruik van de MF- en HF-frequentiebanden",
+   "Er bestaan 2 types NDB: 'en route' en final approach locator beacons, maar die gebruiken verschillende frequentiebanden",
+   "Alle antwoorden zijn correct"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First",
+  "fixed": true
+ },
+ {
+  "id": "FF13-30",
+  "topic": "92.2.3.1.1 Explain the term 'radial', and describe the working principle of a VOR with regard to shift between reference and variable phase",
+  "question": "Je vliegt in een gebied met variatie 10W. Een QDM-peiling levert 050 op. Wat is het faseverschil tussen het referentiesignaal en het variabele signaal van het VOR-baken?",
+  "options": [
+   "40 graden",
+   "30 graden",
+   "230 graden",
+   "240 graden"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-32",
+  "topic": "92.2.2.2.1 Name and describes the following types of indicators: fixed-card ADF, moving-card ADF, radio magnetic indicator (RMI)",
+  "question": "Er zijn verschillende opties mogelijk om te navigeren op basis van NDB-informatie. Welke optie is fout?",
+  "options": [
+   "Een radiokompas (ADF met vaste kompasroos)",
+   "Een communicatieradio",
+   "Een RMI",
+   "Een ADF met roterende kompasroos"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-33",
+  "topic": "92.2.4.1.1 Explain the principle of determining distance via run-time measurement",
+  "question": "Wat is de nauwkeurigheid van een afstandsmeetsysteem (Distance Measuring Equipment – DME)?",
+  "options": [
+   "± 0,01 zeemijl",
+   "± 0,2 zeemijl",
+   "± 0,5 zeemijl",
+   "± 1 zeemijl"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-34",
+  "topic": "92.2.2.2.1 Name and describes the following types of indicators: fixed-card ADF, moving-card ADF, radio magnetic indicator (RMI)",
+  "question": "Bij een ADF met vaste kompasroos ...",
+  "options": [
+   "geeft de aflezing een relatieve bearing aan van het vliegtuig naar het station",
+   "kan men rechtstreeks een QDM aflezen",
+   "wijst de naald steeds in de richting van het ware noorden",
+   "wijst de naald steeds in de richting van het magnetische noorden"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-36",
+  "topic": "92.2.1.2.4 With example QDM/QDR information given, determine the aprroximate location of the aircraft in relation to the station",
+  "question": "Je vliegt met een magnetische neusrichting 360. Een grondpeiler bevindt zich rechts van je. Je bekomt een QDM van 090. Wanneer je dezelfde neusrichting aanhoudt, zullen de QDM's van datzelfde station:",
+  "options": [
+   "Toenemen, maar nooit meer dan 270 graden",
+   "Toenemen, maar nooit meer dan 180 graden",
+   "Eerst toenemen, dan afnemen",
+   "Eerst afnemen, dan toenemen"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-37",
+  "topic": "92.2.2.2.2 Interpret the indications given on RMI, fixed-card and moving-card ADF display with regard to relative bearning (RB) and QDM/QDR",
+  "question": "Je wenst een NDB inbound te volgen door de ADF-naald op te lijnen met de langsas van het vliegtuig (naald wijst naar boven). Je observeert een QDM die groter is dan gewenst.",
+  "options": [
+   "Je moet compenseren en stuurt zodanig dat de naald op de ADF naar links wijst t.o.v. de langsas van het vliegtuig",
+   "Deze situatie kan zich niet voordoen, want de ADF compenseert voor eventuele drift",
+   "Dit betekent dat de wind van links komt",
+   "Je moet compenseren en stuurt zodanig dat de naald op de ADF naar rechts wijst t.o.v. de langsas van het vliegtuig"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-38",
+  "topic": "92.2.4.4.1 Explain the difference between 'horzontal distance' and 'slant range'",
+  "question": "Bij een DME-meting lees je een afstand van 5 NM af. Je vliegt op FL 150. De DME-elevatie is 2 000 ft en de QNH is 1013 hPa. Hoeveel bedraagt je horizontale afstand tot de DME?",
+  "options": [
+   "4,5 NM",
+   "5 NM",
+   "4,35 NM",
+   "Kan niet worden bepaald omdat je je buiten het bereik van de DME bevindt"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-39",
+  "topic": "92.1.1.1.3 Explain the following terms and their relationship: 'amplitude', 'frequency', 'wavelength', 'phase angle', 'phase angle difference/shift'",
+  "question": "Bepaal de golflengte in meter van een frequentie f = 319 kHz.",
+  "options": [
+   "94,044 m",
+   "940,44 m",
+   "319 m",
+   "9404,4 m"
+  ],
+  "correct": 1,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-40",
+  "topic": "92.2.3.2.5 Explain the relation between TO and FROM flag with position of the aircraft",
+  "question": "Bij een VOR-navigatie stel je de koerskiezer (OBS) in op een QDM van 090. Je vliegt hierbij een kompaskoers van 267 graden. De CDI blijft stabiel in het midden. Wat kan je hieruit besluiten?",
+  "options": [
+   "U vliegt richting baken en de TO-flag licht op",
+   "Er is iets mis met de RMI of het kompas",
+   "U bent bezig een radiaal te tracken",
+   "U vliegt weg van de baken en de FR-vlag licht op"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-41",
+  "topic": "92.2.1.2.4 With example QDM/QDR information given, determine the aprroximate location of the aircraft in relation to the station",
+  "question": "Je vliegt met een constante neusrichting. Je bekomt een QDM 010 en een halve minuut later QDM 355. Waar ligt de grondpeiler ten opzichte van jou?",
+  "options": [
+   "Links van je",
+   "Rechts van je",
+   "Recht voor je: je vliegt naar de grondpeiler toe",
+   "Recht achter je: je vliegt van de grondpeiler weg"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-42",
+  "topic": "92.2.2.1.4 Describe the use of NDBs for navigation",
+  "question": "Bij homing ...",
+  "options": [
+   "vliegt men steeds een rechte grondbaan richting baken",
+   "vliegt men een koers naar een baken waarbij de ADF-naald steeds oplijnt met de as van het vliegtuig. Daarbij compenseert het instrument automatisch voor eventuele drift",
+   "vliegt men een koers naar een baken waarbij de ADF-naald steeds oplijnt met de as van het vliegtuig. Dit kan men gebruiken in noodtoestanden wanneer geen andere instrumenten beschikbaar zijn, maar het is niet de aangewezen manier voor tracking",
+   "vliegt men een koers naar een baken waarbij de ADF-naald een waarde aanduidt overeenkomstig met een QUJ"
+  ],
+  "correct": 2,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-43",
+  "topic": "92.2.2.2.2 Interpret the indications given on RMI, fixed-card and moving-card ADF display with regard to relative bearning (RB) and QDM/QDR",
+  "question": "Je vliegt een VOR-navigatie naar een luchthaven die naast een VOR ook over een NDB beschikt. Je magnetische track is stabiel 090. De QDM staat ingesteld op 090. Plots merk je op dat je ADF (afgestemd op de NDB) 3 graden naar rechts afwijkt t.o.v. de langsas van het vliegtuig. Wat kan je hieruit besluiten?",
+  "options": [
+   "Er staat wind en die komt uit het noorden",
+   "Je moet bijsturen naar rechts om te compenseren en de ADF-naald terug in lijn met de langsas van het vliegtuig te krijgen",
+   "De ADF is defect",
+   "Men verwacht een ADF-aflezing volgens de langsas van het vliegtuig, maar ze valt nog binnen de tolerantie van het instrument"
+  ],
+  "correct": 0,
+  "images": [],
+  "author": "Flying First"
+ },
+ {
+  "id": "FF13-44",
+  "topic": "92.1.1.2.1 List the most importand bands of the frequency spectrum for electromagnetic waves for ground based systems used in VFR flights: low frequency (LF): 30-300 kHz, medium frequency (MF): 300-3 000 kHz, very high frequency (VHF): 30-300 MHz",
+  "question": "Wanneer de golflengte 3 cm is, behoort de elektromagnetische golf tot de:",
+  "options": [
+   "UHF band",
+   "EHF band",
+   "VHF band",
+   "SHF band"
+  ],
+  "correct": 3,
+  "images": [],
+  "author": "Flying First"
  }
 ]
