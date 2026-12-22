@@ -332,7 +332,7 @@ window.G3X = window.G3X || {};
       steps: [
         mk(`Laad de <b>${ap.name}</b> op ${aptId} met transitie <b>${iaf.id}</b> en activeer ze.`, 'FPL → PROC (of Main Menu → Procedures) → vliegveld, nadering, transitie → Load & Activate.', (S, A) => A.fpl.approach && A.fpl.approach.apt === aptId && A.fpl.approach.name === ap.name && A.fpl.approach.transition === iaf.id && A.fpl.approach.active),
         mk(`Selecteer de FAF-hoogte (<b>${faf.alt} ft</b>) en daal ernaartoe (±150 ft) met de CDI gecentreerd (XTK < 0,3 nm), 15 s.`, 'Hoogtevak; CDI-schaal wordt TERM en daarna APR.', hold((S, A) => A.altSel === faf.alt && near(AV.indAlt(), faf.alt, 150) && A.nav && Math.abs(A.nav.xtk) < 0.3, 15)),
-        mk('Na de FAF: volg het glijpad (magenta diamant naast de hoogtetape) met afwijking < 100 ft gedurende 15 s. Snelheid 70–85 kt, flaps T/O.', 'Vermogen 3800–4200 rpm voor 3° bij 75 kt; diamant boven het midden = je zit te laag.', hold((S, A) => A.nav && A.nav.gpValid && Math.abs(A.nav.vdev || 0) < 100, 15), { fail: S => S.ac.ias > 95 ? 'Te snel op de eindnadering (> 95 kt).' : null }),
+        mk('Na de FAF: volg het glijpad (magenta diamant naast de hoogtetape) met afwijking < 100 ft gedurende 15 s. Snelheid 70–85 kt, flaps T/O.', 'Vermogen 1550–1750 rpm voor 3° bij 75 kt; diamant boven het midden = je zit te laag.', hold((S, A) => A.nav && A.nav.gpValid && Math.abs(A.nav.vdev || 0) < 100, 15), { fail: S => S.ac.ias > 95 ? 'Te snel op de eindnadering (> 95 kt).' : null }),
         mk(`Op het MAP (${ap.legs.find(l => l.map).id}) verschijnt <b>SUSP</b>: ga door (vol gas, klimmen) en druk op SUSP voor de missed approach.`, 'SUSP onderaan of op de HSI.', (S, A) => A.fpl.wpts[A.fpl.active] && A.fpl.wpts[A.fpl.active].missed && S.ac.throttle > 0.8),
         mk(`Klim naar de missed-approach-hoogte (${ap.missed[0].alt} ft ±150) met die hoogte geselecteerd.`, 'Hoogtevak; Vy 69 kt.', (S, A) => near(AV.indAlt(), ap.missed[0].alt, 150) && A.altSel === ap.missed[0].alt),
       ] };
@@ -393,7 +393,7 @@ window.G3X = window.G3X || {};
     const mkQ = (label, getter, step, fmt) => liveQ(label, getter, step, fmt);
     return { title: 'Analoge meters', start, intro: '<p>Lees de analoge meters onder de schermen af; de G3X toont deze waarden niet.</p>',
       steps: [
-        mkQ('Wat is het <b>toerental</b> (afgerond op 100)?', S => S.eng.rpm, 100, v => v + ' rpm'),
+        mkQ('Wat is het <b>toerental</b> (propellertoerental, afgerond op 50)?', S => S.eng.propRpm, 50, v => v + ' rpm'),
         mkQ('Hoeveel brandstof zit er ongeveer in de <b>linkertank</b>?', S => S.ac.fuelL, 5, v => v + ' L'),
         mkQ('En in de <b>rechtertank</b>?', S => S.ac.fuelR, 5, v => v + ' L'),
         mkQ('Wat is de <b>CT</b> (koelvloeistoftemperatuur)?', S => S.eng.cht, 10, v => v + ' °C'),
@@ -408,11 +408,11 @@ window.G3X = window.G3X || {};
     return { title: 'CT te hoog', start, fail: { chtHigh: true }, intro: `<p>Warme dag (${start.env.oatSea} °C), steile klim met vol vermogen. Let op de analoge motorinstrumenten onder het scherm.</p>`,
       steps: [
         mk('Let op de analoge <b>CT</b>-meter in het paneel: de G3X waarschuwt hier niet voor. Wacht tot de naald boven 120 °C (geel) komt.', 'CT = koelvloeistoftemperatuur, tweede meter van links.', S => S.eng.cht > 120),
-        mk('Verminder het vermogen (<b>&lt; 4600 rpm</b>) en verhoog de snelheid (<b>&gt; 85 kt</b>) voor betere koeling; 15 s.', 'Gas terug (PageDown), neus omlaag.', hold(S => S.eng.rpm < 4600 && S.ac.ias > 85, 15)),
+        mk('Verminder het vermogen (<b>&lt; 1900 rpm</b>) en verhoog de snelheid (<b>&gt; 85 kt</b>) voor betere koeling; 15 s.', 'Gas terug (PageDown), neus omlaag.', hold(S => S.eng.propRpm < 1900 && S.ac.ias > 85, 15)),
         mk('Open de checklist <b>EMERG: High CHT / Oil Temp</b> en werk ze af.', 'Main Menu (MENU 2×) → Checklist → kies de EMERG-checklist → tik elk item aan.', (S, A, ctx) => ctx.has('chkdone', g => /High CHT/.test(g))),
         mk('Wacht tot de CT weer onder <b>120 °C</b> is.', 'Het duurt even; houd de snelheid hoog.', S => S.eng.cht < 120),
         q('Waarom helpt een hogere snelheid tegen hoge cilinderkoptemperatuur?', ['Meer luchtstroom door de koelers/koelribben', 'De motor draait trager', 'Het mengsel wordt rijker', 'De olie wordt dunner'], 0, 'Koeling van de Rotax hangt af van luchtstroom door de radiator en koelribben.'),
-      ], onTick: (S, A, ctx) => { if (ctx.stepIndex >= 1 && S.eng.rpm < 4600 && S.ac.ias > 85 && !ctx.flag) { S.fail.chtHigh = false; ctx.flag = true; } } };
+      ], onTick: (S, A, ctx) => { if (ctx.stepIndex >= 1 && S.eng.propRpm < 1900 && S.ac.ias > 85 && !ctx.flag) { S.fail.chtHigh = false; ctx.flag = true; } } };
   });
   add('eis_oilp', 'Motor & systemen (EIS)', 'Oliedruk zakt weg', () => {
     const start = R.airborne(R.apt({ max: 30 }), { dist: U.rnd(5, 9), alt: 2500 });
@@ -420,7 +420,7 @@ window.G3X = window.G3X || {};
       steps: [
         mk('Wacht op de rode melding <b>OIL PRESS LO</b> en bevestig ze.', 'Tik op het CAS-venster.', (S, A) => A.cas.some(c => c.id === 'OILP') && A.acked.OILP && A.acked.OILP.seen),
         mk('Open de checklist <b>EMERG: Oil Pressure Low</b> en werk ze af.', 'Main Menu (MENU 2×) → Checklist.', (S, A, ctx) => ctx.has('chkdone', g => /Oil Pressure/.test(g))),
-        mk('Verminder het vermogen (< 4300 rpm) en kies via <b>Nearest</b> een Direct-To naar het dichtstbijzijnde vliegveld.', 'NRST-toets → rij → Direct-To.', (S, A) => S.eng.rpm < 4300 && A.fpl.directTo && NAV.nearest(S.ac, 'APT', 2).some(n => n.item.id === A.fpl.directTo.to.id)),
+        mk('Verminder het vermogen (< 1750 rpm) en kies via <b>Nearest</b> een Direct-To naar het dichtstbijzijnde vliegveld.', 'NRST-toets → rij → Direct-To.', (S, A) => S.eng.propRpm < 1750 && A.fpl.directTo && NAV.nearest(S.ac, 'APT', 2).some(n => n.item.id === A.fpl.directTo.to.id)),
         mk('Squawk <b>7700</b> (GTX 335) en zet <b>121.500</b> actief op de GNC 255 (of de frequentie van het veld).', 'GTX 335: 7 7 0 0. GNC 255: ⇄ 1,5 s ingedrukt houden = 121.500.', (S, A) => A.xpdr.code === '7700' && (near(A.com1.active, 121.5, 0.001) || (A.fpl.directTo && near(A.com1.active, mainFreq(NAV.find(A.fpl.directTo.to.id)), 0.001)))),
         mk('Kom binnen 3 nm van het veld, nog met draaiende motor (of in glijvlucht).', 'Hoogte bewaren: glijd zo nodig met 65 kt.', (S, A) => A.fpl.directTo && U.distNm(S.ac, A.fpl.directTo.to) < 3),
       ] };
@@ -455,7 +455,7 @@ window.G3X = window.G3X || {};
         mk('Brandstofkraan op de <b>volste tank</b>.', 'Rode brandstofkraan LEFT/RIGHT.', S => (S.ac.fuelL >= S.ac.fuelR ? S.ac.fuelSel === 'L' : S.ac.fuelSel === 'R')),
         mk('Werk de checklist <b>Before Engine Start</b> af.', 'Main Menu (MENU 2×) → Checklist.', (S, A, ctx) => ctx.has('chkdone', g => /Before Engine Start/.test(g))),
         mk('Start de motor (gas op idle).', 'Paneel → Start. Oliedruk (EIS op de MFD) moet binnen 10 s stijgen.', S => S.eng.running, { fail: S => S.ac.throttle > 0.3 && !S.eng.running ? 'Starten met te veel gas.' : null }),
-        mk('Warmdraaien op <b>2000–2500 rpm</b>, 10 s.', 'Gas iets open.', hold(S => S.eng.rpm >= 1950 && S.eng.rpm <= 2550, 10)),
+        mk('Warmdraaien op <b>800–1000 rpm</b>, 10 s.', 'Gas iets open.', hold(S => S.eng.propRpm >= 780 && S.eng.propRpm <= 1050, 10)),
         mk('Zet de <b>avionics master</b> aan: de G3X-schermen, GNC 255 en GTX 335 starten op.', 'Paneel Vliegtuig → Avionics. Pas na de start inschakelen, zodat de startpiek de avionica niet belast.', S => S.eng.avionics),
         mk(`Baro op <b>${qnh}</b>, hoogtevak op circuit-hoogte <b>${HOME.elev + 1000 - (HOME.elev + 1000) % 100 + 100} ft</b>, heading bug op de baanrichting (${U.fmtHdg(start.hdg)}°).`, 'Baro-veld, hoogtevak, HSI.', (S, A) => A.baro === qnh && !A.baroStd && A.altSel === HOME.elev + 1000 - (HOME.elev + 1000) % 100 + 100 && hdgNear(A.hdgBug, start.hdg, 3)),
         mk(`Transponder code <b>${code}</b>, modus <b>ALT</b>.`, 'Transponder onder het scherm.', (S, A) => A.xpdr.code === code && A.xpdr.mode === 'ALT'),
@@ -466,10 +466,10 @@ window.G3X = window.G3X || {};
     const start = R.onRunway(HOME); start.engineRunning = true;
     return { title: 'Run-up', start, intro: '<p>Motor loopt warm. Voer de run-up uit en zet de G3X klaar voor vertrek.</p>',
       steps: [
-        mk('Wacht tot de olietemperatuur ≥ <b>50 °C</b> (verhoog eventueel het toerental naar 2500).', 'Analoge OIL T-meter in het paneel.', S => S.eng.oilT >= 50),
-        mk('Run-up: <b>4000 rpm ±150</b> gedurende 8 s, rem vast (parkeerrem).', 'Gas open; parkeerrem staat aan.', hold(S => near(S.eng.rpm, 4000, 150) && S.ac.parkBrake, 8)),
-        q('Wat is de maximale toerentaldaling per ontstekingscircuit bij de magneetcheck van de Rotax 912 (bij benadering)?', ['300 rpm, max 120 rpm verschil tussen beide', '50 rpm', '1000 rpm', 'Er mag geen daling zijn'], 0, 'Rotax 912: max. 300 rpm daling, max. 120 rpm verschil (controleer de POH).'),
-        mk('Gas terug naar idle; <b>flaps T/O</b>, <b>transponder ALT</b>, heading bug op de baanrichting.', 'Flapschakelaar (lampje T); GTX 335 → ALT; HSI.', (S, A) => S.eng.rpm < 2200 && S.ac.flaps === 1 && A.xpdr.mode === 'ALT' && hdgNear(A.hdgBug, start.hdg, 5)),
+        mk('Wacht tot de olietemperatuur ≥ <b>50 °C</b> (verhoog eventueel het toerental naar 1000).', 'Analoge OIL T-meter in het paneel.', S => S.eng.oilT >= 50),
+        mk('Run-up: <b>1650 rpm ±60</b> gedurende 8 s, rem vast (parkeerrem).', 'Gas open; parkeerrem staat aan.', hold(S => near(S.eng.propRpm, 1650, 60) && S.ac.parkBrake, 8)),
+        q('Wat is de maximale toerentaldaling per ontstekingscircuit bij de magneetcheck van de Rotax 912 (bij benadering)?', ['125 rpm, max 50 rpm verschil tussen beide', '20 rpm', '500 rpm', 'Er mag geen daling zijn'], 0, 'Rotax 912: max. 300 motor-rpm daling en 120 motor-rpm verschil; de toerenteller van de P2008 toont het propellertoerental (motor ÷ 2,4286), dus ≈ 125 en 50 rpm (controleer de POH).'),
+        mk('Gas terug naar idle; <b>flaps T/O</b>, <b>transponder ALT</b>, heading bug op de baanrichting.', 'Flapschakelaar (lampje T); GTX 335 → ALT; HSI.', (S, A) => S.eng.propRpm < 900 && S.ac.flaps === 1 && A.xpdr.mode === 'ALT' && hdgNear(A.hdgBug, start.hdg, 5)),
         mk('Werk de checklist <b>Before Takeoff</b> af.', 'Main Menu (MENU 2×) → Checklist.', (S, A, ctx) => ctx.has('chkdone', g => /Before Takeoff/.test(g))),
         mk('Parkeerrem los, vol gas, roteer bij 48 kt (VR) en klim met 60 kt over het obstakel naar 500 ft AGL met flaps UP boven 60 kt.', 'Paneel → parkeerrem; PageUp; ↓ voor rotatie; F voor flaps.', S => S.ac.agl > 500 && S.ac.flaps === 0 && !S.ac.onGround),
       ] };
@@ -494,7 +494,7 @@ window.G3X = window.G3X || {};
       steps: [
         mk('Bevestig <b>ADC FAIL</b>.', 'CAS-venster.', (S, A) => S.fail.adc && A.acked.ADC && A.acked.ADC.seen),
         liveQ('Wat is je <b>GPS-hoogte</b> (Trip Computer) afgerond op 100 ft?', S => S.ac.alt, 100, x => x + ' ft', 'Main Menu (MENU 2×) → Info/Trip Computer → GPS altitude. GPS-hoogte ≠ barometrische hoogte, maar bruikbaar als back-up.'),
-        mk('Houd de grondsnelheid (GS, databalk) tussen <b>85 en 105 kt</b> gedurende 20 s met een gezond toerental (4500–5300).', 'Zonder IAS: vlieg op vermogen + houding (pitch) en GS.', hold(S => S.ac.gs >= 85 && S.ac.gs <= 105 && S.eng.rpm >= 4500 && S.eng.rpm <= 5300, 20)),
+        mk('Houd de grondsnelheid (GS, databalk) tussen <b>85 en 105 kt</b> gedurende 20 s met een gezond toerental (1850–2200).', 'Zonder IAS: vlieg op vermogen + houding (pitch) en GS.', hold(S => S.ac.gs >= 85 && S.ac.gs <= 105 && S.eng.propRpm >= 1850 && S.eng.propRpm <= 2200, 20)),
         q('Waarom is GS geen vervanging voor IAS bij de landing?', ['Wind en dichtheid beïnvloeden GS; overtrek hangt af van IAS', 'GS is altijd lager dan IAS', 'GPS werkt niet laag bij de grond', 'GS wordt in km/h gemeten'], 0, 'Met tegenwind kan je GS laag zijn terwijl je IAS prima is — en omgekeerd.'),
       ] };
   });
@@ -610,7 +610,7 @@ window.G3X = window.G3X || {};
       steps: [
         mk(`Baro ${start.env.qnh}; laad en activeer <b>${ap.name}</b> via <b>${iaf.id}</b>; daal naar ${iaf.alt} ft (geselecteerd).`, 'PROC-pagina; hoogtevak.', (S, A) => A.baro === start.env.qnh && A.fpl.approach && A.fpl.approach.active && A.fpl.approach.transition === iaf.id && A.altSel === iaf.alt),
         mk(`Vóór de FAF: hoogte FAF (${ap.legs.find(l => l.faf).alt} ft) geselecteerd en minimums ${apt.elev + 400} ft ingesteld; CDI gecentreerd (XTK < 0,3).`, 'Hoogtevak; MENU op het PFD-scherm → Minimums.', (S, A) => A.altSel === ap.legs.find(l => l.faf).alt && A.minimumsOn && A.minimums === apt.elev + 400 && A.nav && Math.abs(A.nav.xtk) < 0.3),
-        mk('Eindnadering: zodra de FAF het actieve waypoint is, verschijnt de glijpad-diamant (magenta, naast de hoogtetape). Volg het glijpad (afwijking < 100 ft) gedurende 20 s; snelheid 70–85 kt, flaps T/O.', 'Vlieg eerst de transitie af tot de FAF actief wordt. Vermogen 3800–4200 rpm; diamant boven het midden = jij zit te laag.', hold((S, A) => A.nav && A.nav.gpValid && Math.abs(A.nav.vdev || 0) < 100 && S.ac.ias >= 68 && S.ac.ias <= 88, 20)),
+        mk('Eindnadering: zodra de FAF het actieve waypoint is, verschijnt de glijpad-diamant (magenta, naast de hoogtetape). Volg het glijpad (afwijking < 100 ft) gedurende 20 s; snelheid 70–85 kt, flaps T/O.', 'Vlieg eerst de transitie af tot de FAF actief wordt. Vermogen 1550–1750 rpm; diamant boven het midden = jij zit te laag.', hold((S, A) => A.nav && A.nav.gpValid && Math.abs(A.nav.vdev || 0) < 100 && S.ac.ias >= 68 && S.ac.ias <= 88, 20)),
         mk('Bij MINIMUMS zonder zicht: go-around — vol gas, klimmen, flaps UP boven 60 kt; op het MAP verschijnt SUSP: druk erop om de missed approach te activeren.', 'SUSP-knop onderaan of op de HSI; F.', (S, A) => S.ac.throttle > 0.9 && S.ac.vs > 200 && (A.fpl.wpts[A.fpl.active] && A.fpl.wpts[A.fpl.active].missed)),
         mk(`Klim naar ${ap.missed[0].alt} ft en volg de missed approach tot het holdingfix ${ap.missed[ap.missed.length - 1].id} (< 1 nm).`, 'CDI gecentreerd houden; hoogtevak.', (S, A) => U.distNm(S.ac, ap.missed[ap.missed.length - 1]) < 1 && AV.indAlt() > ap.missed[0].alt - 200),
         mk('In de hold (SUSP): zet een 1-minuten-timer en vlieg een outbound leg (heading bug op de reciproke van de inbound koers).', 'Timer → Set… 01:00 (Count Down); heading bug via de PFD-linkerknop.', (S, A) => A.fpl.susp && A.timer.running && A.timer.dir === 'DOWN'),

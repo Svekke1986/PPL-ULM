@@ -26,7 +26,7 @@ window.G3X = window.G3X || {};
         fuelL: 45, fuelR: 45, fuelSel: 'L', stall: false, crashed: false, gLoad: 1, slip: 0,
         fuelUsed: 0, odo: 0, maxGs: 0, flightTime: 0, airborneTime: 0,
       },
-      eng: { running: false, rpm: 0, oilT: 20, oilP: 0, cht: 20, egt1: 20, egt2: 20, ff: 0, fuelP: 0, volts: 12.4, amps: 0, master: false, avionics: false, hobbs: 1234.5, starterT: 0 },
+      eng: { running: false, rpm: 0, propRpm: 0, oilT: 20, oilP: 0, cht: 20, egt1: 20, egt2: 20, ff: 0, fuelP: 0, volts: 12.4, amps: 0, master: false, avionics: false, hobbs: 1234.5, starterT: 0 },
       env: { qnh: 1018, oatSea: 15, windDir: 240, windSpd: 8, turb: 0.3, gustT: 0, gustV: 0, utcOffset: 2 },
       fail: { ahrs: false, adc: false, gps: false, alternator: false, oilPress: false, chtHigh: false, engine: false, com1: false, nav1: false, pitot: false, fuelLeak: false, engineRough: false, display: false, vacuum: false },
       cmds: { pitchRate: 0, rollRate: 0, yaw: 0 },
@@ -55,6 +55,7 @@ window.G3X = window.G3X || {};
     const te = E.running ? SIM.throttleEff(a.throttle) : 0;
     const rpmTarget = E.running ? U.clamp(1400 + te * (3600 + 9 * a.ias) * (F.engineRough ? 0.9 + 0.08 * Math.sin(S.t * 7) : 1), 1400, 5800) : (E.starterT > 0 ? 300 : (a.ias > 60 && !a.onGround ? 1000 : 0));
     E.rpm = U.approach(E.rpm, rpmTarget, rpmTarget > E.rpm ? 900 : 1400, dt); // traagheid van motor en propeller
+    E.propRpm = E.rpm / GEAR; // de toerenteller in de P2008 toont het propellertoerental (reductiekast 2,4286:1)
     const sat = te;
     const cool = a.ias * (a.onGround ? 0.5 : 1);
     const oilTT = E.running || E.rpm > 500 ? U.clamp(72 + 55 * sat - 0.15 * cool + 0.4 * (oat - 15) + (F.chtHigh ? 15 : 0), 40, 150) : Math.max(oat, E.oilT - 0.02 * dt);
@@ -199,7 +200,9 @@ window.G3X = window.G3X || {};
   }
 
   // ---------- publieke API ----------
+  const GEAR = 2.4286; // Rotax 912: motortoerental / propellertoerental
   const SIM = {
+    GEAR,
     AC, S: initialState(), initialState,
     // effectieve vermogensfractie bij een hendelstand (0–1): kromme die vooraan steil is en achteraan afvlakt
     throttleEff: thr => 1 - Math.pow(1 - U.clamp(thr, 0, 1), 1.8),
