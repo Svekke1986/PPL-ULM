@@ -235,7 +235,7 @@ window.G3X = window.G3X || {};
     $('#pause').classList.toggle('on', S.paused); document.querySelectorAll('#acpanel .rate').forEach(b => b.classList.toggle('on', +b.dataset.r === S.rate));
     $('#sound').textContent = AV.A.sound ? '🔊' : '🔇';
     $('#start').classList.toggle('on', S.eng.running); $('#revers').classList.toggle('on', !!AV.A.reversion);
-    const st = $('#statusline'); if (st) st.textContent = `${a.onGround ? 'Op de grond' : 'In de lucht'} · ${Math.round(a.ias)} kt · ${Math.round(AV.indAlt())} ft · HDG ${U.fmtHdg(a.hdg)}° · ${Math.round(S.eng.rpm)} rpm · brandstof ${Math.round(a.fuelL)}/${Math.round(a.fuelR)} L · wind ${U.fmtHdg(S.env.windDir)}/${Math.round(S.env.windSpd)} · QNH ${S.env.qnh}${S.rate > 1 ? ' · ' + S.rate + '×' : ''}`;
+    const st = $('#statusline'); if (st) st.textContent = `${a.onGround ? 'Op de grond' : 'In de lucht'} · ${Math.round(a.ias)} kt · ${Math.round(AV.indAlt())} ft · HDG ${U.fmtHdg(a.hdg)}° · ${Math.round(S.eng.propRpm)} rpm · brandstof ${Math.round(a.fuelL)}/${Math.round(a.fuelR)} L · wind ${U.fmtHdg(S.env.windDir)}/${Math.round(S.env.windSpd)} · QNH ${S.env.qnh}${S.rate > 1 ? ' · ' + S.rate + '×' : ''}`;
     if (T.current && !T.done) { const stp = T.steps[T.stepIndex]; const bar = $('#step-progress'); if (bar && stp) bar.style.width = Math.round((stp.ctx.progress || 0) * 100) + '%'; const tm = $('#trainer-time'); if (tm) tm.textContent = U.fmtTimer(S.t - T.started); }
   }
 
