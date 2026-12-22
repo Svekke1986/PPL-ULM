@@ -602,30 +602,28 @@ window.G3X = window.G3X || {};
         return;
       }
       case 'WB': {
-        // Weight & Balance Tecnam P2008JC: MTOW/MLW 630 kg (optie 650), bagage max 20 kg op +2,42 m, inzittenden op +1,80 m,
-        // brandstof 124 L totaal / 120 L bruikbaar, CG-bereik 20–30 % MAC. Leeggewicht, lege-gewichtsarm, brandstofarm, LEMAC en MAC
-        // komen uit het weegrapport/AFM van het toestel en zijn hier invulbaar.
-        const wb = a.wb || (a.wb = { empty: 424, emptyArm: 1.70, pilot: 85, pax: 0, bag: 5, fuelArm: 1.80, lemac: 1.60, mac: 1.25, mtow: 650 });
-        const fuelL = S.ac.fuelL + S.ac.fuelR, fuelKg = Math.round(fuelL * 0.72);
-        const rows = [['Empty weight', wb.empty, wb.emptyArm, 'empty', 'emptyArm'], ['Pilot', wb.pilot, 1.80, 'pilot', null], ['Passenger', wb.pax, 1.80, 'pax', null], ['Baggage (max 20 kg)', wb.bag, 2.42, 'bag', null], [`Fuel (${Math.round(fuelL)} L × 0.72)`, fuelKg, wb.fuelArm, null, 'fuelArm']];
-        const total = rows.reduce((t, r) => t + r[1], 0); const moment = rows.reduce((t, r) => t + r[1] * r[2], 0); const cg = total ? moment / total : 0;
-        const macPct = wb.macSet && wb.mac > 0 ? (cg - wb.lemac) / wb.mac * 100 : null; // alleen als LEMAC/MAC uit het AFM zijn ingevuld
-        const over = total > wb.mtow, bagOver = wb.bag > 20, cgOut = macPct != null && (macPct < 20 || macPct > 30);
-        const cell = (v, k, unit) => k ? `<button class="opt-val wbe" data-k="${k}">${v} ${unit}</button>` : `<span>${v} ${unit}</span>`;
-        h = head('Weight & Balance', 'P2008JC') + `<div class="page-body opts">
-          <div class="wb-grid"><span class="wb-h">Item</span><span class="wb-h">Weight</span><span class="wb-h">Arm</span><span class="wb-h">Moment</span>
-          ${rows.map(r => `<span>${esc(r[0])}</span>${cell(r[1], r[3], 'kg')}${cell(r[2].toFixed(2), r[4], 'm')}<span>${(r[1] * r[2]).toFixed(0)} kg·m</span>`).join('')}
-          <span><b>Take-off weight</b></span><span class="${over ? 'y' : 'g'}"><b>${total} kg</b></span><span class="${cgOut ? 'y' : 'g'}"><b>${cg.toFixed(3)} m</b></span><span><b>${moment.toFixed(0)} kg·m</b></span></div>
-          <div class="opt-row"><span>MTOW / MLW</span><div class="opt-vals"><button class="opt-val wbm ${wb.mtow === 630 ? 'on' : ''}" data-v="630">630 kg</button><button class="opt-val wbm ${wb.mtow === 650 ? 'on' : ''}" data-v="650">650 kg</button></div></div>
-          <div class="opt-row"><span>Useful load left</span><b class="${over ? 'y' : 'g'}">${wb.mtow - total} kg${over ? ' — OVERWEIGHT' : ''}</b></div>
-          <div class="opt-row"><span>CG (% MAC, limits 20–30 %)</span><b class="${cgOut ? 'y' : 'g'}">${macPct == null ? 'enter LEMAC and MAC from the AFM' : macPct.toFixed(1) + ' %' + (cgOut ? ' — OUT OF LIMITS' : '')}</b></div>
-          ${bagOver ? '<div class="opt-row"><span class="y">Baggage exceeds 20 kg</span></div>' : ''}
-          <div class="opt-row"><span>LEMAC from datum</span><div class="opt-vals"><button class="opt-val wbe" data-k="lemac">${wb.macSet ? wb.lemac.toFixed(2) + ' m' : 'set…'}</button></div></div>
-          <div class="opt-row"><span>MAC length</span><div class="opt-vals"><button class="opt-val wbe" data-k="mac">${wb.macSet ? wb.mac.toFixed(2) + ' m' : 'set…'}</button></div></div>
-          <p class="muted">Limits per AFM/TCDS: MTOW/MLW 650 kg for OO-KWO (630 kg for some certifications), baggage 20 kg at +2.42 m, occupants at +1.80 m, fuel 124 L total / 120 L usable, CG 20–30 % MAC. <b>Empty weight 424 kg is from the OO-KWO checklist; empty-weight arm and fuel arm are placeholders — enter the values from the aircraft's weighing report; % MAC appears once LEMAC and MAC from the AFM are entered.</b></p></div>`;
-        P.innerHTML = h;
-        P.querySelectorAll('.wbe').forEach(b => { b.onclick = () => { const k = b.dataset.k; const isArm = /Arm|lemac|mac/.test(k); numpad({ title: isArm ? `${k} (m)` : b.closest('.wb-grid') ? b.previousElementSibling.textContent : k, maxLen: isArm ? 4 : 3, unit: isArm ? 'm (cm as digits, e.g. 170 = 1.70)' : 'kg', display: v => v || (isArm ? String(Math.round(wb[k] * 100)) : String(wb[k])), onEnter: v => { if (v) { wb[k] = isArm ? parseInt(v, 10) / 100 : parseInt(v, 10); if (k === 'lemac' || k === 'mac') wb.macSet = true; UI.pageBuilt = null; } } }); }; });
-        P.querySelectorAll('.wbm').forEach(b => { b.onclick = () => { wb.mtow = +b.dataset.v; UI.pageBuilt = null; }; });
+        const WB = G3X.wb, D = WB.D; const wb = a.wb || (a.wb = { pilot: 85, pax: 0, bag: 5, fuelL: null, hours: 1, burn: D.burn });
+        const load = { ...wb, fuelL: wb.fuelL ?? Math.round(S.ac.fuelL + S.ac.fuelR) }; // zonder eigen invoer: de brandstof in de tanks
+        const r = WB.calc(load); const pct = v => (v * 100).toFixed(1) + ' %';
+        const btn = (k, v, unit) => `<button class="opt-val wbe" data-k="${k}">${v} ${unit}</button>`;
+        const row = (name, val, kg, arm) => `<span>${name}</span>${val}<span>${arm.toFixed(0)} mm</span><span>${(kg * arm / 1000).toFixed(1)}</span>`;
+        const res = (name, p) => `<span><b>${name}</b><br><small class="muted">${Math.round(p.fuelL)} L</small></span><span class="${p.over ? 'bad' : 'g'}"><b>${p.kg.toFixed(1)} kg</b></span><span class="${p.out ? 'bad' : 'g'}"><b>${pct(p.cg)}</b></span><span class="${p.over || p.out ? 'bad' : 'g'}">${p.over ? 'OVERWEIGHT' : p.out ? p.out + ' LIMIT' : 'OK'}</span>`;
+        const notes = [r.start.over && `Take-off weight ${(r.start.kg - D.mtow).toFixed(1)} kg above MTOW.`, r.short && 'Not enough fuel for this flight time.', r.bagOver && `Baggage exceeds ${D.maxBag} kg.`, r.fuelOver && `Fuel exceeds ${D.maxFuel} L usable.`,
+          !r.end.out && r.zero.out === 'FWD' && 'CG moves forward as fuel burns off: it leaves the forward limit before the tanks are empty.'].filter(Boolean);
+        h = head('Weight & Balance', 'OO-KWO') + `<div class="page-body opts wb-page"><div>
+          <div class="wb-grid"><span class="wb-h">Item</span><span class="wb-h">Load</span><span class="wb-h">Arm</span><span class="wb-h">Moment kg·m</span>
+          ${row('Empty weight', `<span>${D.empty} kg</span>`, D.empty, D.emptyArm)}${row('Pilot', btn('pilot', wb.pilot, 'kg'), wb.pilot, D.armSeat)}${row('Passenger', btn('pax', wb.pax, 'kg'), wb.pax, D.armSeat)}${row(`Baggage (max ${D.maxBag} kg)`, btn('bag', wb.bag, 'kg'), wb.bag, D.armBag)}${row(`Fuel (${(load.fuelL * D.density).toFixed(1)} kg)`, btn('fuelL', load.fuelL, 'L'), load.fuelL * D.density, D.armFuel)}</div>
+          <div class="opt-row"><span>Flight time / fuel consumption</span><div class="opt-vals">${btn('hours', wb.hours, 'h')}${btn('burn', wb.burn, 'L/h')}</div></div>
+          <div class="opt-row"><span>Max fuel for MTOW ${D.mtow} kg</span><b class="g">${r.maxFuelL} L</b></div>
+          <div class="btns"><button class="pbtn wbfuel">Use Fuel On Board</button></div></div>
+          <div><div class="wb-grid"><span class="wb-h">Condition</span><span class="wb-h">Weight</span><span class="wb-h">CG (% MAC)</span><span class="wb-h">Status</span>${res('Take-off', r.start)}${res('Landing', r.end)}${res('Zero fuel', r.zero)}</div>
+          ${notes.map(n => `<div class="wb-note">⚠ ${esc(n)}</div>`).join('')}${WB.chart(load)}</div>
+          <p class="muted">Data from the OO-KWO weight &amp; balance sheet, version ${D.rev}. CG limits ${D.fwd * 100}–${D.aft * 100} % MAC. Fuel ${D.density} kg/L. Training use only: the weighing report and AFM take precedence.</p></div>`;
+        const old = P.querySelector('.wb-page'), top = old ? old.scrollTop : 0;
+        P.innerHTML = h; P.querySelector('.wb-page').scrollTop = top;
+        const F = { pilot: ['Pilot', 'kg'], pax: ['Passenger', 'kg'], bag: ['Baggage', 'kg'], fuelL: ['Fuel', 'L'], hours: ['Flight Time', 'h'], burn: ['Fuel Consumption', 'L/h'] };
+        P.querySelectorAll('.wbe').forEach(b => { b.onclick = () => { const k = b.dataset.k; numpad({ title: F[k][0], unit: F[k][1], maxLen: 3, dot: k === 'hours', display: v => v || String(load[k]), onEnter: v => { const n = parseFloat(v); if (Number.isFinite(n)) { wb[k] = n; bus.emit('wb', k); UI.pageBuilt = null; } } }); }; });
+        P.querySelector('.wbfuel').onclick = () => { wb.fuelL = null; UI.pageBuilt = null; };
         return;
       }
       case 'TRACKLOG': { P.innerHTML = head('Track Log') + `<div class="page-body pad"><p>Track logging is not available in this trainer.</p><p class="muted">On the real G3X Touch the track log records your flight path for review or export to a data card.</p></div>`; return; }

@@ -476,6 +476,23 @@ window.G3X = window.G3X || {};
       ] };
   });
 
+  add('eis_wb', 'Motor & systemen (EIS)', 'Massa en zwaartepunt van OO-KWO', () => {
+    const start = R.onRunway(HOME); start.engineRunning = true; const WB = G3X.wb, D = WB.D;
+    // te zwaar met deze brandstof, maar wel haalbaar met minder brandstof
+    let l, tries = 0; do { l = { pilot: U.rndInt(68, 95), pax: U.rndInt(62, 92), bag: U.rndInt(4, 18), fuelL: 10 * U.rndInt(9, 12), hours: 1, burn: D.burn }; } while (++tries < 500 && !(WB.calc(l).start.over && WB.calc({ ...l, fuelL: WB.calc(l).maxFuelL }).ok && WB.calc(l).maxFuelL >= 45));
+    if (tries >= 500) l = { pilot: 85, pax: 75, bag: 10, fuelL: 100, hours: 1, burn: D.burn };
+    const r = WB.calc(l), same = w => w && ['pilot', 'pax', 'bag', 'hours', 'burn'].every(k => w[k] === l[k]);
+    const kg = numOpts(Math.round(r.start.kg), 12, v => v + ' kg');
+    return { title: 'Massa en zwaartepunt', start, av: A => { A.wb = null; }, intro: `<p>Piloot <b>${l.pilot} kg</b>, passagier <b>${l.pax} kg</b>, bagage <b>${l.bag} kg</b>. Je wil vertrekken met <b>${l.fuelL} L</b> voor een vlucht van <b>1 uur</b> aan 20 L/h.</p>`,
+      steps: [
+        q('Reken eerst zelf: wat is je startmassa? (leeg 424 kg, brandstof 0,72 kg/L)', kg.options, kg.correct, `424 + ${l.pilot} + ${l.pax} + ${l.bag} + ${l.fuelL} × 0,72 = ${r.start.kg.toFixed(1)} kg. Dat is meer dan de MTOW van 650 kg.`),
+        mk('Vul deze belading in op de pagina <b>Weight & Balance</b>.', 'Main Menu (MENU 2×) → Weight & Balance → tik een waarde aan.', (S, A) => same(A.wb) && A.wb.fuelL === l.fuelL),
+        mk('Te zwaar. Pas alleen de <b>brandstof</b> aan (minstens 40 L) tot massa én zwaartepunt bij start en landing binnen de limieten liggen.', 'Kijk naar “Max fuel for MTOW” en naar de status bij Take-off en Landing.', (S, A) => same(A.wb) && A.wb.fuelL >= 40 && WB.calc(A.wb).ok),
+        q('Hoe verschuift het zwaartepunt van dit toestel terwijl je brandstof verbruikt?', ['Naar voren', 'Naar achteren', 'Het blijft op dezelfde plaats', 'Alleen zijwaarts'], 0, 'De brandstof heeft een arm van 2209 mm en ligt dus achter het zwaartepunt. Verbruik je brandstof, dan schuift het zwaartepunt naar voren. Controleer daarom ook de toestand bij de landing.'),
+        q('Wat merk je als het zwaartepunt vóór de voorste limiet ligt?', ['Meer hoogteroer nodig: de neus komt moeilijker omhoog bij rotatie en afronding', 'Het toestel wordt instabiel rond de dwarsas', 'De overtreksnelheid wordt lager', 'Er verandert niets'], 0, 'Een voorlijk zwaartepunt maakt het toestel stabieler maar neuslastig. Het hoogteroer kan tekortschieten bij de afronding en de overtreksnelheid ligt iets hoger.'),
+      ] };
+  });
+
   // === Noodgevallen & storingen ===
   add('fail_ahrs', 'Noodgevallen & storingen', 'AHRS-storing: rode X over de horizon', () => {
     const start = R.airborne(HOME, { alt: 3000 });
